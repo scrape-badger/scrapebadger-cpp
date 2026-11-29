@@ -12,7 +12,7 @@
 /*
  * AccountInfo.h
  *
- * Account information response.
+ * Account information response: credit balances and max concurrency.
  */
 
 #ifndef ORG_OPENAPITOOLS_CLIENT_MODEL_AccountInfo_H_
@@ -22,7 +22,6 @@
 #include "scrapebadger/ModelBase.h"
 
 #include "scrapebadger/model/SubscriptionInfo.h"
-#include <cpprest/details/basic_types.h>
 #include "scrapebadger/model/AgentTrialInfo.h"
 
 namespace org {
@@ -35,7 +34,7 @@ class AgentTrialInfo;
 
 
 /// <summary>
-/// Account information response.
+/// Account information response: credit balances and max concurrency.
 /// </summary>
 class  AccountInfo
     : public ModelBase
@@ -88,20 +87,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getTier() const;
-    bool tierIsSet() const;
-    void unsetTier();
+    int32_t getMaxConcurrency() const;
+    bool maxConcurrencyIsSet() const;
+    void unsetMax_concurrency();
 
-    void setTier(const utility::string_t& value);
+    void setMaxConcurrency(int32_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRateLimitPerMinute() const;
-    bool rateLimitPerMinuteIsSet() const;
-    void unsetRate_limit_per_minute();
+    int32_t getConcurrentRequests() const;
+    bool concurrentRequestsIsSet() const;
+    void unsetConcurrent_requests();
 
-    void setRateLimitPerMinute(int32_t value);
+    void setConcurrentRequests(int32_t value);
 
     /// <summary>
     /// 
@@ -129,10 +128,10 @@ protected:
     bool m_Subscription_credits_balanceIsSet;
     int32_t m_Total_credits_balance;
     bool m_Total_credits_balanceIsSet;
-    utility::string_t m_Tier;
-    bool m_TierIsSet;
-    int32_t m_Rate_limit_per_minute;
-    bool m_Rate_limit_per_minuteIsSet;
+    int32_t m_Max_concurrency;
+    bool m_Max_concurrencyIsSet;
+    int32_t m_Concurrent_requests;
+    bool m_Concurrent_requestsIsSet;
     std::shared_ptr<SubscriptionInfo> m_Subscription;
     bool m_SubscriptionIsSet;
     std::shared_ptr<AgentTrialInfo> m_Agent_trial;

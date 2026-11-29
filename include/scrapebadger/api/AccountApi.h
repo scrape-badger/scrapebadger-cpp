@@ -49,7 +49,7 @@ public:
     /// Get account info
     /// </summary>
     /// <remarks>
-    /// Get account details for the authenticated API key.  Returns credit balances, tier, rate limit, and subscription details. No credits are deducted for this call.
+    /// Get account details for the authenticated API key.  Returns credit balances, max concurrency, requests in flight, and subscription details. No credits are deducted for this call.
     /// </remarks>
     pplx::task<std::shared_ptr<AccountInfo>> accountGetAccountInfo(
     ) const;

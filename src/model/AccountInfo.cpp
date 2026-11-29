@@ -28,10 +28,10 @@ AccountInfo::AccountInfo()
     m_Subscription_credits_balanceIsSet = false;
     m_Total_credits_balance = 0;
     m_Total_credits_balanceIsSet = false;
-    m_Tier = utility::conversions::to_string_t("");
-    m_TierIsSet = false;
-    m_Rate_limit_per_minute = 0;
-    m_Rate_limit_per_minuteIsSet = false;
+    m_Max_concurrency = 0;
+    m_Max_concurrencyIsSet = false;
+    m_Concurrent_requests = 0;
+    m_Concurrent_requestsIsSet = false;
     m_SubscriptionIsSet = false;
     m_Agent_trialIsSet = false;
 }
@@ -62,13 +62,13 @@ web::json::value AccountInfo::toJson() const
     {
         val[utility::conversions::to_string_t(U("total_credits_balance"))] = ModelBase::toJson(m_Total_credits_balance);
     }
-    if(m_TierIsSet)
+    if(m_Max_concurrencyIsSet)
     {
-        val[utility::conversions::to_string_t(U("tier"))] = ModelBase::toJson(m_Tier);
+        val[utility::conversions::to_string_t(U("max_concurrency"))] = ModelBase::toJson(m_Max_concurrency);
     }
-    if(m_Rate_limit_per_minuteIsSet)
+    if(m_Concurrent_requestsIsSet)
     {
-        val[utility::conversions::to_string_t(U("rate_limit_per_minute"))] = ModelBase::toJson(m_Rate_limit_per_minute);
+        val[utility::conversions::to_string_t(U("concurrent_requests"))] = ModelBase::toJson(m_Concurrent_requests);
     }
     if(m_SubscriptionIsSet)
     {
@@ -116,24 +116,24 @@ bool AccountInfo::fromJson(const web::json::value& val)
             setTotalCreditsBalance(refVal_setTotalCreditsBalance);
         }
     }
-    if(val.has_field(utility::conversions::to_string_t(U("tier"))))
+    if(val.has_field(utility::conversions::to_string_t(U("max_concurrency"))))
     {
-        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("tier")));
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("max_concurrency")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setTier;
-            ok &= ModelBase::fromJson(fieldValue, refVal_setTier);
-            setTier(refVal_setTier);
+            int32_t refVal_setMaxConcurrency;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setMaxConcurrency);
+            setMaxConcurrency(refVal_setMaxConcurrency);
         }
     }
-    if(val.has_field(utility::conversions::to_string_t(U("rate_limit_per_minute"))))
+    if(val.has_field(utility::conversions::to_string_t(U("concurrent_requests"))))
     {
-        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rate_limit_per_minute")));
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("concurrent_requests")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRateLimitPerMinute;
-            ok &= ModelBase::fromJson(fieldValue, refVal_setRateLimitPerMinute);
-            setRateLimitPerMinute(refVal_setRateLimitPerMinute);
+            int32_t refVal_setConcurrentRequests;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setConcurrentRequests);
+            setConcurrentRequests(refVal_setConcurrentRequests);
         }
     }
     if(val.has_field(utility::conversions::to_string_t(U("subscription"))))
@@ -178,13 +178,13 @@ void AccountInfo::toMultipart(std::shared_ptr<MultipartFormData> multipart, cons
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("total_credits_balance")), m_Total_credits_balance));
     }
-    if(m_TierIsSet)
+    if(m_Max_concurrencyIsSet)
     {
-        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("tier")), m_Tier));
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("max_concurrency")), m_Max_concurrency));
     }
-    if(m_Rate_limit_per_minuteIsSet)
+    if(m_Concurrent_requestsIsSet)
     {
-        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("rate_limit_per_minute")), m_Rate_limit_per_minute));
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("concurrent_requests")), m_Concurrent_requests));
     }
     if(m_SubscriptionIsSet)
     {
@@ -223,17 +223,17 @@ bool AccountInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_credits_balance"))), refVal_setTotalCreditsBalance );
         setTotalCreditsBalance(refVal_setTotalCreditsBalance);
     }
-    if(multipart->hasContent(utility::conversions::to_string_t(U("tier"))))
+    if(multipart->hasContent(utility::conversions::to_string_t(U("max_concurrency"))))
     {
-        utility::string_t refVal_setTier;
-        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("tier"))), refVal_setTier );
-        setTier(refVal_setTier);
+        int32_t refVal_setMaxConcurrency;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("max_concurrency"))), refVal_setMaxConcurrency );
+        setMaxConcurrency(refVal_setMaxConcurrency);
     }
-    if(multipart->hasContent(utility::conversions::to_string_t(U("rate_limit_per_minute"))))
+    if(multipart->hasContent(utility::conversions::to_string_t(U("concurrent_requests"))))
     {
-        int32_t refVal_setRateLimitPerMinute;
-        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rate_limit_per_minute"))), refVal_setRateLimitPerMinute );
-        setRateLimitPerMinute(refVal_setRateLimitPerMinute);
+        int32_t refVal_setConcurrentRequests;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("concurrent_requests"))), refVal_setConcurrentRequests );
+        setConcurrentRequests(refVal_setConcurrentRequests);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("subscription"))))
     {
@@ -310,45 +310,45 @@ void AccountInfo::unsetTotal_credits_balance()
 {
     m_Total_credits_balanceIsSet = false;
 }
-utility::string_t AccountInfo::getTier() const
+int32_t AccountInfo::getMaxConcurrency() const
 {
-    return m_Tier;
+    return m_Max_concurrency;
 }
 
-void AccountInfo::setTier(const utility::string_t& value)
+void AccountInfo::setMaxConcurrency(int32_t value)
 {
-    m_Tier = value;
-    m_TierIsSet = true;
+    m_Max_concurrency = value;
+    m_Max_concurrencyIsSet = true;
 }
 
-bool AccountInfo::tierIsSet() const
+bool AccountInfo::maxConcurrencyIsSet() const
 {
-    return m_TierIsSet;
+    return m_Max_concurrencyIsSet;
 }
 
-void AccountInfo::unsetTier()
+void AccountInfo::unsetMax_concurrency()
 {
-    m_TierIsSet = false;
+    m_Max_concurrencyIsSet = false;
 }
-int32_t AccountInfo::getRateLimitPerMinute() const
+int32_t AccountInfo::getConcurrentRequests() const
 {
-    return m_Rate_limit_per_minute;
-}
-
-void AccountInfo::setRateLimitPerMinute(int32_t value)
-{
-    m_Rate_limit_per_minute = value;
-    m_Rate_limit_per_minuteIsSet = true;
+    return m_Concurrent_requests;
 }
 
-bool AccountInfo::rateLimitPerMinuteIsSet() const
+void AccountInfo::setConcurrentRequests(int32_t value)
 {
-    return m_Rate_limit_per_minuteIsSet;
+    m_Concurrent_requests = value;
+    m_Concurrent_requestsIsSet = true;
 }
 
-void AccountInfo::unsetRate_limit_per_minute()
+bool AccountInfo::concurrentRequestsIsSet() const
 {
-    m_Rate_limit_per_minuteIsSet = false;
+    return m_Concurrent_requestsIsSet;
+}
+
+void AccountInfo::unsetConcurrent_requests()
+{
+    m_Concurrent_requestsIsSet = false;
 }
 std::shared_ptr<SubscriptionInfo> AccountInfo::getSubscription() const
 {

@@ -93,7 +93,7 @@ public:
     void setStatus(int32_t value);
 
     /// <summary>
-    /// The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms, x-api-tier).
+    /// The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms).
     /// </summary>
     std::map<utility::string_t, utility::string_t>& getHeaders();
     bool headersIsSet() const;
