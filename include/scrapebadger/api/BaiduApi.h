@@ -117,7 +117,7 @@ public:
     /// Baidu web search
     /// </summary>
     /// <remarks>
-    /// Baidu web SERP — organic results with real target URLs, related searches, total count.
+    /// Baidu web SERP — organic results with real target URLs, Baidu&#39;s own cards (Baike, its AI answer, images, goods ...) in &#x60;cards&#x60;, related searches, total count.
     /// </remarks>
     /// <param name="query">Search keywords, e.g. &#39;咖啡机&#39; or &#39;coffee machine&#39;</param>
     /// <param name="page">Result page (10 results per page) (optional, default to 0)</param>
