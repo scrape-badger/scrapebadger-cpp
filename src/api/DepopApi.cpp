@@ -295,7 +295,7 @@ pplx::task<std::shared_ptr<AnyType>> DepopApi::depopDepopScraperHealthCheckHead(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DepopApi::depopGetAUserSProducts(utility::string_t username, boost::optional<utility::string_t> market, boost::optional<int32_t> perPage, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DepopApi::depopGetAUserSProducts(utility::string_t username, boost::optional<utility::string_t> market, boost::optional<int32_t> perPage, boost::optional<int32_t> page, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -344,6 +344,10 @@ pplx::task<std::shared_ptr<AnyType>> DepopApi::depopGetAUserSProducts(utility::s
     if (perPage)
     {
         localVarQueryParams[utility::conversions::to_string_t("per_page")] = ApiClient::parameterToString(*perPage);
+    }
+    if (page)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
     }
     if (cursor)
     {
@@ -950,7 +954,7 @@ pplx::task<std::shared_ptr<AnyType>> DepopApi::depopListMarkets(boost::optional<
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DepopApi::depopSearchDepopProducts(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> perPage, boost::optional<utility::string_t> cursor, boost::optional<double> priceMin, boost::optional<double> priceMax, boost::optional<utility::string_t> brands, boost::optional<utility::string_t> categories, boost::optional<utility::string_t> sizes, boost::optional<utility::string_t> conditions, boost::optional<utility::string_t> gender, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DepopApi::depopSearchDepopProducts(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> perPage, boost::optional<int32_t> page, boost::optional<utility::string_t> cursor, boost::optional<double> priceMin, boost::optional<double> priceMax, boost::optional<utility::string_t> brands, boost::optional<utility::string_t> colours, boost::optional<utility::string_t> sizes, boost::optional<utility::string_t> conditions, boost::optional<utility::string_t> gender, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1002,6 +1006,10 @@ pplx::task<std::shared_ptr<AnyType>> DepopApi::depopSearchDepopProducts(utility:
     {
         localVarQueryParams[utility::conversions::to_string_t("per_page")] = ApiClient::parameterToString(*perPage);
     }
+    if (page)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
+    }
     if (cursor)
     {
         localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
@@ -1018,9 +1026,9 @@ pplx::task<std::shared_ptr<AnyType>> DepopApi::depopSearchDepopProducts(utility:
     {
         localVarQueryParams[utility::conversions::to_string_t("brands")] = ApiClient::parameterToString(*brands);
     }
-    if (categories)
+    if (colours)
     {
-        localVarQueryParams[utility::conversions::to_string_t("categories")] = ApiClient::parameterToString(*categories);
+        localVarQueryParams[utility::conversions::to_string_t("colours")] = ApiClient::parameterToString(*colours);
     }
     if (sizes)
     {

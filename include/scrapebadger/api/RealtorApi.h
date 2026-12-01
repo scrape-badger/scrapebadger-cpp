@@ -153,7 +153,7 @@ public:
     /// <param name="sqftMin">US only (optional, default to 0)</param>
     /// <param name="sqftMax">US only (optional, default to 0)</param>
     /// <param name="propertyType">US only, CSV of property types (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="sort">relevant | newest | price_low | price_high | photo_count (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="sort">relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and &#x60;newest&#x60; means) most recently sold first. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="page"> (optional, default to 0)</param>
     /// <param name="limit"> (optional, default to 0)</param>
     /// <param name="latMin">CA bbox south (optional, default to 0.0)</param>

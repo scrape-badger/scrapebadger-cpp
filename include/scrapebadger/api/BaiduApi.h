@@ -49,7 +49,7 @@ public:
     /// Baidu image search
     /// </summary>
     /// <remarks>
-    /// Baidu image search via the acjson JSON API.
+    /// Baidu image search: title, full-size and thumbnail URLs, size and the source page of each image.
     /// </remarks>
     /// <param name="query">Search keywords</param>
     /// <param name="page">30 images per page (optional, default to 0)</param>
@@ -79,6 +79,7 @@ public:
     /// </remarks>
     /// <param name="query">Search keywords</param>
     /// <param name="page"> (optional, default to 0)</param>
+    /// <param name="sort">relevance (Baidu&#39;s order) | time (newest first) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -89,6 +90,7 @@ public:
     pplx::task<std::shared_ptr<AnyType>> baiduBaiduNewsSearch(
         utility::string_t query,
         boost::optional<int32_t> page,
+        boost::optional<utility::string_t> sort,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
@@ -122,6 +124,9 @@ public:
     /// <param name="query">Search keywords, e.g. &#39;咖啡机&#39; or &#39;coffee machine&#39;</param>
     /// <param name="page">Result page (10 results per page) (optional, default to 0)</param>
     /// <param name="num">Results per page (rn) (optional, default to 0)</param>
+    /// <param name="language">Baidu&#39;s language filter: all, zh-cn (Simplified Chinese) or zh-tw (Traditional Chinese). Baidu treats it as a preference: results in the other script still appear. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="timeFrom">Only pages Baidu dates at or after this Unix time (seconds). (optional, default to 0)</param>
+    /// <param name="timeTo">Only pages Baidu dates at or before this Unix time (seconds). Default: now. (optional, default to 0)</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -133,6 +138,9 @@ public:
         utility::string_t query,
         boost::optional<int32_t> page,
         boost::optional<int32_t> num,
+        boost::optional<utility::string_t> language,
+        boost::optional<int32_t> timeFrom,
+        boost::optional<int32_t> timeTo,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,

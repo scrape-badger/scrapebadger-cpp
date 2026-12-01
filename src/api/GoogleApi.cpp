@@ -1964,7 +1964,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsCalendarCheap
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDate, boost::optional<utility::string_t> returnDate, boost::optional<utility::string_t> tripType, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<int32_t> infantsInSeat, boost::optional<int32_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> stops, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> departureToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDate, boost::optional<utility::string_t> returnDate, boost::optional<utility::string_t> tripType, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<int32_t> infantsInSeat, boost::optional<int32_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> stops, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> departureToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2061,6 +2061,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utilit
     if (maxPrice)
     {
         localVarQueryParams[utility::conversions::to_string_t("max_price")] = ApiClient::parameterToString(*maxPrice);
+    }
+    if (sortBy)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("sort_by")] = ApiClient::parameterToString(*sortBy);
     }
     if (departureToken)
     {
@@ -3680,7 +3684,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::string_t propertyToken, utility::string_t checkIn, utility::string_t checkOut, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::string_t propertyToken, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3729,6 +3733,22 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::stri
     }
     {
         localVarQueryParams[utility::conversions::to_string_t("check_out")] = ApiClient::parameterToString(checkOut);
+    }
+    if (adults)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("adults")] = ApiClient::parameterToString(*adults);
+    }
+    if (currency)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("currency")] = ApiClient::parameterToString(*currency);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -3847,7 +3867,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(utility::string_t productId, utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> imageDocid, boost::optional<utility::string_t> headlineOfferDocid, boost::optional<utility::string_t> mid, boost::optional<bool> includeOffers, boost::optional<bool> includeVariants, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> productId, boost::optional<utility::string_t> q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> imageDocid, boost::optional<utility::string_t> headlineOfferDocid, boost::optional<utility::string_t> mid, boost::optional<bool> includeOffers, boost::optional<bool> includeVariants, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3888,11 +3908,17 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(uti
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (pageToken)
     {
-        localVarQueryParams[utility::conversions::to_string_t("product_id")] = ApiClient::parameterToString(productId);
+        localVarQueryParams[utility::conversions::to_string_t("page_token")] = ApiClient::parameterToString(*pageToken);
     }
+    if (productId)
     {
-        localVarQueryParams[utility::conversions::to_string_t("q")] = ApiClient::parameterToString(q);
+        localVarQueryParams[utility::conversions::to_string_t("product_id")] = ApiClient::parameterToString(*productId);
+    }
+    if (q)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("q")] = ApiClient::parameterToString(*q);
     }
     if (gl)
     {
@@ -5400,7 +5426,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::string_t q, boost::optional<utility::string_t> location, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> jobType, boost::optional<utility::string_t> datePosted, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::string_t q, boost::optional<utility::string_t> location, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> language, boost::optional<utility::string_t> country, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> jobType, boost::optional<utility::string_t> datePosted, boost::optional<utility::string_t> ltype, boost::optional<utility::string_t> chips, boost::optional<utility::string_t> uds, boost::optional<utility::string_t> uule, boost::optional<utility::string_t> lrad, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5452,6 +5478,22 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::
     {
         localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
     }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (language)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("language")] = ApiClient::parameterToString(*language);
+    }
+    if (country)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("country")] = ApiClient::parameterToString(*country);
+    }
+    if (domain)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("domain")] = ApiClient::parameterToString(*domain);
+    }
     if (jobType)
     {
         localVarQueryParams[utility::conversions::to_string_t("job_type")] = ApiClient::parameterToString(*jobType);
@@ -5459,6 +5501,34 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::
     if (datePosted)
     {
         localVarQueryParams[utility::conversions::to_string_t("date_posted")] = ApiClient::parameterToString(*datePosted);
+    }
+    if (ltype)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("ltype")] = ApiClient::parameterToString(*ltype);
+    }
+    if (chips)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("chips")] = ApiClient::parameterToString(*chips);
+    }
+    if (uds)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("uds")] = ApiClient::parameterToString(*uds);
+    }
+    if (uule)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("uule")] = ApiClient::parameterToString(*uule);
+    }
+    if (lrad)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("lrad")] = ApiClient::parameterToString(*lrad);
+    }
+    if (mode)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("mode")] = ApiClient::parameterToString(*mode);
+    }
+    if (nextPageToken)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("next_page_token")] = ApiClient::parameterToString(*nextPageToken);
     }
     if (prefer)
     {
@@ -6293,7 +6363,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::string_t q, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::string_t q, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6347,6 +6417,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::stri
     {
         localVarQueryParams[utility::conversions::to_string_t("adults")] = ApiClient::parameterToString(*adults);
     }
+    if (children)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("children")] = ApiClient::parameterToString(*children);
+    }
     if (currency)
     {
         localVarQueryParams[utility::conversions::to_string_t("currency")] = ApiClient::parameterToString(*currency);
@@ -6354,6 +6428,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::stri
     if (gl)
     {
         localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {

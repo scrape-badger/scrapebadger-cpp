@@ -185,7 +185,7 @@ public:
     /// Search properties
     /// </summary>
     /// <remarks>
-    /// Search Redfin for for-sale / for-rent / recently-sold properties.
+    /// Search Redfin homes for sale: active and coming-soon listings.  There is no status filter: rentals and sold homes are not returned.
     /// </remarks>
     /// <param name="location">City/state, ZIP, address or neighborhood</param>
     /// <param name="page"> (optional, default to 0)</param>

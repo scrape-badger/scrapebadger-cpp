@@ -758,7 +758,7 @@ public:
     /// Stream formats
     /// </summary>
     /// <remarks>
-    /// Stream/format metadata (best-effort; media URLs may be PO-token gated).
+    /// Stream/format metadata (best-effort; YouTube may refuse direct downloads of some media URLs).
     /// </remarks>
     /// <param name="videoId"></param>
     /// <param name="client">IOS|ANDROID|WEB (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>

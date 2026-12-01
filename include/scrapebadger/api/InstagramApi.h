@@ -97,7 +97,7 @@ public:
     /// Get active stories
     /// </summary>
     /// <remarks>
-    /// Active stories (account pool only).
+    /// Active stories.
     /// </remarks>
     /// <param name="username"></param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -173,7 +173,7 @@ public:
     /// Get followers
     /// </summary>
     /// <remarks>
-    /// Followers list, paginated (account pool).
+    /// Followers list, paginated.
     /// </remarks>
     /// <param name="username"></param>
     /// <param name="amount"> (optional, default to 0)</param>
@@ -475,7 +475,7 @@ public:
     /// Recent hashtag posts
     /// </summary>
     /// <remarks>
-    /// 
+    /// Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
     /// </remarks>
     /// <param name="tag"></param>
     /// <param name="amount"> (optional, default to 0)</param>
@@ -575,7 +575,7 @@ public:
     /// Top hashtag posts
     /// </summary>
     /// <remarks>
-    /// 
+    /// Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
     /// </remarks>
     /// <param name="tag"></param>
     /// <param name="amount"> (optional, default to 0)</param>

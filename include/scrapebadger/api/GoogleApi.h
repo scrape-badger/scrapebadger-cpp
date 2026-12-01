@@ -105,7 +105,7 @@ public:
     /// <remarks>
     /// Return MLA, APA, Chicago, Harvard, and Vancouver citation formats for a paper.
     /// </remarks>
-    /// <param name="q">Cluster ID from a search result</param>
+    /// <param name="q">The &#x60;id&#x60; of a &#x60;/scholar/search&#x60; result, e.g. &#39;QEhbjTxy5DIJ&#39; (not &#x60;inline_links.versions.cluster_id&#x60;)</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -275,12 +275,12 @@ public:
     /// Google AI Mode search
     /// </summary>
     /// <remarks>
-    /// Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district, wherever the request exits from. Located answers echo a &#x60;location&#x60; object.
+    /// Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district. Located answers echo a &#x60;location&#x60; object.
     /// </remarks>
     /// <param name="q">Search query for AI-generated response</param>
-    /// <param name="gl">Google country (market) code. It shapes the answer; it does not pick the exit IP&#39;s country. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="gl">Google country (market) code. It shapes the answer. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="includeHtml">Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to false)</param>
+    /// <param name="includeHtml">Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to false)</param>
     /// <param name="location">Answer as if the user were here: a Google canonical location name (e.g. &#x60;Wonju-si,Gangwon-do,South Korea&#x60;), a Google criteria ID, or an unambiguous short name within &#x60;gl&#x60;. Use only one of location, uule, or lat/lon. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="uule">A Google UULE value in its &#x60;w+&#x60; (canonical name) or &#x60;j+&#x60; (coordinates) form. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="lat">Latitude of the user&#39;s location (with lon). (optional, default to 0.0)</param>
@@ -412,6 +412,7 @@ public:
     /// <param name="hl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="stops"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="maxPrice"> (optional, default to 0)</param>
+    /// <param name="sortBy">top (Google&#39;s order) | price (cheapest first) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="departureToken">A round-trip offer&#39;s departure_token; returns the return-leg flights for that selected outbound (round-trip only). (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -436,6 +437,7 @@ public:
         boost::optional<utility::string_t> hl,
         boost::optional<utility::string_t> stops,
         boost::optional<int32_t> maxPrice,
+        boost::optional<utility::string_t> sortBy,
         boost::optional<utility::string_t> departureToken,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
@@ -449,7 +451,7 @@ public:
     /// Google Lens visual search
     /// </summary>
     /// <remarks>
-    /// Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; (Scrapingdog parity alias) with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped (SCR-177, SCR-180).  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it (SCR-325).
+    /// Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped.  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it.
     /// </remarks>
     /// <param name="url">Public URL of the image to search visually</param>
     /// <param name="query">Optional text refinement (e.g. &#39;pizza&#39;) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -504,7 +506,7 @@ public:
     /// <param name="safe">Safe search: off or active (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="filter"> (optional, default to 0)</param>
     /// <param name="nfpr">Disable auto-correction (optional, default to 0)</param>
-    /// <param name="requireResolvedLinks">Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)</param>
+    /// <param name="requireResolvedLinks">Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)</param>
     /// <param name="output"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="oq">Original query sent to Google. Defaults to q; an empty string omits it. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="sourceid">Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -691,7 +693,7 @@ public:
     /// <param name="domain">Google domain (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="device">Device target: desktop, mobile, iphone, android, tablet (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="userAgent">Custom User-Agent (overrides device) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="requireResolvedLinks">Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)</param>
+    /// <param name="requireResolvedLinks">Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)</param>
     /// <param name="output">Response format: json (parsed) or html (raw SERP) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="location">City-level geo-targeting (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="lr">Language restrict (e.g. lang_en) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -806,6 +808,10 @@ public:
     /// <param name="propertyToken">Property token</param>
     /// <param name="checkIn">YYYY-MM-DD</param>
     /// <param name="checkOut">YYYY-MM-DD</param>
+    /// <param name="adults"> (optional, default to 0)</param>
+    /// <param name="currency">Accepted; rates are returned as Google shows them (no conversion) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -817,6 +823,10 @@ public:
         utility::string_t propertyToken,
         utility::string_t checkIn,
         utility::string_t checkOut,
+        boost::optional<int32_t> adults,
+        boost::optional<utility::string_t> currency,
+        boost::optional<utility::string_t> gl,
+        boost::optional<utility::string_t> hl,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
@@ -831,16 +841,17 @@ public:
     /// <remarks>
     /// Get deep product details from Google&#39;s immersive product page.
     /// </remarks>
-    /// <param name="productId">Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Scrapingdog-compatible.</param>
-    /// <param name="q">Original search query that surfaced the product. Required by Google&#39;s &#x60;&#x60;/async/oapv&#x60;&#x60; RPC.</param>
+    /// <param name="pageToken">The &#x60;&#x60;page_token&#x60;&#x60; of a &#x60;&#x60;/shopping/search&#x60;&#x60; result (also in its &#x60;&#x60;scrapebadger_product_detail_link&#x60;&#x60;). Carries the product, query and market, so &#x60;&#x60;product_id&#x60;&#x60; and &#x60;&#x60;q&#x60;&#x60; are not needed with it. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="productId">Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Required unless &#x60;&#x60;page_token&#x60;&#x60; is given. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="q">Original search query that surfaced the product. Required with &#x60;&#x60;product_id&#x60;&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="gl">Country code (ISO 3166 alpha-2) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="catalogId">Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (improves parity). (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="catalogId">Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (more complete results). (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="imageDocid">Optional &#x60;&#x60;imageDocid&#x60;&#x60; for higher-fidelity images. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="headlineOfferDocid">Optional &#x60;&#x60;headlineOfferDocid&#x60;&#x60; to pin the featured seller. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="mid">Optional Google Knowledge-Graph &#x60;&#x60;mid&#x60;&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="includeOffers">When true, fetch the full merchant-offer list via a secondary RPC (&#x60;&#x60;/async/piu_ps&#x60;&#x60;). Adds ~1 s. (optional, default to false)</param>
-    /// <param name="includeVariants">When true, fetch size/colour variants via a secondary RPC (&#x60;&#x60;/async/toy_v&#x60;&#x60;). Adds ~1 s. (optional, default to false)</param>
+    /// <param name="includeOffers">When true, also return the full merchant-offer list. Adds ~1 s. (optional, default to false)</param>
+    /// <param name="includeVariants">When true, also return size/colour variants. Adds ~1 s. (optional, default to false)</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -849,8 +860,9 @@ public:
     /// <param name="callbackUrl">Query form of &#x60;X-Callback-URL&#x60; (URL-encode it). Implies async; on its own the answer is an immediate &#x60;202&#x60; (wait 0). Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey2">Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     pplx::task<std::shared_ptr<AnyType>> googleImmersiveProductDetail(
-        utility::string_t productId,
-        utility::string_t q,
+        boost::optional<utility::string_t> pageToken,
+        boost::optional<utility::string_t> productId,
+        boost::optional<utility::string_t> q,
         boost::optional<utility::string_t> gl,
         boost::optional<utility::string_t> hl,
         boost::optional<utility::string_t> catalogId,
@@ -925,7 +937,7 @@ public:
     /// Multi-seller offers by barcode
     /// </summary>
     /// <remarks>
-    /// Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; (resolved via Google web search) or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60; (read straight off Google&#39;s product page, all seller pages fetched in parallel).
+    /// Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60;. A &#x60;&#x60;barcode&#x60;&#x60; that matches no product is a 404.
     /// </remarks>
     /// <param name="barcode">Product barcode — GTIN-8 / UPC-A / EAN-13 / GTIN-14 (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="catalogId">Google Shopping catalogid (the &#x60;catalog_id&#x60; on /shopping/search tiles, or &#x60;prds&#x3D;catalogid:&lt;id&gt;&#x60; in a Google Shopping URL). Alternative to &#x60;barcode&#x60;; exactly one of the two is required (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1011,7 +1023,7 @@ public:
     /// Related topics &amp; queries
     /// </summary>
     /// <remarks>
-    /// 
+    /// Related queries for a search term. Related topics are not available.
     /// </remarks>
     /// <param name="q">Search term</param>
     /// <param name="geo"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1087,13 +1099,24 @@ public:
     /// Search Google Jobs
     /// </summary>
     /// <remarks>
-    /// 
+    /// Search Google Jobs. Page with &#x60;next_page_token&#x60; until &#x60;pagination.next&#x60; is null.
     /// </remarks>
     /// <param name="q">Job title, keywords</param>
     /// <param name="location"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="jobType"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="datePosted"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="hl">Language code, e.g. &#39;de&#39; (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="language">Result language; overrides &#x60;hl&#x60; (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="country">Country code; overrides &#x60;gl&#x60; (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="domain">Google domain, e.g. google.de (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="jobType">FULLTIME | PARTTIME | CONTRACTOR | INTERN (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="datePosted">today | 3days | week | month (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="ltype">Work location: remote | work_from_home | hybrid | onsite (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="chips">Google Jobs filter chips, comma-separated (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="uds">A filter&#39;s &#x60;uds&#x60; token from the &#x60;filters&#x60; of a previous response (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="uule">Google UULE location (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="lrad">Search radius around the location (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="mode">serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers). (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="nextPageToken">&#x60;pagination.next&#x60; from the previous page (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1105,8 +1128,19 @@ public:
         utility::string_t q,
         boost::optional<utility::string_t> location,
         boost::optional<utility::string_t> gl,
+        boost::optional<utility::string_t> hl,
+        boost::optional<utility::string_t> language,
+        boost::optional<utility::string_t> country,
+        boost::optional<utility::string_t> domain,
         boost::optional<utility::string_t> jobType,
         boost::optional<utility::string_t> datePosted,
+        boost::optional<utility::string_t> ltype,
+        boost::optional<utility::string_t> chips,
+        boost::optional<utility::string_t> uds,
+        boost::optional<utility::string_t> uule,
+        boost::optional<utility::string_t> lrad,
+        boost::optional<utility::string_t> mode,
+        boost::optional<utility::string_t> nextPageToken,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
@@ -1181,7 +1215,7 @@ public:
     /// Search Google Scholar
     /// </summary>
     /// <remarks>
-    /// Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). Envelope carries &#x60;&#x60;scholar_results&#x60;&#x60; alias (Scrapingdog parity), &#x60;&#x60;related_searches&#x60;&#x60;, and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
+    /// Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). The envelope also carries the same list as &#x60;&#x60;scholar_results&#x60;&#x60;, plus &#x60;&#x60;related_searches&#x60;&#x60; and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
     /// </remarks>
     /// <param name="q">Search query for scholarly articles</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1251,14 +1285,16 @@ public:
     /// Search hotels
     /// </summary>
     /// <remarks>
-    /// 
+    /// Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
     /// </remarks>
     /// <param name="q">Location or hotel name</param>
     /// <param name="checkIn">YYYY-MM-DD</param>
     /// <param name="checkOut">YYYY-MM-DD</param>
     /// <param name="adults"> (optional, default to 0)</param>
+    /// <param name="children"> (optional, default to 0)</param>
     /// <param name="currency"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1271,8 +1307,10 @@ public:
         utility::string_t checkIn,
         utility::string_t checkOut,
         boost::optional<int32_t> adults,
+        boost::optional<int32_t> children,
         boost::optional<utility::string_t> currency,
         boost::optional<utility::string_t> gl,
+        boost::optional<utility::string_t> hl,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
@@ -1285,20 +1323,20 @@ public:
     /// Search patents
     /// </summary>
     /// <remarks>
-    /// 
+    /// Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
     /// </remarks>
     /// <param name="q">Search query (Boolean logic supported)</param>
     /// <param name="page"> (optional, default to 0)</param>
     /// <param name="num"> (optional, default to 0)</param>
     /// <param name="sort">&#39;new&#39; or &#39;old&#39; (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="inventor">Inventor name(s) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="assignee">Assignee / company name(s) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="country">Country code (US, EP, WO, …) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="inventor">Inventor name(s), comma-separated (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="assignee">Assignee / company name(s), comma-separated (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="country">Country code(s), comma-separated (US, EP, WO, …) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="language">Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="status">GRANT or APPLICATION (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="patentType">PATENT or DESIGN (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="before">Before date YYYYMMDD (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="after">After date YYYYMMDD (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="before">Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="after">After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1335,9 +1373,9 @@ public:
     /// </remarks>
     /// <param name="q">Product search query</param>
     /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="minPrice"> (optional, default to 0)</param>
-    /// <param name="maxPrice"> (optional, default to 0)</param>
-    /// <param name="sortBy"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="minPrice">Minimum price (optional, default to 0)</param>
+    /// <param name="maxPrice">Maximum price; below &#x60;min_price&#x60; is a 422 (optional, default to 0)</param>
+    /// <param name="sortBy">price_low | price_high | rating (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1363,12 +1401,12 @@ public:
     /// Search Scholar author profiles
     /// </summary>
     /// <remarks>
-    /// Search Google Scholar for author profiles by name.
+    /// Search Google Scholar for author profiles by name. No matching profile is a 404.
     /// </remarks>
     /// <param name="mauthors">Author name query (e.g. &#39;Geoffrey Hinton&#39;)</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="afterAuthor">Pagination token (next page) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="beforeAuthor">Pagination token (previous page) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="afterAuthor">Next-page token from a previous response (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="beforeAuthor">Previous-page token from a previous response (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>

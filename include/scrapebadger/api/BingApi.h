@@ -201,7 +201,7 @@ public:
     /// Web search
     /// </summary>
     /// <remarks>
-    /// Bing web SERP — organic results, ads, related searches and total count.
+    /// Bing web SERP — organic results, ads, related searches and total count.  Each ad carries its &#x60;block&#x60; on the page (top, middle, bottom or right). &#x60;total_results&#x60; is null when Bing shows no result count.
     /// </remarks>
     /// <param name="query">Search keywords, e.g. &#39;coffee machine&#39;</param>
     /// <param name="market">Bing market code, e.g. &#39;en-US&#39;, &#39;en-GB&#39;, &#39;de-DE&#39;. See /markets. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>

@@ -121,7 +121,7 @@ public:
     /// Get listing engagement stats
     /// </summary>
     /// <remarks>
-    /// Engagement counters for a listing: views, email contacts, sent-to-friend, favourites.
+    /// Engagement counters for a listing: views, email contacts, sent-to-friend, favourites.  Idealista shows these counters only to the listing&#39;s own advertiser; for any other listing the answer is an unbilled 404.
     /// </remarks>
     /// <param name="propertyCode"></param>
     /// <param name="market">es|it|pt (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>

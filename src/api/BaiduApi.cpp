@@ -200,7 +200,7 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduImageSearch(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduNewsSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduNewsSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -247,6 +247,10 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduNewsSearch(utility::str
     if (page)
     {
         localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
+    }
+    if (sort)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("sort")] = ApiClient::parameterToString(*sort);
     }
     if (prefer)
     {
@@ -625,7 +629,7 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduScraperHealthCheckHead(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduWebSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<int32_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduWebSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<int32_t> num, boost::optional<utility::string_t> language, boost::optional<int32_t> timeFrom, boost::optional<int32_t> timeTo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -676,6 +680,18 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduWebSearch(utility::stri
     if (num)
     {
         localVarQueryParams[utility::conversions::to_string_t("num")] = ApiClient::parameterToString(*num);
+    }
+    if (language)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("language")] = ApiClient::parameterToString(*language);
+    }
+    if (timeFrom)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("time_from")] = ApiClient::parameterToString(*timeFrom);
+    }
+    if (timeTo)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("time_to")] = ApiClient::parameterToString(*timeTo);
     }
     if (prefer)
     {
