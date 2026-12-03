@@ -674,7 +674,7 @@ public:
     /// </remarks>
     /// <param name="query">Search keywords</param>
     /// <param name="type">video|channel|playlist|movie|all (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="sortBy">relevance|date|views|rating (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="sortBy">relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="uploadDate">hour|today|week|month|year (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="duration">short|medium|long (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="features">hd,4k,360,vr180,3d,hdr,cc,subtitles,live (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>

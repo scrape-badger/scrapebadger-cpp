@@ -5647,7 +5647,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleMapsPlaces(utility::string_t q, boost::optional<utility::string_t> ll, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int32_t> start, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleMapsPlaces(utility::string_t q, boost::optional<utility::string_t> ll, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int32_t> start, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5706,6 +5706,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleMapsPlaces(uti
     if (start)
     {
         localVarQueryParams[utility::conversions::to_string_t("start")] = ApiClient::parameterToString(*start);
+    }
+    if (page)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
     }
     if (prefer)
     {
@@ -6363,7 +6367,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::string_t q, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::string_t q, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> sortBy, boost::optional<int32_t> minPrice, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> hotelClass, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6432,6 +6436,22 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::stri
     if (hl)
     {
         localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (sortBy)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("sort_by")] = ApiClient::parameterToString(*sortBy);
+    }
+    if (minPrice)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("min_price")] = ApiClient::parameterToString(*minPrice);
+    }
+    if (maxPrice)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("max_price")] = ApiClient::parameterToString(*maxPrice);
+    }
+    if (hotelClass)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hotel_class")] = ApiClient::parameterToString(*hotelClass);
     }
     if (prefer)
     {

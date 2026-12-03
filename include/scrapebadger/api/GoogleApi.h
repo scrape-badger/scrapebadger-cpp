@@ -491,7 +491,7 @@ public:
     /// Google Light web search
     /// </summary>
     /// <remarks>
-    /// Organic results and related searches only. Costs 10 credits per successful uncached request, compared with 20 credits for regular Google Search. Light always skips rich SERP blocks; mode and ai_overview cannot enable them.
+    /// Google web results only: organic results, each with the result&#39;s own URL.  Costs 10 credits per successful request, compared with 20 credits for Google Search. Failed requests are not billed. A typical response takes about 1 second.  The JSON has &#x60;search_parameters&#x60;, &#x60;search_metadata&#x60;, &#x60;search_information&#x60; (&#x60;query_displayed&#x60;, &#x60;url&#x60;), &#x60;organic_results&#x60; and &#x60;pagination&#x60; (&#x60;current&#x60;). Each organic result has &#x60;position&#x60;, &#x60;title&#x60;, &#x60;link&#x60;, &#x60;displayed_link&#x60;, &#x60;snippet&#x60;, &#x60;rank&#x60; and &#x60;page_rank&#x60;. Fields without a value are left out, never null, so a result can lack &#x60;displayed_link&#x60; or &#x60;snippet&#x60;. &#x60;organic_results&#x60; is &#x60;[]&#x60; when Google has no results for the query.  &#x60;link&#x60; is always the result&#39;s own URL. Light results have no &#x60;link_token&#x60;, so they never need &#x60;POST /v1/google/resolve&#x60;.  &#x60;num&#x60; (1-100), &#x60;start&#x60;, &#x60;site:&#x60; and &#x60;inurl:&#x60;, location (&#x60;location&#x60;, &#x60;uule&#x60;, or &#x60;lat&#x60;/&#x60;lon&#x60;/&#x60;radius&#x60;), &#x60;gl&#x60;, &#x60;hl&#x60;, &#x60;safe&#x60;, &#x60;tbs&#x60;, &#x60;lr&#x60;, &#x60;cr&#x60;, &#x60;nfpr&#x60;, &#x60;filter&#x60; and the &#x60;as_*&#x60; parameters all apply. &#x60;device&#x60; and &#x60;user_agent&#x60; are echoed in &#x60;search_metadata&#x60; but do not change the results. &#x60;output&#x3D;html&#x60; returns Google&#39;s results page HTML instead of JSON.  Light has no ads, Knowledge Graph, AI Overview, People Also Ask, local results, news, videos or related searches: use &#x60;GET /v1/google/search&#x60; for those. &#x60;tbm&#x60;, &#x60;udm&#x60; other than &#x60;14&#x60; or &#x60;web&#x60;, &#x60;ludocid&#x60;, &#x60;lsig&#x60;, &#x60;kgmid&#x60;, &#x60;ibp&#x60; and &#x60;uds&#x60; answer 422. A 503 with &#x60;Retry-After: 1&#x60; means the results could not be fetched this time. It is not billed, so retry.
     /// </remarks>
     /// <param name="q">Search query (supports Google operators)</param>
     /// <param name="gl">Country code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -506,7 +506,7 @@ public:
     /// <param name="safe">Safe search: off or active (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="filter"> (optional, default to 0)</param>
     /// <param name="nfpr">Disable auto-correction (optional, default to 0)</param>
-    /// <param name="requireResolvedLinks">Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)</param>
+    /// <param name="requireResolvedLinks">Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It changes nothing here: Light links are always the result&#39;s own URL. (optional, default to false)</param>
     /// <param name="output"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="oq">Original query sent to Google. Defaults to q; an empty string omits it. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="sourceid">Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -516,8 +516,8 @@ public:
     /// <param name="lon">Longitude; supply together with lat. (optional, default to 0.0)</param>
     /// <param name="radius">Location accuracy in meters; requires lat/lon or a named city with a known center. (optional, default to 0.0)</param>
     /// <param name="colorScheme">Google color scheme. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="tbm">Google search type. Use output&#x3D;html for verticals; dedicated APIs provide parsed vertical results. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="udm">Google result filter: web or 14 for web, 18 for forums. Other verticals require output&#x3D;html. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="tbm">Not supported on Light: any value answers 422. Light returns web results only; use &#x60;GET /v1/google/search&#x60; or a dedicated API for other search types. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="udm">Only 14 or web (web results) is accepted; any other value answers 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="noCache">Ignored: responses are never cached. (optional, default to false)</param>
     /// <param name="asDt">Site restriction mode: i includes, e excludes as_sitesearch. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="asEpq">Exact phrase. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -530,15 +530,15 @@ public:
     /// <param name="asQdr">Time range, such as d, w, m or y1. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="asRq">Related URL; availability depends on Google. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="asSitesearch">Restrict results to a site. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="device">Device target. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="userAgent">Custom User-Agent. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="device">Accepted and echoed in &#x60;search_metadata.requested_device&#x60;. Does not change Light results. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="userAgent">Accepted; &#x60;search_metadata.custom_user_agent&#x60; says whether it was sent. Does not change Light results. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="cr">Country restrict. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="ludocid">Place CID. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="lsig">Map view ID. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="kgmid">Knowledge Graph entity ID. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="ludocid">Place CID. Not supported on Light: answers 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="lsig">Map view ID. Not supported on Light: answers 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="kgmid">Knowledge Graph entity ID. Not supported on Light: answers 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="si">Cached Google parameters. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="ibp">Layout control. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="uds">Google filter string. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="ibp">Layout control. Not supported on Light: answers 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="uds">Google filter string. Not supported on Light: answers 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -809,7 +809,7 @@ public:
     /// <param name="checkIn">YYYY-MM-DD</param>
     /// <param name="checkOut">YYYY-MM-DD</param>
     /// <param name="adults"> (optional, default to 0)</param>
-    /// <param name="currency">Accepted; rates are returned as Google shows them (no conversion) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="currency">ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1049,7 +1049,7 @@ public:
     /// Resolve
     /// </summary>
     /// <remarks>
-    /// Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; and &#x60;GET /v1/google/light/search&#x60; give every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
+    /// Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; gives every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call. &#x60;GET /v1/google/light/search&#x60; results always carry their own URL and never need this endpoint.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
     /// </remarks>
     /// <param name="googleResolveRequest"></param>
     pplx::task<std::shared_ptr<GoogleResolveResponse>> googleResolve(
@@ -1160,6 +1160,7 @@ public:
     /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="hl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="start"> (optional, default to 0)</param>
+    /// <param name="page">1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional, default to 0)</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1173,6 +1174,7 @@ public:
         boost::optional<utility::string_t> gl,
         boost::optional<utility::string_t> hl,
         boost::optional<int32_t> start,
+        boost::optional<int32_t> page,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
@@ -1285,16 +1287,20 @@ public:
     /// Search hotels
     /// </summary>
     /// <remarks>
-    /// Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
+    /// Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. &#x60;sort_by&#x60;, &#x60;min_price&#x60;/&#x60;max_price&#x60; and &#x60;hotel_class&#x60; filter and order the list the way Google Hotels&#39; own filters do; rates come in &#x60;currency&#x60;. A value Google cannot apply is a 422.
     /// </remarks>
     /// <param name="q">Location or hotel name</param>
     /// <param name="checkIn">YYYY-MM-DD</param>
     /// <param name="checkOut">YYYY-MM-DD</param>
     /// <param name="adults"> (optional, default to 0)</param>
     /// <param name="children"> (optional, default to 0)</param>
-    /// <param name="currency"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="currency">ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="gl"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="hl">Language code (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="sortBy">Order of the results, as Google Hotels&#39; Sort by menu: relevance (default), lowest price, highest rating, most reviewed (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="minPrice">Lowest nightly rate to keep, in whole units of &#x60;currency&#x60; (optional, default to 0)</param>
+    /// <param name="maxPrice">Highest nightly rate to keep, in whole units of &#x60;currency&#x60;; not below min_price (optional, default to 0)</param>
+    /// <param name="hotelClass">Star classes to keep, 2 to 5: one (&#x60;4&#x60;) or a comma-separated list (&#x60;4,5&#x60;) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1311,6 +1317,10 @@ public:
         boost::optional<utility::string_t> currency,
         boost::optional<utility::string_t> gl,
         boost::optional<utility::string_t> hl,
+        boost::optional<utility::string_t> sortBy,
+        boost::optional<int32_t> minPrice,
+        boost::optional<int32_t> maxPrice,
+        boost::optional<utility::string_t> hotelClass,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,

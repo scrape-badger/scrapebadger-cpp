@@ -284,9 +284,9 @@ public:
     /// Search Leboncoin classifieds (France; scope by region/department/city).
     /// </remarks>
     /// <param name="text">Free-text query (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="category">Category id (see /categories) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="regionId">Region id (see /regions) (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="departmentId">Department id, e.g. 75 (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="category">Category id, key or label from /categories, e.g. 2 or voitures (cars). A value Leboncoin cannot filter by is a 422. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="regionId">Region id, key or name from /regions, e.g. 12 or Ile-de-France (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
+    /// <param name="departmentId">Department id or name from /departments, e.g. 75 or Paris. An overseas department searches its region; Leboncoin has no departments in Corsica (use region_id&#x3D;9). (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="city"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="zipcode"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="priceMin"> (optional, default to 0)</param>
