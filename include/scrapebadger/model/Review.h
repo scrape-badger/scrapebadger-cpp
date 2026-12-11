@@ -21,7 +21,11 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/model/Reply.h"
+#include "scrapebadger/model/Consumer.h"
 #include "scrapebadger/AnyType.h"
+#include <cpprest/details/basic_types.h>
+#include <map>
 
 namespace org {
 namespace openapitools {
@@ -54,8 +58,184 @@ public:
     /////////////////////////////////////////////
     /// Review members
 
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getId() const;
+    bool idIsSet() const;
+    void unsetId();
+
+    void setId(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getUrl() const;
+    bool urlIsSet() const;
+    void unsetUrl();
+
+    void setUrl(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getTitle() const;
+    bool titleIsSet() const;
+    void unsetTitle();
+
+    void setTitle(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getText() const;
+    bool textIsSet() const;
+    void unsetText();
+
+    void setText(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getRating() const;
+    bool ratingIsSet() const;
+    void unsetRating();
+
+    void setRating(int32_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getLanguage() const;
+    bool languageIsSet() const;
+    void unsetLanguage();
+
+    void setLanguage(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getPublishedAt() const;
+    bool publishedAtIsSet() const;
+    void unsetPublished_at();
+
+    void setPublishedAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getExperiencedAt() const;
+    bool experiencedAtIsSet() const;
+    void unsetExperienced_at();
+
+    void setExperiencedAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getUpdatedAt() const;
+    bool updatedAtIsSet() const;
+    void unsetUpdated_at();
+
+    void setUpdatedAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getLikes() const;
+    bool likesIsSet() const;
+    void unsetLikes();
+
+    void setLikes(int32_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getSource() const;
+    bool sourceIsSet() const;
+    void unsetSource();
+
+    void setSource(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isIsVerified() const;
+    bool isVerifiedIsSet() const;
+    void unsetIs_verified();
+
+    void setIsVerified(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getVerificationLevel() const;
+    bool verificationLevelIsSet() const;
+    void unsetVerification_level();
+
+    void setVerificationLevel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getVerificationSource() const;
+    bool verificationSourceIsSet() const;
+    void unsetVerification_source();
+
+    void setVerificationSource(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::shared_ptr<Consumer> getConsumer() const;
+    bool consumerIsSet() const;
+    void unsetConsumer();
+
+    void setConsumer(const std::shared_ptr<Consumer>& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::shared_ptr<Reply> getReply() const;
+    bool replyIsSet() const;
+    void unsetReply();
+
+    void setReply(const std::shared_ptr<Reply>& value);
+
 
 protected:
+    utility::string_t m_Id;
+    bool m_IdIsSet;
+    utility::string_t m_Url;
+    bool m_UrlIsSet;
+    utility::string_t m_Title;
+    bool m_TitleIsSet;
+    utility::string_t m_Text;
+    bool m_TextIsSet;
+    int32_t m_Rating;
+    bool m_RatingIsSet;
+    utility::string_t m_Language;
+    bool m_LanguageIsSet;
+    utility::string_t m_Published_at;
+    bool m_Published_atIsSet;
+    utility::string_t m_Experienced_at;
+    bool m_Experienced_atIsSet;
+    utility::string_t m_Updated_at;
+    bool m_Updated_atIsSet;
+    int32_t m_Likes;
+    bool m_LikesIsSet;
+    utility::string_t m_Source;
+    bool m_SourceIsSet;
+    bool m_Is_verified;
+    bool m_Is_verifiedIsSet;
+    utility::string_t m_Verification_level;
+    bool m_Verification_levelIsSet;
+    utility::string_t m_Verification_source;
+    bool m_Verification_sourceIsSet;
+    std::shared_ptr<Consumer> m_Consumer;
+    bool m_ConsumerIsSet;
+    std::shared_ptr<Reply> m_Reply;
+    bool m_ReplyIsSet;
 };
 
 

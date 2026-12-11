@@ -22,6 +22,12 @@ namespace model {
 
 Language::Language()
 {
+    m_Code = utility::conversions::to_string_t("");
+    m_CodeIsSet = false;
+    m_Name = utility::conversions::to_string_t("");
+    m_NameIsSet = false;
+    m_Review_count = 0;
+    m_Review_countIsSet = false;
 }
 
 Language::~Language()
@@ -38,6 +44,18 @@ web::json::value Language::toJson() const
 
     web::json::value val = web::json::value::object();
     
+    if(m_CodeIsSet)
+    {
+        val[utility::conversions::to_string_t(U("code"))] = ModelBase::toJson(m_Code);
+    }
+    if(m_NameIsSet)
+    {
+        val[utility::conversions::to_string_t(U("name"))] = ModelBase::toJson(m_Name);
+    }
+    if(m_Review_countIsSet)
+    {
+        val[utility::conversions::to_string_t(U("review_count"))] = ModelBase::toJson(m_Review_count);
+    }
 
     return val;
 }
@@ -46,6 +64,36 @@ bool Language::fromJson(const web::json::value& val)
 {
     bool ok = true;
     
+    if(val.has_field(utility::conversions::to_string_t(U("code"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("code")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCode;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCode);
+            setCode(refVal_setCode);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("name"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("name")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setName;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setName);
+            setName(refVal_setName);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("review_count"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setReviewCount;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCount);
+            setReviewCount(refVal_setReviewCount);
+        }
+    }
     return ok;
 }
 
@@ -55,6 +103,18 @@ void Language::toMultipart(std::shared_ptr<MultipartFormData> multipart, const u
     if(namePrefix.size() > 0 && namePrefix.substr(namePrefix.size() - 1) != utility::conversions::to_string_t(U(".")))
     {
         namePrefix += utility::conversions::to_string_t(U("."));
+    }
+    if(m_CodeIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("code")), m_Code));
+    }
+    if(m_NameIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("name")), m_Name));
+    }
+    if(m_Review_countIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("review_count")), m_Review_count));
     }
 }
 
@@ -67,9 +127,87 @@ bool Language::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const
         namePrefix += utility::conversions::to_string_t(U("."));
     }
 
+    if(multipart->hasContent(utility::conversions::to_string_t(U("code"))))
+    {
+        utility::string_t refVal_setCode;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("code"))), refVal_setCode );
+        setCode(refVal_setCode);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("name"))))
+    {
+        utility::string_t refVal_setName;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("name"))), refVal_setName );
+        setName(refVal_setName);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("review_count"))))
+    {
+        int32_t refVal_setReviewCount;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count"))), refVal_setReviewCount );
+        setReviewCount(refVal_setReviewCount);
+    }
     return ok;
 }
 
+utility::string_t Language::getCode() const
+{
+    return m_Code;
+}
+
+void Language::setCode(const utility::string_t& value)
+{
+    m_Code = value;
+    m_CodeIsSet = true;
+}
+
+bool Language::codeIsSet() const
+{
+    return m_CodeIsSet;
+}
+
+void Language::unsetCode()
+{
+    m_CodeIsSet = false;
+}
+utility::string_t Language::getName() const
+{
+    return m_Name;
+}
+
+void Language::setName(const utility::string_t& value)
+{
+    m_Name = value;
+    m_NameIsSet = true;
+}
+
+bool Language::nameIsSet() const
+{
+    return m_NameIsSet;
+}
+
+void Language::unsetName()
+{
+    m_NameIsSet = false;
+}
+int32_t Language::getReviewCount() const
+{
+    return m_Review_count;
+}
+
+void Language::setReviewCount(int32_t value)
+{
+    m_Review_count = value;
+    m_Review_countIsSet = true;
+}
+
+bool Language::reviewCountIsSet() const
+{
+    return m_Review_countIsSet;
+}
+
+void Language::unsetReview_count()
+{
+    m_Review_countIsSet = false;
+}
 }
 }
 }

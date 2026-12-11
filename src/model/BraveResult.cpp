@@ -334,7 +334,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("language")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Language> refVal_setLanguage;
+            std::shared_ptr<Language_1> refVal_setLanguage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLanguage);
             setLanguage(refVal_setLanguage);
         }
@@ -514,7 +514,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("location")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Location> refVal_setLocation;
+            std::shared_ptr<Location_1> refVal_setLocation;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLocation);
             setLocation(refVal_setLocation);
         }
@@ -564,7 +564,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Review> refVal_setReview;
+            std::shared_ptr<Review_1> refVal_setReview;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReview);
             setReview(refVal_setReview);
         }
@@ -912,7 +912,7 @@ bool BraveResult::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("language"))))
     {
-        std::shared_ptr<Language> refVal_setLanguage;
+        std::shared_ptr<Language_1> refVal_setLanguage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("language"))), refVal_setLanguage );
         setLanguage(refVal_setLanguage);
     }
@@ -1020,7 +1020,7 @@ bool BraveResult::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("location"))))
     {
-        std::shared_ptr<Location> refVal_setLocation;
+        std::shared_ptr<Location_1> refVal_setLocation;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("location"))), refVal_setLocation );
         setLocation(refVal_setLocation);
     }
@@ -1050,7 +1050,7 @@ bool BraveResult::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review"))))
     {
-        std::shared_ptr<Review> refVal_setReview;
+        std::shared_ptr<Review_1> refVal_setReview;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review"))), refVal_setReview );
         setReview(refVal_setReview);
     }
@@ -1263,12 +1263,12 @@ void BraveResult::unsetSite_name()
 {
     m_Site_nameIsSet = false;
 }
-std::shared_ptr<Language> BraveResult::getLanguage() const
+std::shared_ptr<Language_1> BraveResult::getLanguage() const
 {
     return m_Language;
 }
 
-void BraveResult::setLanguage(const std::shared_ptr<Language>& value)
+void BraveResult::setLanguage(const std::shared_ptr<Language_1>& value)
 {
     m_Language = value;
     m_LanguageIsSet = true;
@@ -1623,12 +1623,12 @@ void BraveResult::unsetOrganization()
 {
     m_OrganizationIsSet = false;
 }
-std::shared_ptr<Location> BraveResult::getLocation() const
+std::shared_ptr<Location_1> BraveResult::getLocation() const
 {
     return m_Location;
 }
 
-void BraveResult::setLocation(const std::shared_ptr<Location>& value)
+void BraveResult::setLocation(const std::shared_ptr<Location_1>& value)
 {
     m_Location = value;
     m_LocationIsSet = true;
@@ -1723,12 +1723,12 @@ void BraveResult::unsetRecipe()
 {
     m_RecipeIsSet = false;
 }
-std::shared_ptr<Review> BraveResult::getReview() const
+std::shared_ptr<Review_1> BraveResult::getReview() const
 {
     return m_Review;
 }
 
-void BraveResult::setReview(const std::shared_ptr<Review>& value)
+void BraveResult::setReview(const std::shared_ptr<Review_1>& value)
 {
     m_Review = value;
     m_ReviewIsSet = true;

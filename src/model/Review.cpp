@@ -22,6 +22,36 @@ namespace model {
 
 Review::Review()
 {
+    m_Id = utility::conversions::to_string_t("");
+    m_IdIsSet = false;
+    m_Url = utility::conversions::to_string_t("");
+    m_UrlIsSet = false;
+    m_Title = utility::conversions::to_string_t("");
+    m_TitleIsSet = false;
+    m_Text = utility::conversions::to_string_t("");
+    m_TextIsSet = false;
+    m_Rating = 0;
+    m_RatingIsSet = false;
+    m_Language = utility::conversions::to_string_t("");
+    m_LanguageIsSet = false;
+    m_Published_at = utility::conversions::to_string_t("");
+    m_Published_atIsSet = false;
+    m_Experienced_at = utility::conversions::to_string_t("");
+    m_Experienced_atIsSet = false;
+    m_Updated_at = utility::conversions::to_string_t("");
+    m_Updated_atIsSet = false;
+    m_Likes = 0;
+    m_LikesIsSet = false;
+    m_Source = utility::conversions::to_string_t("");
+    m_SourceIsSet = false;
+    m_Is_verified = false;
+    m_Is_verifiedIsSet = false;
+    m_Verification_level = utility::conversions::to_string_t("");
+    m_Verification_levelIsSet = false;
+    m_Verification_source = utility::conversions::to_string_t("");
+    m_Verification_sourceIsSet = false;
+    m_ConsumerIsSet = false;
+    m_ReplyIsSet = false;
 }
 
 Review::~Review()
@@ -38,6 +68,70 @@ web::json::value Review::toJson() const
 
     web::json::value val = web::json::value::object();
     
+    if(m_IdIsSet)
+    {
+        val[utility::conversions::to_string_t(U("id"))] = ModelBase::toJson(m_Id);
+    }
+    if(m_UrlIsSet)
+    {
+        val[utility::conversions::to_string_t(U("url"))] = ModelBase::toJson(m_Url);
+    }
+    if(m_TitleIsSet)
+    {
+        val[utility::conversions::to_string_t(U("title"))] = ModelBase::toJson(m_Title);
+    }
+    if(m_TextIsSet)
+    {
+        val[utility::conversions::to_string_t(U("text"))] = ModelBase::toJson(m_Text);
+    }
+    if(m_RatingIsSet)
+    {
+        val[utility::conversions::to_string_t(U("rating"))] = ModelBase::toJson(m_Rating);
+    }
+    if(m_LanguageIsSet)
+    {
+        val[utility::conversions::to_string_t(U("language"))] = ModelBase::toJson(m_Language);
+    }
+    if(m_Published_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("published_at"))] = ModelBase::toJson(m_Published_at);
+    }
+    if(m_Experienced_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("experienced_at"))] = ModelBase::toJson(m_Experienced_at);
+    }
+    if(m_Updated_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("updated_at"))] = ModelBase::toJson(m_Updated_at);
+    }
+    if(m_LikesIsSet)
+    {
+        val[utility::conversions::to_string_t(U("likes"))] = ModelBase::toJson(m_Likes);
+    }
+    if(m_SourceIsSet)
+    {
+        val[utility::conversions::to_string_t(U("source"))] = ModelBase::toJson(m_Source);
+    }
+    if(m_Is_verifiedIsSet)
+    {
+        val[utility::conversions::to_string_t(U("is_verified"))] = ModelBase::toJson(m_Is_verified);
+    }
+    if(m_Verification_levelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("verification_level"))] = ModelBase::toJson(m_Verification_level);
+    }
+    if(m_Verification_sourceIsSet)
+    {
+        val[utility::conversions::to_string_t(U("verification_source"))] = ModelBase::toJson(m_Verification_source);
+    }
+    if(m_ConsumerIsSet)
+    {
+        val[utility::conversions::to_string_t(U("consumer"))] = ModelBase::toJson(m_Consumer);
+    }
+    if(m_ReplyIsSet)
+    {
+        val[utility::conversions::to_string_t(U("reply"))] = ModelBase::toJson(m_Reply);
+    }
 
     return val;
 }
@@ -46,6 +140,166 @@ bool Review::fromJson(const web::json::value& val)
 {
     bool ok = true;
     
+    if(val.has_field(utility::conversions::to_string_t(U("id"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setId;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setId);
+            setId(refVal_setId);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("url"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("url")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setUrl;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setUrl);
+            setUrl(refVal_setUrl);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("title"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("title")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setTitle;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setTitle);
+            setTitle(refVal_setTitle);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("text"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("text")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setText;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setText);
+            setText(refVal_setText);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("rating"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setRating;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setRating);
+            setRating(refVal_setRating);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("language"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("language")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setLanguage;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setLanguage);
+            setLanguage(refVal_setLanguage);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("published_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("published_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setPublishedAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setPublishedAt);
+            setPublishedAt(refVal_setPublishedAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("experienced_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("experienced_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setExperiencedAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setExperiencedAt);
+            setExperiencedAt(refVal_setExperiencedAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("updated_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("updated_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setUpdatedAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setUpdatedAt);
+            setUpdatedAt(refVal_setUpdatedAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("likes"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("likes")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setLikes;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setLikes);
+            setLikes(refVal_setLikes);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("source"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("source")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setSource;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSource);
+            setSource(refVal_setSource);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("is_verified"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("is_verified")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setIsVerified;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setIsVerified);
+            setIsVerified(refVal_setIsVerified);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("verification_level"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("verification_level")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setVerificationLevel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setVerificationLevel);
+            setVerificationLevel(refVal_setVerificationLevel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("verification_source"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("verification_source")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setVerificationSource;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setVerificationSource);
+            setVerificationSource(refVal_setVerificationSource);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("consumer"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("consumer")));
+        if(!fieldValue.is_null())
+        {
+            std::shared_ptr<Consumer> refVal_setConsumer;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setConsumer);
+            setConsumer(refVal_setConsumer);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("reply"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("reply")));
+        if(!fieldValue.is_null())
+        {
+            std::shared_ptr<Reply> refVal_setReply;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setReply);
+            setReply(refVal_setReply);
+        }
+    }
     return ok;
 }
 
@@ -55,6 +309,70 @@ void Review::toMultipart(std::shared_ptr<MultipartFormData> multipart, const uti
     if(namePrefix.size() > 0 && namePrefix.substr(namePrefix.size() - 1) != utility::conversions::to_string_t(U(".")))
     {
         namePrefix += utility::conversions::to_string_t(U("."));
+    }
+    if(m_IdIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("id")), m_Id));
+    }
+    if(m_UrlIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("url")), m_Url));
+    }
+    if(m_TitleIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("title")), m_Title));
+    }
+    if(m_TextIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("text")), m_Text));
+    }
+    if(m_RatingIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("rating")), m_Rating));
+    }
+    if(m_LanguageIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("language")), m_Language));
+    }
+    if(m_Published_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("published_at")), m_Published_at));
+    }
+    if(m_Experienced_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("experienced_at")), m_Experienced_at));
+    }
+    if(m_Updated_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("updated_at")), m_Updated_at));
+    }
+    if(m_LikesIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("likes")), m_Likes));
+    }
+    if(m_SourceIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("source")), m_Source));
+    }
+    if(m_Is_verifiedIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("is_verified")), m_Is_verified));
+    }
+    if(m_Verification_levelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("verification_level")), m_Verification_level));
+    }
+    if(m_Verification_sourceIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("verification_source")), m_Verification_source));
+    }
+    if(m_ConsumerIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("consumer")), m_Consumer));
+    }
+    if(m_ReplyIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("reply")), m_Reply));
     }
 }
 
@@ -67,9 +385,425 @@ bool Review::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const u
         namePrefix += utility::conversions::to_string_t(U("."));
     }
 
+    if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
+    {
+        utility::string_t refVal_setId;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
+        setId(refVal_setId);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("url"))))
+    {
+        utility::string_t refVal_setUrl;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("url"))), refVal_setUrl );
+        setUrl(refVal_setUrl);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("title"))))
+    {
+        utility::string_t refVal_setTitle;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("title"))), refVal_setTitle );
+        setTitle(refVal_setTitle);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("text"))))
+    {
+        utility::string_t refVal_setText;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("text"))), refVal_setText );
+        setText(refVal_setText);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("rating"))))
+    {
+        int32_t refVal_setRating;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating"))), refVal_setRating );
+        setRating(refVal_setRating);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("language"))))
+    {
+        utility::string_t refVal_setLanguage;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("language"))), refVal_setLanguage );
+        setLanguage(refVal_setLanguage);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("published_at"))))
+    {
+        utility::string_t refVal_setPublishedAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("published_at"))), refVal_setPublishedAt );
+        setPublishedAt(refVal_setPublishedAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("experienced_at"))))
+    {
+        utility::string_t refVal_setExperiencedAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("experienced_at"))), refVal_setExperiencedAt );
+        setExperiencedAt(refVal_setExperiencedAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("updated_at"))))
+    {
+        utility::string_t refVal_setUpdatedAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("updated_at"))), refVal_setUpdatedAt );
+        setUpdatedAt(refVal_setUpdatedAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("likes"))))
+    {
+        int32_t refVal_setLikes;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("likes"))), refVal_setLikes );
+        setLikes(refVal_setLikes);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("source"))))
+    {
+        utility::string_t refVal_setSource;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("source"))), refVal_setSource );
+        setSource(refVal_setSource);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("is_verified"))))
+    {
+        bool refVal_setIsVerified;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("is_verified"))), refVal_setIsVerified );
+        setIsVerified(refVal_setIsVerified);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("verification_level"))))
+    {
+        utility::string_t refVal_setVerificationLevel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("verification_level"))), refVal_setVerificationLevel );
+        setVerificationLevel(refVal_setVerificationLevel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("verification_source"))))
+    {
+        utility::string_t refVal_setVerificationSource;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("verification_source"))), refVal_setVerificationSource );
+        setVerificationSource(refVal_setVerificationSource);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("consumer"))))
+    {
+        std::shared_ptr<Consumer> refVal_setConsumer;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("consumer"))), refVal_setConsumer );
+        setConsumer(refVal_setConsumer);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("reply"))))
+    {
+        std::shared_ptr<Reply> refVal_setReply;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("reply"))), refVal_setReply );
+        setReply(refVal_setReply);
+    }
     return ok;
 }
 
+utility::string_t Review::getId() const
+{
+    return m_Id;
+}
+
+void Review::setId(const utility::string_t& value)
+{
+    m_Id = value;
+    m_IdIsSet = true;
+}
+
+bool Review::idIsSet() const
+{
+    return m_IdIsSet;
+}
+
+void Review::unsetId()
+{
+    m_IdIsSet = false;
+}
+utility::string_t Review::getUrl() const
+{
+    return m_Url;
+}
+
+void Review::setUrl(const utility::string_t& value)
+{
+    m_Url = value;
+    m_UrlIsSet = true;
+}
+
+bool Review::urlIsSet() const
+{
+    return m_UrlIsSet;
+}
+
+void Review::unsetUrl()
+{
+    m_UrlIsSet = false;
+}
+utility::string_t Review::getTitle() const
+{
+    return m_Title;
+}
+
+void Review::setTitle(const utility::string_t& value)
+{
+    m_Title = value;
+    m_TitleIsSet = true;
+}
+
+bool Review::titleIsSet() const
+{
+    return m_TitleIsSet;
+}
+
+void Review::unsetTitle()
+{
+    m_TitleIsSet = false;
+}
+utility::string_t Review::getText() const
+{
+    return m_Text;
+}
+
+void Review::setText(const utility::string_t& value)
+{
+    m_Text = value;
+    m_TextIsSet = true;
+}
+
+bool Review::textIsSet() const
+{
+    return m_TextIsSet;
+}
+
+void Review::unsetText()
+{
+    m_TextIsSet = false;
+}
+int32_t Review::getRating() const
+{
+    return m_Rating;
+}
+
+void Review::setRating(int32_t value)
+{
+    m_Rating = value;
+    m_RatingIsSet = true;
+}
+
+bool Review::ratingIsSet() const
+{
+    return m_RatingIsSet;
+}
+
+void Review::unsetRating()
+{
+    m_RatingIsSet = false;
+}
+utility::string_t Review::getLanguage() const
+{
+    return m_Language;
+}
+
+void Review::setLanguage(const utility::string_t& value)
+{
+    m_Language = value;
+    m_LanguageIsSet = true;
+}
+
+bool Review::languageIsSet() const
+{
+    return m_LanguageIsSet;
+}
+
+void Review::unsetLanguage()
+{
+    m_LanguageIsSet = false;
+}
+utility::string_t Review::getPublishedAt() const
+{
+    return m_Published_at;
+}
+
+void Review::setPublishedAt(const utility::string_t& value)
+{
+    m_Published_at = value;
+    m_Published_atIsSet = true;
+}
+
+bool Review::publishedAtIsSet() const
+{
+    return m_Published_atIsSet;
+}
+
+void Review::unsetPublished_at()
+{
+    m_Published_atIsSet = false;
+}
+utility::string_t Review::getExperiencedAt() const
+{
+    return m_Experienced_at;
+}
+
+void Review::setExperiencedAt(const utility::string_t& value)
+{
+    m_Experienced_at = value;
+    m_Experienced_atIsSet = true;
+}
+
+bool Review::experiencedAtIsSet() const
+{
+    return m_Experienced_atIsSet;
+}
+
+void Review::unsetExperienced_at()
+{
+    m_Experienced_atIsSet = false;
+}
+utility::string_t Review::getUpdatedAt() const
+{
+    return m_Updated_at;
+}
+
+void Review::setUpdatedAt(const utility::string_t& value)
+{
+    m_Updated_at = value;
+    m_Updated_atIsSet = true;
+}
+
+bool Review::updatedAtIsSet() const
+{
+    return m_Updated_atIsSet;
+}
+
+void Review::unsetUpdated_at()
+{
+    m_Updated_atIsSet = false;
+}
+int32_t Review::getLikes() const
+{
+    return m_Likes;
+}
+
+void Review::setLikes(int32_t value)
+{
+    m_Likes = value;
+    m_LikesIsSet = true;
+}
+
+bool Review::likesIsSet() const
+{
+    return m_LikesIsSet;
+}
+
+void Review::unsetLikes()
+{
+    m_LikesIsSet = false;
+}
+utility::string_t Review::getSource() const
+{
+    return m_Source;
+}
+
+void Review::setSource(const utility::string_t& value)
+{
+    m_Source = value;
+    m_SourceIsSet = true;
+}
+
+bool Review::sourceIsSet() const
+{
+    return m_SourceIsSet;
+}
+
+void Review::unsetSource()
+{
+    m_SourceIsSet = false;
+}
+bool Review::isIsVerified() const
+{
+    return m_Is_verified;
+}
+
+void Review::setIsVerified(bool value)
+{
+    m_Is_verified = value;
+    m_Is_verifiedIsSet = true;
+}
+
+bool Review::isVerifiedIsSet() const
+{
+    return m_Is_verifiedIsSet;
+}
+
+void Review::unsetIs_verified()
+{
+    m_Is_verifiedIsSet = false;
+}
+utility::string_t Review::getVerificationLevel() const
+{
+    return m_Verification_level;
+}
+
+void Review::setVerificationLevel(const utility::string_t& value)
+{
+    m_Verification_level = value;
+    m_Verification_levelIsSet = true;
+}
+
+bool Review::verificationLevelIsSet() const
+{
+    return m_Verification_levelIsSet;
+}
+
+void Review::unsetVerification_level()
+{
+    m_Verification_levelIsSet = false;
+}
+utility::string_t Review::getVerificationSource() const
+{
+    return m_Verification_source;
+}
+
+void Review::setVerificationSource(const utility::string_t& value)
+{
+    m_Verification_source = value;
+    m_Verification_sourceIsSet = true;
+}
+
+bool Review::verificationSourceIsSet() const
+{
+    return m_Verification_sourceIsSet;
+}
+
+void Review::unsetVerification_source()
+{
+    m_Verification_sourceIsSet = false;
+}
+std::shared_ptr<Consumer> Review::getConsumer() const
+{
+    return m_Consumer;
+}
+
+void Review::setConsumer(const std::shared_ptr<Consumer>& value)
+{
+    m_Consumer = value;
+    m_ConsumerIsSet = true;
+}
+
+bool Review::consumerIsSet() const
+{
+    return m_ConsumerIsSet;
+}
+
+void Review::unsetConsumer()
+{
+    m_ConsumerIsSet = false;
+}
+std::shared_ptr<Reply> Review::getReply() const
+{
+    return m_Reply;
+}
+
+void Review::setReply(const std::shared_ptr<Reply>& value)
+{
+    m_Reply = value;
+    m_ReplyIsSet = true;
+}
+
+bool Review::replyIsSet() const
+{
+    return m_ReplyIsSet;
+}
+
+void Review::unsetReply()
+{
+    m_ReplyIsSet = false;
+}
 }
 }
 }

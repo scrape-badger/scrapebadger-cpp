@@ -21,6 +21,9 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/AnyType.h"
+#include <cpprest/details/basic_types.h>
+#include <map>
 
 namespace org {
 namespace openapitools {
@@ -53,8 +56,41 @@ public:
     /////////////////////////////////////////////
     /// Language members
 
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getCode() const;
+    bool codeIsSet() const;
+    void unsetCode();
+
+    void setCode(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getName() const;
+    bool nameIsSet() const;
+    void unsetName();
+
+    void setName(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getReviewCount() const;
+    bool reviewCountIsSet() const;
+    void unsetReview_count();
+
+    void setReviewCount(int32_t value);
+
 
 protected:
+    utility::string_t m_Code;
+    bool m_CodeIsSet;
+    utility::string_t m_Name;
+    bool m_NameIsSet;
+    int32_t m_Review_count;
+    bool m_Review_countIsSet;
 };
 
 

@@ -32,6 +32,7 @@
 #include "scrapebadger/model/Video.h"
 #include "scrapebadger/model/Book.h"
 #include "scrapebadger/model/Is_Live.h"
+#include "scrapebadger/model/Language_1.h"
 #include "scrapebadger/model/Recipe.h"
 #include <cpprest/details/basic_types.h>
 #include <map>
@@ -40,15 +41,14 @@
 #include "scrapebadger/model/Organization.h"
 #include "scrapebadger/model/Page_Fetched.h"
 #include "scrapebadger/model/Age.h"
-#include "scrapebadger/model/Location.h"
+#include "scrapebadger/model/Review_1.h"
 #include "scrapebadger/model/Source.h"
-#include "scrapebadger/model/Review.h"
 #include "scrapebadger/model/Display_Url.h"
 #include "scrapebadger/model/Published_At.h"
 #include "scrapebadger/model/Rating.h"
 #include "scrapebadger/model/Thumbnail.h"
+#include "scrapebadger/model/Location_1.h"
 #include "scrapebadger/model/Faq.h"
-#include "scrapebadger/model/Language.h"
 #include "scrapebadger/model/Product_Cluster.h"
 #include "scrapebadger/model/Published_Utc.h"
 #include <vector>
@@ -161,11 +161,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Language> getLanguage() const;
+    std::shared_ptr<Language_1> getLanguage() const;
     bool languageIsSet() const;
     void unsetLanguage();
 
-    void setLanguage(const std::shared_ptr<Language>& value);
+    void setLanguage(const std::shared_ptr<Language_1>& value);
 
     /// <summary>
     /// 
@@ -323,11 +323,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Location> getLocation() const;
+    std::shared_ptr<Location_1> getLocation() const;
     bool locationIsSet() const;
     void unsetLocation();
 
-    void setLocation(const std::shared_ptr<Location>& value);
+    void setLocation(const std::shared_ptr<Location_1>& value);
 
     /// <summary>
     /// 
@@ -368,11 +368,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Review> getReview() const;
+    std::shared_ptr<Review_1> getReview() const;
     bool reviewIsSet() const;
     void unsetReview();
 
-    void setReview(const std::shared_ptr<Review>& value);
+    void setReview(const std::shared_ptr<Review_1>& value);
 
     /// <summary>
     /// 
@@ -489,7 +489,7 @@ protected:
     bool m_Display_urlIsSet;
     std::shared_ptr<Site_Name> m_Site_name;
     bool m_Site_nameIsSet;
-    std::shared_ptr<Language> m_Language;
+    std::shared_ptr<Language_1> m_Language;
     bool m_LanguageIsSet;
     std::shared_ptr<Type> m_Type;
     bool m_TypeIsSet;
@@ -525,7 +525,7 @@ protected:
     bool m_BookIsSet;
     std::shared_ptr<Organization> m_Organization;
     bool m_OrganizationIsSet;
-    std::shared_ptr<Location> m_Location;
+    std::shared_ptr<Location_1> m_Location;
     bool m_LocationIsSet;
     std::shared_ptr<Product_1> m_Product;
     bool m_ProductIsSet;
@@ -535,7 +535,7 @@ protected:
     bool m_RatingIsSet;
     std::shared_ptr<Recipe> m_Recipe;
     bool m_RecipeIsSet;
-    std::shared_ptr<Review> m_Review;
+    std::shared_ptr<Review_1> m_Review;
     bool m_ReviewIsSet;
     std::shared_ptr<Software> m_Software;
     bool m_SoftwareIsSet;

@@ -22,6 +22,14 @@ namespace model {
 
 Location::Location()
 {
+    m_Address = utility::conversions::to_string_t("");
+    m_AddressIsSet = false;
+    m_City = utility::conversions::to_string_t("");
+    m_CityIsSet = false;
+    m_Zip_code = utility::conversions::to_string_t("");
+    m_Zip_codeIsSet = false;
+    m_Country = utility::conversions::to_string_t("");
+    m_CountryIsSet = false;
 }
 
 Location::~Location()
@@ -38,6 +46,22 @@ web::json::value Location::toJson() const
 
     web::json::value val = web::json::value::object();
     
+    if(m_AddressIsSet)
+    {
+        val[utility::conversions::to_string_t(U("address"))] = ModelBase::toJson(m_Address);
+    }
+    if(m_CityIsSet)
+    {
+        val[utility::conversions::to_string_t(U("city"))] = ModelBase::toJson(m_City);
+    }
+    if(m_Zip_codeIsSet)
+    {
+        val[utility::conversions::to_string_t(U("zip_code"))] = ModelBase::toJson(m_Zip_code);
+    }
+    if(m_CountryIsSet)
+    {
+        val[utility::conversions::to_string_t(U("country"))] = ModelBase::toJson(m_Country);
+    }
 
     return val;
 }
@@ -46,6 +70,46 @@ bool Location::fromJson(const web::json::value& val)
 {
     bool ok = true;
     
+    if(val.has_field(utility::conversions::to_string_t(U("address"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("address")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setAddress;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setAddress);
+            setAddress(refVal_setAddress);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("city"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("city")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCity;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCity);
+            setCity(refVal_setCity);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("zip_code"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("zip_code")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setZipCode;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setZipCode);
+            setZipCode(refVal_setZipCode);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("country"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("country")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCountry;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCountry);
+            setCountry(refVal_setCountry);
+        }
+    }
     return ok;
 }
 
@@ -55,6 +119,22 @@ void Location::toMultipart(std::shared_ptr<MultipartFormData> multipart, const u
     if(namePrefix.size() > 0 && namePrefix.substr(namePrefix.size() - 1) != utility::conversions::to_string_t(U(".")))
     {
         namePrefix += utility::conversions::to_string_t(U("."));
+    }
+    if(m_AddressIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("address")), m_Address));
+    }
+    if(m_CityIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("city")), m_City));
+    }
+    if(m_Zip_codeIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("zip_code")), m_Zip_code));
+    }
+    if(m_CountryIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("country")), m_Country));
     }
 }
 
@@ -67,9 +147,113 @@ bool Location::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const
         namePrefix += utility::conversions::to_string_t(U("."));
     }
 
+    if(multipart->hasContent(utility::conversions::to_string_t(U("address"))))
+    {
+        utility::string_t refVal_setAddress;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("address"))), refVal_setAddress );
+        setAddress(refVal_setAddress);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("city"))))
+    {
+        utility::string_t refVal_setCity;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("city"))), refVal_setCity );
+        setCity(refVal_setCity);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("zip_code"))))
+    {
+        utility::string_t refVal_setZipCode;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("zip_code"))), refVal_setZipCode );
+        setZipCode(refVal_setZipCode);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("country"))))
+    {
+        utility::string_t refVal_setCountry;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("country"))), refVal_setCountry );
+        setCountry(refVal_setCountry);
+    }
     return ok;
 }
 
+utility::string_t Location::getAddress() const
+{
+    return m_Address;
+}
+
+void Location::setAddress(const utility::string_t& value)
+{
+    m_Address = value;
+    m_AddressIsSet = true;
+}
+
+bool Location::addressIsSet() const
+{
+    return m_AddressIsSet;
+}
+
+void Location::unsetAddress()
+{
+    m_AddressIsSet = false;
+}
+utility::string_t Location::getCity() const
+{
+    return m_City;
+}
+
+void Location::setCity(const utility::string_t& value)
+{
+    m_City = value;
+    m_CityIsSet = true;
+}
+
+bool Location::cityIsSet() const
+{
+    return m_CityIsSet;
+}
+
+void Location::unsetCity()
+{
+    m_CityIsSet = false;
+}
+utility::string_t Location::getZipCode() const
+{
+    return m_Zip_code;
+}
+
+void Location::setZipCode(const utility::string_t& value)
+{
+    m_Zip_code = value;
+    m_Zip_codeIsSet = true;
+}
+
+bool Location::zipCodeIsSet() const
+{
+    return m_Zip_codeIsSet;
+}
+
+void Location::unsetZip_code()
+{
+    m_Zip_codeIsSet = false;
+}
+utility::string_t Location::getCountry() const
+{
+    return m_Country;
+}
+
+void Location::setCountry(const utility::string_t& value)
+{
+    m_Country = value;
+    m_CountryIsSet = true;
+}
+
+bool Location::countryIsSet() const
+{
+    return m_CountryIsSet;
+}
+
+void Location::unsetCountry()
+{
+    m_CountryIsSet = false;
+}
 }
 }
 }

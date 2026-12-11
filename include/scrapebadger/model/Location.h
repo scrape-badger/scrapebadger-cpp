@@ -22,6 +22,8 @@
 #include "scrapebadger/ModelBase.h"
 
 #include "scrapebadger/AnyType.h"
+#include <cpprest/details/basic_types.h>
+#include <map>
 
 namespace org {
 namespace openapitools {
@@ -54,8 +56,52 @@ public:
     /////////////////////////////////////////////
     /// Location members
 
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getAddress() const;
+    bool addressIsSet() const;
+    void unsetAddress();
+
+    void setAddress(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getCity() const;
+    bool cityIsSet() const;
+    void unsetCity();
+
+    void setCity(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getZipCode() const;
+    bool zipCodeIsSet() const;
+    void unsetZip_code();
+
+    void setZipCode(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getCountry() const;
+    bool countryIsSet() const;
+    void unsetCountry();
+
+    void setCountry(const utility::string_t& value);
+
 
 protected:
+    utility::string_t m_Address;
+    bool m_AddressIsSet;
+    utility::string_t m_City;
+    bool m_CityIsSet;
+    utility::string_t m_Zip_code;
+    bool m_Zip_codeIsSet;
+    utility::string_t m_Country;
+    bool m_CountryIsSet;
 };
 
 
