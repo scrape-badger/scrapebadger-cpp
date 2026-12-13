@@ -82,6 +82,7 @@ include/scrapebadger/model/AllegroBreadcrumb.h
 include/scrapebadger/model/AllegroCategoryNode.h
 include/scrapebadger/model/AllegroDetail.h
 include/scrapebadger/model/AllegroFeature.h
+include/scrapebadger/model/AllegroFeatureMention.h
 include/scrapebadger/model/AllegroGalleryImage.h
 include/scrapebadger/model/AllegroItem.h
 include/scrapebadger/model/AllegroOpinion.h
@@ -91,6 +92,7 @@ include/scrapebadger/model/AllegroRatedOffer.h
 include/scrapebadger/model/AllegroRating.h
 include/scrapebadger/model/AllegroRatingBucket.h
 include/scrapebadger/model/AllegroRatings.h
+include/scrapebadger/model/AllegroRepresentativeOffer.h
 include/scrapebadger/model/AllegroReview.h
 include/scrapebadger/model/AllegroReviews.h
 include/scrapebadger/model/AllegroSellerSummary.h
@@ -391,6 +393,7 @@ src/model/AllegroBreadcrumb.cpp
 src/model/AllegroCategoryNode.cpp
 src/model/AllegroDetail.cpp
 src/model/AllegroFeature.cpp
+src/model/AllegroFeatureMention.cpp
 src/model/AllegroGalleryImage.cpp
 src/model/AllegroItem.cpp
 src/model/AllegroOpinion.cpp
@@ -400,6 +403,7 @@ src/model/AllegroRatedOffer.cpp
 src/model/AllegroRating.cpp
 src/model/AllegroRatingBucket.cpp
 src/model/AllegroRatings.cpp
+src/model/AllegroRepresentativeOffer.cpp
 src/model/AllegroReview.cpp
 src/model/AllegroReviews.cpp
 src/model/AllegroSellerSummary.cpp

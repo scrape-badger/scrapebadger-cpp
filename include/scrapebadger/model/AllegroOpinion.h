@@ -21,6 +21,7 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/model/AllegroFeatureMention.h"
 #include <cpprest/details/basic_types.h>
 #include <vector>
 
@@ -29,6 +30,7 @@ namespace openapitools {
 namespace client {
 namespace model {
 
+class AllegroFeatureMention;
 
 
 /// <summary>
@@ -90,6 +92,15 @@ public:
     void unsetPublished_utc();
 
     void setPublishedUtc(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::vector<std::shared_ptr<AllegroFeatureMention>>& getFeatureMentions();
+    bool featureMentionsIsSet() const;
+    void unsetFeature_mentions();
+
+    void setFeatureMentions(const std::vector<std::shared_ptr<AllegroFeatureMention>>& value);
 
     /// <summary>
     /// 
@@ -236,6 +247,8 @@ protected:
     bool m_Published_atIsSet;
     double m_Published_utc;
     bool m_Published_utcIsSet;
+    std::vector<std::shared_ptr<AllegroFeatureMention>> m_Feature_mentions;
+    bool m_Feature_mentionsIsSet;
     double m_Helpful_percent;
     bool m_Helpful_percentIsSet;
     double m_Unhelpful_percent;

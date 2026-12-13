@@ -30,6 +30,7 @@ AllegroOpinion::AllegroOpinion()
     m_Published_atIsSet = false;
     m_Published_utc = 0.0;
     m_Published_utcIsSet = false;
+    m_Feature_mentionsIsSet = false;
     m_Helpful_percent = 0.0;
     m_Helpful_percentIsSet = false;
     m_Unhelpful_percent = 0.0;
@@ -90,6 +91,10 @@ web::json::value AllegroOpinion::toJson() const
     if(m_Published_utcIsSet)
     {
         val[utility::conversions::to_string_t(U("published_utc"))] = ModelBase::toJson(m_Published_utc);
+    }
+    if(m_Feature_mentionsIsSet)
+    {
+        val[utility::conversions::to_string_t(U("feature_mentions"))] = ModelBase::toJson(m_Feature_mentions);
     }
     if(m_Helpful_percentIsSet)
     {
@@ -197,6 +202,16 @@ bool AllegroOpinion::fromJson(const web::json::value& val)
             double refVal_setPublishedUtc;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublishedUtc);
             setPublishedUtc(refVal_setPublishedUtc);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("feature_mentions"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("feature_mentions")));
+        if(!fieldValue.is_null())
+        {
+            std::vector<std::shared_ptr<AllegroFeatureMention>> refVal_setFeatureMentions;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setFeatureMentions);
+            setFeatureMentions(refVal_setFeatureMentions);
         }
     }
     if(val.has_field(utility::conversions::to_string_t(U("helpful_percent"))))
@@ -375,6 +390,10 @@ void AllegroOpinion::toMultipart(std::shared_ptr<MultipartFormData> multipart, c
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("published_utc")), m_Published_utc));
     }
+    if(m_Feature_mentionsIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("feature_mentions")), m_Feature_mentions));
+    }
     if(m_Helpful_percentIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("helpful_percent")), m_Helpful_percent));
@@ -469,6 +488,12 @@ bool AllegroOpinion::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
         double refVal_setPublishedUtc;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("published_utc"))), refVal_setPublishedUtc );
         setPublishedUtc(refVal_setPublishedUtc);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("feature_mentions"))))
+    {
+        std::vector<std::shared_ptr<AllegroFeatureMention>> refVal_setFeatureMentions;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("feature_mentions"))), refVal_setFeatureMentions );
+        setFeatureMentions(refVal_setFeatureMentions);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("helpful_percent"))))
     {
@@ -642,6 +667,26 @@ bool AllegroOpinion::publishedUtcIsSet() const
 void AllegroOpinion::unsetPublished_utc()
 {
     m_Published_utcIsSet = false;
+}
+std::vector<std::shared_ptr<AllegroFeatureMention>>& AllegroOpinion::getFeatureMentions()
+{
+    return m_Feature_mentions;
+}
+
+void AllegroOpinion::setFeatureMentions(const std::vector<std::shared_ptr<AllegroFeatureMention>>& value)
+{
+    m_Feature_mentions = value;
+    m_Feature_mentionsIsSet = true;
+}
+
+bool AllegroOpinion::featureMentionsIsSet() const
+{
+    return m_Feature_mentionsIsSet;
+}
+
+void AllegroOpinion::unsetFeature_mentions()
+{
+    m_Feature_mentionsIsSet = false;
 }
 double AllegroOpinion::getHelpfulPercent() const
 {
