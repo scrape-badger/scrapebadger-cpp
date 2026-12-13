@@ -167,6 +167,69 @@ public:
     /// <summary>
     /// 
     /// </summary>
+    utility::string_t getLargeImage() const;
+    bool largeImageIsSet() const;
+    void unsetLarge_image();
+
+    void setLargeImage(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getBundleLabel() const;
+    bool bundleLabelIsSet() const;
+    void unsetBundle_label();
+
+    void setBundleLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getVariantsLabel() const;
+    bool variantsLabelIsSet() const;
+    void unsetVariants_label();
+
+    void setVariantsLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::vector<utility::string_t>& getDispatchLabels();
+    bool dispatchLabelsIsSet() const;
+    void unsetDispatch_labels();
+
+    void setDispatchLabels(const std::vector<utility::string_t>& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::vector<utility::string_t>& getSmartLabels();
+    bool smartLabelsIsSet() const;
+    void unsetSmart_labels();
+
+    void setSmartLabels(const std::vector<utility::string_t>& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getEnergyLabelIcon() const;
+    bool energyLabelIconIsSet() const;
+    void unsetEnergy_label_icon();
+
+    void setEnergyLabelIcon(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isPromotionEmphasized() const;
+    bool promotionEmphasizedIsSet() const;
+    void unsetPromotion_emphasized();
+
+    void setPromotionEmphasized(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
     utility::string_t getProductName() const;
     bool productNameIsSet() const;
     void unsetProduct_name();
@@ -469,6 +532,20 @@ protected:
     bool m_Rating_countIsSet;
     std::map<utility::string_t, std::vector<utility::string_t>> m_Parameters;
     bool m_ParametersIsSet;
+    utility::string_t m_Large_image;
+    bool m_Large_imageIsSet;
+    utility::string_t m_Bundle_label;
+    bool m_Bundle_labelIsSet;
+    utility::string_t m_Variants_label;
+    bool m_Variants_labelIsSet;
+    std::vector<utility::string_t> m_Dispatch_labels;
+    bool m_Dispatch_labelsIsSet;
+    std::vector<utility::string_t> m_Smart_labels;
+    bool m_Smart_labelsIsSet;
+    utility::string_t m_Energy_label_icon;
+    bool m_Energy_label_iconIsSet;
+    bool m_Promotion_emphasized;
+    bool m_Promotion_emphasizedIsSet;
     utility::string_t m_Product_name;
     bool m_Product_nameIsSet;
     utility::string_t m_Representative_offer_id;

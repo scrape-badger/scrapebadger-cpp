@@ -79,8 +79,10 @@ include/scrapebadger/model/Address.h
 include/scrapebadger/model/Age.h
 include/scrapebadger/model/AgentTrialInfo.h
 include/scrapebadger/model/AllegroBreadcrumb.h
+include/scrapebadger/model/AllegroCategoryNode.h
 include/scrapebadger/model/AllegroDetail.h
 include/scrapebadger/model/AllegroFeature.h
+include/scrapebadger/model/AllegroGalleryImage.h
 include/scrapebadger/model/AllegroItem.h
 include/scrapebadger/model/AllegroOpinion.h
 include/scrapebadger/model/AllegroOpinions.h
@@ -386,8 +388,10 @@ src/model/Address.cpp
 src/model/Age.cpp
 src/model/AgentTrialInfo.cpp
 src/model/AllegroBreadcrumb.cpp
+src/model/AllegroCategoryNode.cpp
 src/model/AllegroDetail.cpp
 src/model/AllegroFeature.cpp
+src/model/AllegroGalleryImage.cpp
 src/model/AllegroItem.cpp
 src/model/AllegroOpinion.cpp
 src/model/AllegroOpinions.cpp

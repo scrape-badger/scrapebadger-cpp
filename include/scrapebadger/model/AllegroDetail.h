@@ -21,6 +21,7 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/model/AllegroGalleryImage.h"
 #include "scrapebadger/model/AllegroRatingBucket.h"
 #include "scrapebadger/model/AllegroShippingOption.h"
 #include "scrapebadger/model/AllegroReview.h"
@@ -35,6 +36,7 @@ namespace openapitools {
 namespace client {
 namespace model {
 
+class AllegroGalleryImage;
 class AllegroShippingOption;
 class AllegroRatingBucket;
 class AllegroFeature;
@@ -173,6 +175,78 @@ public:
     void unsetParameters();
 
     void setParameters(const std::map<utility::string_t, std::vector<utility::string_t>>& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getProductName() const;
+    bool productNameIsSet() const;
+    void unsetProduct_name();
+
+    void setProductName(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getSellerLogo() const;
+    bool sellerLogoIsSet() const;
+    void unsetSeller_logo();
+
+    void setSellerLogo(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isPharmacy() const;
+    bool pharmacyIsSet() const;
+    void unsetPharmacy();
+
+    void setPharmacy(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isAuction() const;
+    bool auctionIsSet() const;
+    void unsetAuction();
+
+    void setAuction(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getCategoryId() const;
+    bool categoryIdIsSet() const;
+    void unsetCategory_id();
+
+    void setCategoryId(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getCategoryName() const;
+    bool categoryNameIsSet() const;
+    void unsetCategory_name();
+
+    void setCategoryName(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getShippingCountry() const;
+    bool shippingCountryIsSet() const;
+    void unsetShipping_country();
+
+    void setShippingCountry(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::vector<std::shared_ptr<AllegroGalleryImage>>& getGallery();
+    bool galleryIsSet() const;
+    void unsetGallery();
+
+    void setGallery(const std::vector<std::shared_ptr<AllegroGalleryImage>>& value);
 
     /// <summary>
     /// 
@@ -479,6 +553,22 @@ protected:
     bool m_Rating_countIsSet;
     std::map<utility::string_t, std::vector<utility::string_t>> m_Parameters;
     bool m_ParametersIsSet;
+    utility::string_t m_Product_name;
+    bool m_Product_nameIsSet;
+    utility::string_t m_Seller_logo;
+    bool m_Seller_logoIsSet;
+    bool m_Pharmacy;
+    bool m_PharmacyIsSet;
+    bool m_Auction;
+    bool m_AuctionIsSet;
+    utility::string_t m_Category_id;
+    bool m_Category_idIsSet;
+    utility::string_t m_Category_name;
+    bool m_Category_nameIsSet;
+    utility::string_t m_Shipping_country;
+    bool m_Shipping_countryIsSet;
+    std::vector<std::shared_ptr<AllegroGalleryImage>> m_Gallery;
+    bool m_GalleryIsSet;
     std::vector<std::shared_ptr<AllegroShippingOption>> m_Shipping_options;
     bool m_Shipping_optionsIsSet;
     utility::string_t m_Return_policy_url;

@@ -22,6 +22,7 @@ namespace model {
 
 AllegroPage::AllegroPage()
 {
+    m_Suggested_category_pathIsSet = false;
     m_Search_phrase = utility::conversions::to_string_t("");
     m_Search_phraseIsSet = false;
     m_Order = utility::conversions::to_string_t("");
@@ -63,6 +64,10 @@ web::json::value AllegroPage::toJson() const
 
     web::json::value val = web::json::value::object();
     
+    if(m_Suggested_category_pathIsSet)
+    {
+        val[utility::conversions::to_string_t(U("suggested_category_path"))] = ModelBase::toJson(m_Suggested_category_path);
+    }
     if(m_Search_phraseIsSet)
     {
         val[utility::conversions::to_string_t(U("search_phrase"))] = ModelBase::toJson(m_Search_phrase);
@@ -123,6 +128,16 @@ bool AllegroPage::fromJson(const web::json::value& val)
 {
     bool ok = true;
     
+    if(val.has_field(utility::conversions::to_string_t(U("suggested_category_path"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("suggested_category_path")));
+        if(!fieldValue.is_null())
+        {
+            std::vector<std::shared_ptr<AllegroCategoryNode>> refVal_setSuggestedCategoryPath;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSuggestedCategoryPath);
+            setSuggestedCategoryPath(refVal_setSuggestedCategoryPath);
+        }
+    }
     if(val.has_field(utility::conversions::to_string_t(U("search_phrase"))))
     {
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("search_phrase")));
@@ -263,6 +278,10 @@ void AllegroPage::toMultipart(std::shared_ptr<MultipartFormData> multipart, cons
     {
         namePrefix += utility::conversions::to_string_t(U("."));
     }
+    if(m_Suggested_category_pathIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("suggested_category_path")), m_Suggested_category_path));
+    }
     if(m_Search_phraseIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("search_phrase")), m_Search_phrase));
@@ -326,6 +345,12 @@ bool AllegroPage::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
         namePrefix += utility::conversions::to_string_t(U("."));
     }
 
+    if(multipart->hasContent(utility::conversions::to_string_t(U("suggested_category_path"))))
+    {
+        std::vector<std::shared_ptr<AllegroCategoryNode>> refVal_setSuggestedCategoryPath;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("suggested_category_path"))), refVal_setSuggestedCategoryPath );
+        setSuggestedCategoryPath(refVal_setSuggestedCategoryPath);
+    }
     if(multipart->hasContent(utility::conversions::to_string_t(U("search_phrase"))))
     {
         utility::string_t refVal_setSearchPhrase;
@@ -407,6 +432,26 @@ bool AllegroPage::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     return ok;
 }
 
+std::vector<std::shared_ptr<AllegroCategoryNode>>& AllegroPage::getSuggestedCategoryPath()
+{
+    return m_Suggested_category_path;
+}
+
+void AllegroPage::setSuggestedCategoryPath(const std::vector<std::shared_ptr<AllegroCategoryNode>>& value)
+{
+    m_Suggested_category_path = value;
+    m_Suggested_category_pathIsSet = true;
+}
+
+bool AllegroPage::suggestedCategoryPathIsSet() const
+{
+    return m_Suggested_category_pathIsSet;
+}
+
+void AllegroPage::unsetSuggested_category_path()
+{
+    m_Suggested_category_pathIsSet = false;
+}
 utility::string_t AllegroPage::getSearchPhrase() const
 {
     return m_Search_phrase;

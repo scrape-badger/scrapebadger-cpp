@@ -57,6 +57,33 @@ public:
     /// <summary>
     /// 
     /// </summary>
+    utility::string_t getCompletionText() const;
+    bool completionTextIsSet() const;
+    void unsetCompletion_text();
+
+    void setCompletionText(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getImageSize() const;
+    bool imageSizeIsSet() const;
+    void unsetImage_size();
+
+    void setImageSize(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getImageAspect() const;
+    bool imageAspectIsSet() const;
+    void unsetImage_aspect();
+
+    void setImageAspect(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
     utility::string_t getGroupType() const;
     bool groupTypeIsSet() const;
     void unsetGroup_type();
@@ -119,6 +146,12 @@ public:
 
 
 protected:
+    utility::string_t m_Completion_text;
+    bool m_Completion_textIsSet;
+    utility::string_t m_Image_size;
+    bool m_Image_sizeIsSet;
+    double m_Image_aspect;
+    bool m_Image_aspectIsSet;
     utility::string_t m_Group_type;
     bool m_Group_typeIsSet;
     utility::string_t m_Display_type;

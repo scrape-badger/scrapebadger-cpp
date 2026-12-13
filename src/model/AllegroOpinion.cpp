@@ -30,6 +30,10 @@ AllegroOpinion::AllegroOpinion()
     m_Published_atIsSet = false;
     m_Published_utc = 0.0;
     m_Published_utcIsSet = false;
+    m_Helpful_percent = 0.0;
+    m_Helpful_percentIsSet = false;
+    m_Unhelpful_percent = 0.0;
+    m_Unhelpful_percentIsSet = false;
     m_FlagsIsSet = false;
     m_Translated_body = utility::conversions::to_string_t("");
     m_Translated_bodyIsSet = false;
@@ -86,6 +90,14 @@ web::json::value AllegroOpinion::toJson() const
     if(m_Published_utcIsSet)
     {
         val[utility::conversions::to_string_t(U("published_utc"))] = ModelBase::toJson(m_Published_utc);
+    }
+    if(m_Helpful_percentIsSet)
+    {
+        val[utility::conversions::to_string_t(U("helpful_percent"))] = ModelBase::toJson(m_Helpful_percent);
+    }
+    if(m_Unhelpful_percentIsSet)
+    {
+        val[utility::conversions::to_string_t(U("unhelpful_percent"))] = ModelBase::toJson(m_Unhelpful_percent);
     }
     if(m_FlagsIsSet)
     {
@@ -185,6 +197,26 @@ bool AllegroOpinion::fromJson(const web::json::value& val)
             double refVal_setPublishedUtc;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublishedUtc);
             setPublishedUtc(refVal_setPublishedUtc);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("helpful_percent"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("helpful_percent")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setHelpfulPercent;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setHelpfulPercent);
+            setHelpfulPercent(refVal_setHelpfulPercent);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("unhelpful_percent"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("unhelpful_percent")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setUnhelpfulPercent;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setUnhelpfulPercent);
+            setUnhelpfulPercent(refVal_setUnhelpfulPercent);
         }
     }
     if(val.has_field(utility::conversions::to_string_t(U("flags"))))
@@ -343,6 +375,14 @@ void AllegroOpinion::toMultipart(std::shared_ptr<MultipartFormData> multipart, c
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("published_utc")), m_Published_utc));
     }
+    if(m_Helpful_percentIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("helpful_percent")), m_Helpful_percent));
+    }
+    if(m_Unhelpful_percentIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("unhelpful_percent")), m_Unhelpful_percent));
+    }
     if(m_FlagsIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("flags")), m_Flags));
@@ -429,6 +469,18 @@ bool AllegroOpinion::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
         double refVal_setPublishedUtc;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("published_utc"))), refVal_setPublishedUtc );
         setPublishedUtc(refVal_setPublishedUtc);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("helpful_percent"))))
+    {
+        double refVal_setHelpfulPercent;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("helpful_percent"))), refVal_setHelpfulPercent );
+        setHelpfulPercent(refVal_setHelpfulPercent);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("unhelpful_percent"))))
+    {
+        double refVal_setUnhelpfulPercent;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("unhelpful_percent"))), refVal_setUnhelpfulPercent );
+        setUnhelpfulPercent(refVal_setUnhelpfulPercent);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("flags"))))
     {
@@ -590,6 +642,46 @@ bool AllegroOpinion::publishedUtcIsSet() const
 void AllegroOpinion::unsetPublished_utc()
 {
     m_Published_utcIsSet = false;
+}
+double AllegroOpinion::getHelpfulPercent() const
+{
+    return m_Helpful_percent;
+}
+
+void AllegroOpinion::setHelpfulPercent(double value)
+{
+    m_Helpful_percent = value;
+    m_Helpful_percentIsSet = true;
+}
+
+bool AllegroOpinion::helpfulPercentIsSet() const
+{
+    return m_Helpful_percentIsSet;
+}
+
+void AllegroOpinion::unsetHelpful_percent()
+{
+    m_Helpful_percentIsSet = false;
+}
+double AllegroOpinion::getUnhelpfulPercent() const
+{
+    return m_Unhelpful_percent;
+}
+
+void AllegroOpinion::setUnhelpfulPercent(double value)
+{
+    m_Unhelpful_percent = value;
+    m_Unhelpful_percentIsSet = true;
+}
+
+bool AllegroOpinion::unhelpfulPercentIsSet() const
+{
+    return m_Unhelpful_percentIsSet;
+}
+
+void AllegroOpinion::unsetUnhelpful_percent()
+{
+    m_Unhelpful_percentIsSet = false;
 }
 std::vector<utility::string_t>& AllegroOpinion::getFlags()
 {

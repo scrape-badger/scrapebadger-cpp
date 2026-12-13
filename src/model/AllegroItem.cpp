@@ -45,6 +45,18 @@ AllegroItem::AllegroItem()
     m_Rating_count = 0;
     m_Rating_countIsSet = false;
     m_ParametersIsSet = false;
+    m_Large_image = utility::conversions::to_string_t("");
+    m_Large_imageIsSet = false;
+    m_Bundle_label = utility::conversions::to_string_t("");
+    m_Bundle_labelIsSet = false;
+    m_Variants_label = utility::conversions::to_string_t("");
+    m_Variants_labelIsSet = false;
+    m_Dispatch_labelsIsSet = false;
+    m_Smart_labelsIsSet = false;
+    m_Energy_label_icon = utility::conversions::to_string_t("");
+    m_Energy_label_iconIsSet = false;
+    m_Promotion_emphasized = false;
+    m_Promotion_emphasizedIsSet = false;
     m_Product_name = utility::conversions::to_string_t("");
     m_Product_nameIsSet = false;
     m_Representative_offer_id = utility::conversions::to_string_t("");
@@ -166,6 +178,34 @@ web::json::value AllegroItem::toJson() const
     if(m_ParametersIsSet)
     {
         val[utility::conversions::to_string_t(U("parameters"))] = ModelBase::toJson(m_Parameters);
+    }
+    if(m_Large_imageIsSet)
+    {
+        val[utility::conversions::to_string_t(U("large_image"))] = ModelBase::toJson(m_Large_image);
+    }
+    if(m_Bundle_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("bundle_label"))] = ModelBase::toJson(m_Bundle_label);
+    }
+    if(m_Variants_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("variants_label"))] = ModelBase::toJson(m_Variants_label);
+    }
+    if(m_Dispatch_labelsIsSet)
+    {
+        val[utility::conversions::to_string_t(U("dispatch_labels"))] = ModelBase::toJson(m_Dispatch_labels);
+    }
+    if(m_Smart_labelsIsSet)
+    {
+        val[utility::conversions::to_string_t(U("smart_labels"))] = ModelBase::toJson(m_Smart_labels);
+    }
+    if(m_Energy_label_iconIsSet)
+    {
+        val[utility::conversions::to_string_t(U("energy_label_icon"))] = ModelBase::toJson(m_Energy_label_icon);
+    }
+    if(m_Promotion_emphasizedIsSet)
+    {
+        val[utility::conversions::to_string_t(U("promotion_emphasized"))] = ModelBase::toJson(m_Promotion_emphasized);
     }
     if(m_Product_nameIsSet)
     {
@@ -417,6 +457,76 @@ bool AllegroItem::fromJson(const web::json::value& val)
             std::map<utility::string_t, std::vector<utility::string_t>> refVal_setParameters;
             ok &= ModelBase::fromJson(fieldValue, refVal_setParameters);
             setParameters(refVal_setParameters);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("large_image"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("large_image")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setLargeImage;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setLargeImage);
+            setLargeImage(refVal_setLargeImage);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("bundle_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("bundle_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setBundleLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setBundleLabel);
+            setBundleLabel(refVal_setBundleLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("variants_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("variants_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setVariantsLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setVariantsLabel);
+            setVariantsLabel(refVal_setVariantsLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("dispatch_labels"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("dispatch_labels")));
+        if(!fieldValue.is_null())
+        {
+            std::vector<utility::string_t> refVal_setDispatchLabels;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setDispatchLabels);
+            setDispatchLabels(refVal_setDispatchLabels);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("smart_labels"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("smart_labels")));
+        if(!fieldValue.is_null())
+        {
+            std::vector<utility::string_t> refVal_setSmartLabels;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSmartLabels);
+            setSmartLabels(refVal_setSmartLabels);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("energy_label_icon"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("energy_label_icon")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setEnergyLabelIcon;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEnergyLabelIcon);
+            setEnergyLabelIcon(refVal_setEnergyLabelIcon);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("promotion_emphasized"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("promotion_emphasized")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setPromotionEmphasized;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setPromotionEmphasized);
+            setPromotionEmphasized(refVal_setPromotionEmphasized);
         }
     }
     if(val.has_field(utility::conversions::to_string_t(U("product_name"))))
@@ -787,6 +897,34 @@ void AllegroItem::toMultipart(std::shared_ptr<MultipartFormData> multipart, cons
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("parameters")), m_Parameters));
     }
+    if(m_Large_imageIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("large_image")), m_Large_image));
+    }
+    if(m_Bundle_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("bundle_label")), m_Bundle_label));
+    }
+    if(m_Variants_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("variants_label")), m_Variants_label));
+    }
+    if(m_Dispatch_labelsIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("dispatch_labels")), m_Dispatch_labels));
+    }
+    if(m_Smart_labelsIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("smart_labels")), m_Smart_labels));
+    }
+    if(m_Energy_label_iconIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("energy_label_icon")), m_Energy_label_icon));
+    }
+    if(m_Promotion_emphasizedIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("promotion_emphasized")), m_Promotion_emphasized));
+    }
     if(m_Product_nameIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("product_name")), m_Product_name));
@@ -993,6 +1131,48 @@ bool AllegroItem::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
         std::map<utility::string_t, std::vector<utility::string_t>> refVal_setParameters;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("parameters"))), refVal_setParameters );
         setParameters(refVal_setParameters);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("large_image"))))
+    {
+        utility::string_t refVal_setLargeImage;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("large_image"))), refVal_setLargeImage );
+        setLargeImage(refVal_setLargeImage);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("bundle_label"))))
+    {
+        utility::string_t refVal_setBundleLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("bundle_label"))), refVal_setBundleLabel );
+        setBundleLabel(refVal_setBundleLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("variants_label"))))
+    {
+        utility::string_t refVal_setVariantsLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("variants_label"))), refVal_setVariantsLabel );
+        setVariantsLabel(refVal_setVariantsLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("dispatch_labels"))))
+    {
+        std::vector<utility::string_t> refVal_setDispatchLabels;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("dispatch_labels"))), refVal_setDispatchLabels );
+        setDispatchLabels(refVal_setDispatchLabels);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("smart_labels"))))
+    {
+        std::vector<utility::string_t> refVal_setSmartLabels;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("smart_labels"))), refVal_setSmartLabels );
+        setSmartLabels(refVal_setSmartLabels);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("energy_label_icon"))))
+    {
+        utility::string_t refVal_setEnergyLabelIcon;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("energy_label_icon"))), refVal_setEnergyLabelIcon );
+        setEnergyLabelIcon(refVal_setEnergyLabelIcon);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("promotion_emphasized"))))
+    {
+        bool refVal_setPromotionEmphasized;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("promotion_emphasized"))), refVal_setPromotionEmphasized );
+        setPromotionEmphasized(refVal_setPromotionEmphasized);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("product_name"))))
     {
@@ -1422,6 +1602,146 @@ bool AllegroItem::parametersIsSet() const
 void AllegroItem::unsetParameters()
 {
     m_ParametersIsSet = false;
+}
+utility::string_t AllegroItem::getLargeImage() const
+{
+    return m_Large_image;
+}
+
+void AllegroItem::setLargeImage(const utility::string_t& value)
+{
+    m_Large_image = value;
+    m_Large_imageIsSet = true;
+}
+
+bool AllegroItem::largeImageIsSet() const
+{
+    return m_Large_imageIsSet;
+}
+
+void AllegroItem::unsetLarge_image()
+{
+    m_Large_imageIsSet = false;
+}
+utility::string_t AllegroItem::getBundleLabel() const
+{
+    return m_Bundle_label;
+}
+
+void AllegroItem::setBundleLabel(const utility::string_t& value)
+{
+    m_Bundle_label = value;
+    m_Bundle_labelIsSet = true;
+}
+
+bool AllegroItem::bundleLabelIsSet() const
+{
+    return m_Bundle_labelIsSet;
+}
+
+void AllegroItem::unsetBundle_label()
+{
+    m_Bundle_labelIsSet = false;
+}
+utility::string_t AllegroItem::getVariantsLabel() const
+{
+    return m_Variants_label;
+}
+
+void AllegroItem::setVariantsLabel(const utility::string_t& value)
+{
+    m_Variants_label = value;
+    m_Variants_labelIsSet = true;
+}
+
+bool AllegroItem::variantsLabelIsSet() const
+{
+    return m_Variants_labelIsSet;
+}
+
+void AllegroItem::unsetVariants_label()
+{
+    m_Variants_labelIsSet = false;
+}
+std::vector<utility::string_t>& AllegroItem::getDispatchLabels()
+{
+    return m_Dispatch_labels;
+}
+
+void AllegroItem::setDispatchLabels(const std::vector<utility::string_t>& value)
+{
+    m_Dispatch_labels = value;
+    m_Dispatch_labelsIsSet = true;
+}
+
+bool AllegroItem::dispatchLabelsIsSet() const
+{
+    return m_Dispatch_labelsIsSet;
+}
+
+void AllegroItem::unsetDispatch_labels()
+{
+    m_Dispatch_labelsIsSet = false;
+}
+std::vector<utility::string_t>& AllegroItem::getSmartLabels()
+{
+    return m_Smart_labels;
+}
+
+void AllegroItem::setSmartLabels(const std::vector<utility::string_t>& value)
+{
+    m_Smart_labels = value;
+    m_Smart_labelsIsSet = true;
+}
+
+bool AllegroItem::smartLabelsIsSet() const
+{
+    return m_Smart_labelsIsSet;
+}
+
+void AllegroItem::unsetSmart_labels()
+{
+    m_Smart_labelsIsSet = false;
+}
+utility::string_t AllegroItem::getEnergyLabelIcon() const
+{
+    return m_Energy_label_icon;
+}
+
+void AllegroItem::setEnergyLabelIcon(const utility::string_t& value)
+{
+    m_Energy_label_icon = value;
+    m_Energy_label_iconIsSet = true;
+}
+
+bool AllegroItem::energyLabelIconIsSet() const
+{
+    return m_Energy_label_iconIsSet;
+}
+
+void AllegroItem::unsetEnergy_label_icon()
+{
+    m_Energy_label_iconIsSet = false;
+}
+bool AllegroItem::isPromotionEmphasized() const
+{
+    return m_Promotion_emphasized;
+}
+
+void AllegroItem::setPromotionEmphasized(bool value)
+{
+    m_Promotion_emphasized = value;
+    m_Promotion_emphasizedIsSet = true;
+}
+
+bool AllegroItem::promotionEmphasizedIsSet() const
+{
+    return m_Promotion_emphasizedIsSet;
+}
+
+void AllegroItem::unsetPromotion_emphasized()
+{
+    m_Promotion_emphasizedIsSet = false;
 }
 utility::string_t AllegroItem::getProductName() const
 {

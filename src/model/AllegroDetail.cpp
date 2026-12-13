@@ -45,6 +45,21 @@ AllegroDetail::AllegroDetail()
     m_Rating_count = 0;
     m_Rating_countIsSet = false;
     m_ParametersIsSet = false;
+    m_Product_name = utility::conversions::to_string_t("");
+    m_Product_nameIsSet = false;
+    m_Seller_logo = utility::conversions::to_string_t("");
+    m_Seller_logoIsSet = false;
+    m_Pharmacy = false;
+    m_PharmacyIsSet = false;
+    m_Auction = false;
+    m_AuctionIsSet = false;
+    m_Category_id = utility::conversions::to_string_t("");
+    m_Category_idIsSet = false;
+    m_Category_name = utility::conversions::to_string_t("");
+    m_Category_nameIsSet = false;
+    m_Shipping_country = utility::conversions::to_string_t("");
+    m_Shipping_countryIsSet = false;
+    m_GalleryIsSet = false;
     m_Shipping_optionsIsSet = false;
     m_Return_policy_url = utility::conversions::to_string_t("");
     m_Return_policy_urlIsSet = false;
@@ -163,6 +178,38 @@ web::json::value AllegroDetail::toJson() const
     if(m_ParametersIsSet)
     {
         val[utility::conversions::to_string_t(U("parameters"))] = ModelBase::toJson(m_Parameters);
+    }
+    if(m_Product_nameIsSet)
+    {
+        val[utility::conversions::to_string_t(U("product_name"))] = ModelBase::toJson(m_Product_name);
+    }
+    if(m_Seller_logoIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_logo"))] = ModelBase::toJson(m_Seller_logo);
+    }
+    if(m_PharmacyIsSet)
+    {
+        val[utility::conversions::to_string_t(U("pharmacy"))] = ModelBase::toJson(m_Pharmacy);
+    }
+    if(m_AuctionIsSet)
+    {
+        val[utility::conversions::to_string_t(U("auction"))] = ModelBase::toJson(m_Auction);
+    }
+    if(m_Category_idIsSet)
+    {
+        val[utility::conversions::to_string_t(U("category_id"))] = ModelBase::toJson(m_Category_id);
+    }
+    if(m_Category_nameIsSet)
+    {
+        val[utility::conversions::to_string_t(U("category_name"))] = ModelBase::toJson(m_Category_name);
+    }
+    if(m_Shipping_countryIsSet)
+    {
+        val[utility::conversions::to_string_t(U("shipping_country"))] = ModelBase::toJson(m_Shipping_country);
+    }
+    if(m_GalleryIsSet)
+    {
+        val[utility::conversions::to_string_t(U("gallery"))] = ModelBase::toJson(m_Gallery);
     }
     if(m_Shipping_optionsIsSet)
     {
@@ -414,6 +461,86 @@ bool AllegroDetail::fromJson(const web::json::value& val)
             std::map<utility::string_t, std::vector<utility::string_t>> refVal_setParameters;
             ok &= ModelBase::fromJson(fieldValue, refVal_setParameters);
             setParameters(refVal_setParameters);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("product_name"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("product_name")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setProductName;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setProductName);
+            setProductName(refVal_setProductName);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_logo"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_logo")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setSellerLogo;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerLogo);
+            setSellerLogo(refVal_setSellerLogo);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("pharmacy"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("pharmacy")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setPharmacy;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setPharmacy);
+            setPharmacy(refVal_setPharmacy);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("auction"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("auction")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setAuction;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setAuction);
+            setAuction(refVal_setAuction);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("category_id"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("category_id")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCategoryId;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCategoryId);
+            setCategoryId(refVal_setCategoryId);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("category_name"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("category_name")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCategoryName;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCategoryName);
+            setCategoryName(refVal_setCategoryName);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("shipping_country"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("shipping_country")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setShippingCountry;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setShippingCountry);
+            setShippingCountry(refVal_setShippingCountry);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("gallery"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("gallery")));
+        if(!fieldValue.is_null())
+        {
+            std::vector<std::shared_ptr<AllegroGalleryImage>> refVal_setGallery;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setGallery);
+            setGallery(refVal_setGallery);
         }
     }
     if(val.has_field(utility::conversions::to_string_t(U("shipping_options"))))
@@ -784,6 +911,38 @@ void AllegroDetail::toMultipart(std::shared_ptr<MultipartFormData> multipart, co
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("parameters")), m_Parameters));
     }
+    if(m_Product_nameIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("product_name")), m_Product_name));
+    }
+    if(m_Seller_logoIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_logo")), m_Seller_logo));
+    }
+    if(m_PharmacyIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("pharmacy")), m_Pharmacy));
+    }
+    if(m_AuctionIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("auction")), m_Auction));
+    }
+    if(m_Category_idIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("category_id")), m_Category_id));
+    }
+    if(m_Category_nameIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("category_name")), m_Category_name));
+    }
+    if(m_Shipping_countryIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("shipping_country")), m_Shipping_country));
+    }
+    if(m_GalleryIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("gallery")), m_Gallery));
+    }
     if(m_Shipping_optionsIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("shipping_options")), m_Shipping_options));
@@ -990,6 +1149,54 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
         std::map<utility::string_t, std::vector<utility::string_t>> refVal_setParameters;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("parameters"))), refVal_setParameters );
         setParameters(refVal_setParameters);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("product_name"))))
+    {
+        utility::string_t refVal_setProductName;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("product_name"))), refVal_setProductName );
+        setProductName(refVal_setProductName);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_logo"))))
+    {
+        utility::string_t refVal_setSellerLogo;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_logo"))), refVal_setSellerLogo );
+        setSellerLogo(refVal_setSellerLogo);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("pharmacy"))))
+    {
+        bool refVal_setPharmacy;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("pharmacy"))), refVal_setPharmacy );
+        setPharmacy(refVal_setPharmacy);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("auction"))))
+    {
+        bool refVal_setAuction;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("auction"))), refVal_setAuction );
+        setAuction(refVal_setAuction);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("category_id"))))
+    {
+        utility::string_t refVal_setCategoryId;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("category_id"))), refVal_setCategoryId );
+        setCategoryId(refVal_setCategoryId);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("category_name"))))
+    {
+        utility::string_t refVal_setCategoryName;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("category_name"))), refVal_setCategoryName );
+        setCategoryName(refVal_setCategoryName);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("shipping_country"))))
+    {
+        utility::string_t refVal_setShippingCountry;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("shipping_country"))), refVal_setShippingCountry );
+        setShippingCountry(refVal_setShippingCountry);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("gallery"))))
+    {
+        std::vector<std::shared_ptr<AllegroGalleryImage>> refVal_setGallery;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("gallery"))), refVal_setGallery );
+        setGallery(refVal_setGallery);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("shipping_options"))))
     {
@@ -1419,6 +1626,166 @@ bool AllegroDetail::parametersIsSet() const
 void AllegroDetail::unsetParameters()
 {
     m_ParametersIsSet = false;
+}
+utility::string_t AllegroDetail::getProductName() const
+{
+    return m_Product_name;
+}
+
+void AllegroDetail::setProductName(const utility::string_t& value)
+{
+    m_Product_name = value;
+    m_Product_nameIsSet = true;
+}
+
+bool AllegroDetail::productNameIsSet() const
+{
+    return m_Product_nameIsSet;
+}
+
+void AllegroDetail::unsetProduct_name()
+{
+    m_Product_nameIsSet = false;
+}
+utility::string_t AllegroDetail::getSellerLogo() const
+{
+    return m_Seller_logo;
+}
+
+void AllegroDetail::setSellerLogo(const utility::string_t& value)
+{
+    m_Seller_logo = value;
+    m_Seller_logoIsSet = true;
+}
+
+bool AllegroDetail::sellerLogoIsSet() const
+{
+    return m_Seller_logoIsSet;
+}
+
+void AllegroDetail::unsetSeller_logo()
+{
+    m_Seller_logoIsSet = false;
+}
+bool AllegroDetail::isPharmacy() const
+{
+    return m_Pharmacy;
+}
+
+void AllegroDetail::setPharmacy(bool value)
+{
+    m_Pharmacy = value;
+    m_PharmacyIsSet = true;
+}
+
+bool AllegroDetail::pharmacyIsSet() const
+{
+    return m_PharmacyIsSet;
+}
+
+void AllegroDetail::unsetPharmacy()
+{
+    m_PharmacyIsSet = false;
+}
+bool AllegroDetail::isAuction() const
+{
+    return m_Auction;
+}
+
+void AllegroDetail::setAuction(bool value)
+{
+    m_Auction = value;
+    m_AuctionIsSet = true;
+}
+
+bool AllegroDetail::auctionIsSet() const
+{
+    return m_AuctionIsSet;
+}
+
+void AllegroDetail::unsetAuction()
+{
+    m_AuctionIsSet = false;
+}
+utility::string_t AllegroDetail::getCategoryId() const
+{
+    return m_Category_id;
+}
+
+void AllegroDetail::setCategoryId(const utility::string_t& value)
+{
+    m_Category_id = value;
+    m_Category_idIsSet = true;
+}
+
+bool AllegroDetail::categoryIdIsSet() const
+{
+    return m_Category_idIsSet;
+}
+
+void AllegroDetail::unsetCategory_id()
+{
+    m_Category_idIsSet = false;
+}
+utility::string_t AllegroDetail::getCategoryName() const
+{
+    return m_Category_name;
+}
+
+void AllegroDetail::setCategoryName(const utility::string_t& value)
+{
+    m_Category_name = value;
+    m_Category_nameIsSet = true;
+}
+
+bool AllegroDetail::categoryNameIsSet() const
+{
+    return m_Category_nameIsSet;
+}
+
+void AllegroDetail::unsetCategory_name()
+{
+    m_Category_nameIsSet = false;
+}
+utility::string_t AllegroDetail::getShippingCountry() const
+{
+    return m_Shipping_country;
+}
+
+void AllegroDetail::setShippingCountry(const utility::string_t& value)
+{
+    m_Shipping_country = value;
+    m_Shipping_countryIsSet = true;
+}
+
+bool AllegroDetail::shippingCountryIsSet() const
+{
+    return m_Shipping_countryIsSet;
+}
+
+void AllegroDetail::unsetShipping_country()
+{
+    m_Shipping_countryIsSet = false;
+}
+std::vector<std::shared_ptr<AllegroGalleryImage>>& AllegroDetail::getGallery()
+{
+    return m_Gallery;
+}
+
+void AllegroDetail::setGallery(const std::vector<std::shared_ptr<AllegroGalleryImage>>& value)
+{
+    m_Gallery = value;
+    m_GalleryIsSet = true;
+}
+
+bool AllegroDetail::galleryIsSet() const
+{
+    return m_GalleryIsSet;
+}
+
+void AllegroDetail::unsetGallery()
+{
+    m_GalleryIsSet = false;
 }
 std::vector<std::shared_ptr<AllegroShippingOption>>& AllegroDetail::getShippingOptions()
 {

@@ -22,6 +22,12 @@ namespace model {
 
 AllegroSuggestion::AllegroSuggestion()
 {
+    m_Completion_text = utility::conversions::to_string_t("");
+    m_Completion_textIsSet = false;
+    m_Image_size = utility::conversions::to_string_t("");
+    m_Image_sizeIsSet = false;
+    m_Image_aspect = 0.0;
+    m_Image_aspectIsSet = false;
     m_Group_type = utility::conversions::to_string_t("");
     m_Group_typeIsSet = false;
     m_Display_type = utility::conversions::to_string_t("");
@@ -52,6 +58,18 @@ web::json::value AllegroSuggestion::toJson() const
 
     web::json::value val = web::json::value::object();
     
+    if(m_Completion_textIsSet)
+    {
+        val[utility::conversions::to_string_t(U("completion_text"))] = ModelBase::toJson(m_Completion_text);
+    }
+    if(m_Image_sizeIsSet)
+    {
+        val[utility::conversions::to_string_t(U("image_size"))] = ModelBase::toJson(m_Image_size);
+    }
+    if(m_Image_aspectIsSet)
+    {
+        val[utility::conversions::to_string_t(U("image_aspect"))] = ModelBase::toJson(m_Image_aspect);
+    }
     if(m_Group_typeIsSet)
     {
         val[utility::conversions::to_string_t(U("group_type"))] = ModelBase::toJson(m_Group_type);
@@ -88,6 +106,36 @@ bool AllegroSuggestion::fromJson(const web::json::value& val)
 {
     bool ok = true;
     
+    if(val.has_field(utility::conversions::to_string_t(U("completion_text"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("completion_text")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCompletionText;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCompletionText);
+            setCompletionText(refVal_setCompletionText);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("image_size"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("image_size")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setImageSize;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setImageSize);
+            setImageSize(refVal_setImageSize);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("image_aspect"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("image_aspect")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setImageAspect;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setImageAspect);
+            setImageAspect(refVal_setImageAspect);
+        }
+    }
     if(val.has_field(utility::conversions::to_string_t(U("group_type"))))
     {
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("group_type")));
@@ -168,6 +216,18 @@ void AllegroSuggestion::toMultipart(std::shared_ptr<MultipartFormData> multipart
     {
         namePrefix += utility::conversions::to_string_t(U("."));
     }
+    if(m_Completion_textIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("completion_text")), m_Completion_text));
+    }
+    if(m_Image_sizeIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("image_size")), m_Image_size));
+    }
+    if(m_Image_aspectIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("image_aspect")), m_Image_aspect));
+    }
     if(m_Group_typeIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("group_type")), m_Group_type));
@@ -207,6 +267,24 @@ bool AllegroSuggestion::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
         namePrefix += utility::conversions::to_string_t(U("."));
     }
 
+    if(multipart->hasContent(utility::conversions::to_string_t(U("completion_text"))))
+    {
+        utility::string_t refVal_setCompletionText;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("completion_text"))), refVal_setCompletionText );
+        setCompletionText(refVal_setCompletionText);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("image_size"))))
+    {
+        utility::string_t refVal_setImageSize;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("image_size"))), refVal_setImageSize );
+        setImageSize(refVal_setImageSize);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("image_aspect"))))
+    {
+        double refVal_setImageAspect;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("image_aspect"))), refVal_setImageAspect );
+        setImageAspect(refVal_setImageAspect);
+    }
     if(multipart->hasContent(utility::conversions::to_string_t(U("group_type"))))
     {
         utility::string_t refVal_setGroupType;
@@ -252,6 +330,66 @@ bool AllegroSuggestion::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     return ok;
 }
 
+utility::string_t AllegroSuggestion::getCompletionText() const
+{
+    return m_Completion_text;
+}
+
+void AllegroSuggestion::setCompletionText(const utility::string_t& value)
+{
+    m_Completion_text = value;
+    m_Completion_textIsSet = true;
+}
+
+bool AllegroSuggestion::completionTextIsSet() const
+{
+    return m_Completion_textIsSet;
+}
+
+void AllegroSuggestion::unsetCompletion_text()
+{
+    m_Completion_textIsSet = false;
+}
+utility::string_t AllegroSuggestion::getImageSize() const
+{
+    return m_Image_size;
+}
+
+void AllegroSuggestion::setImageSize(const utility::string_t& value)
+{
+    m_Image_size = value;
+    m_Image_sizeIsSet = true;
+}
+
+bool AllegroSuggestion::imageSizeIsSet() const
+{
+    return m_Image_sizeIsSet;
+}
+
+void AllegroSuggestion::unsetImage_size()
+{
+    m_Image_sizeIsSet = false;
+}
+double AllegroSuggestion::getImageAspect() const
+{
+    return m_Image_aspect;
+}
+
+void AllegroSuggestion::setImageAspect(double value)
+{
+    m_Image_aspect = value;
+    m_Image_aspectIsSet = true;
+}
+
+bool AllegroSuggestion::imageAspectIsSet() const
+{
+    return m_Image_aspectIsSet;
+}
+
+void AllegroSuggestion::unsetImage_aspect()
+{
+    m_Image_aspectIsSet = false;
+}
 utility::string_t AllegroSuggestion::getGroupType() const
 {
     return m_Group_type;

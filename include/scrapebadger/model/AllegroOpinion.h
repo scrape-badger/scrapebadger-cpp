@@ -94,6 +94,24 @@ public:
     /// <summary>
     /// 
     /// </summary>
+    double getHelpfulPercent() const;
+    bool helpfulPercentIsSet() const;
+    void unsetHelpful_percent();
+
+    void setHelpfulPercent(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getUnhelpfulPercent() const;
+    bool unhelpfulPercentIsSet() const;
+    void unsetUnhelpful_percent();
+
+    void setUnhelpfulPercent(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
     std::vector<utility::string_t>& getFlags();
     bool flagsIsSet() const;
     void unsetFlags();
@@ -218,6 +236,10 @@ protected:
     bool m_Published_atIsSet;
     double m_Published_utc;
     bool m_Published_utcIsSet;
+    double m_Helpful_percent;
+    bool m_Helpful_percentIsSet;
+    double m_Unhelpful_percent;
+    bool m_Unhelpful_percentIsSet;
     std::vector<utility::string_t> m_Flags;
     bool m_FlagsIsSet;
     utility::string_t m_Translated_body;

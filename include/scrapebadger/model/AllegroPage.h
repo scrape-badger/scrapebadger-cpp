@@ -22,6 +22,7 @@
 #include "scrapebadger/ModelBase.h"
 
 #include <cpprest/details/basic_types.h>
+#include "scrapebadger/model/AllegroCategoryNode.h"
 #include <vector>
 #include "scrapebadger/model/AllegroItem.h"
 
@@ -30,6 +31,7 @@ namespace openapitools {
 namespace client {
 namespace model {
 
+class AllegroCategoryNode;
 class AllegroItem;
 
 
@@ -56,6 +58,15 @@ public:
 
     /////////////////////////////////////////////
     /// AllegroPage members
+
+    /// <summary>
+    /// Localized suggested category hierarchy, from root to leaf.
+    /// </summary>
+    std::vector<std::shared_ptr<AllegroCategoryNode>>& getSuggestedCategoryPath();
+    bool suggestedCategoryPathIsSet() const;
+    void unsetSuggested_category_path();
+
+    void setSuggestedCategoryPath(const std::vector<std::shared_ptr<AllegroCategoryNode>>& value);
 
     /// <summary>
     /// 
@@ -176,6 +187,8 @@ public:
 
 
 protected:
+    std::vector<std::shared_ptr<AllegroCategoryNode>> m_Suggested_category_path;
+    bool m_Suggested_category_pathIsSet;
     utility::string_t m_Search_phrase;
     bool m_Search_phraseIsSet;
     utility::string_t m_Order;
