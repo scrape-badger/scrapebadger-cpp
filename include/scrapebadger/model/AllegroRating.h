@@ -21,6 +21,7 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/model/AllegroSellerReply.h"
 #include <cpprest/details/basic_types.h>
 #include "scrapebadger/model/AllegroRatedOffer.h"
 #include <vector>
@@ -30,6 +31,7 @@ namespace openapitools {
 namespace client {
 namespace model {
 
+class AllegroSellerReply;
 class AllegroRatedOffer;
 
 
@@ -56,6 +58,69 @@ public:
 
     /////////////////////////////////////////////
     /// AllegroRating members
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getTranslatedComment() const;
+    bool translatedCommentIsSet() const;
+    void unsetTranslated_comment();
+
+    void setTranslatedComment(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getTranslationLanguage() const;
+    bool translationLanguageIsSet() const;
+    void unsetTranslation_language();
+
+    void setTranslationLanguage(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    std::shared_ptr<AllegroSellerReply> getSellerReply() const;
+    bool sellerReplyIsSet() const;
+    void unsetSeller_reply();
+
+    void setSellerReply(const std::shared_ptr<AllegroSellerReply>& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getEditedAt() const;
+    bool editedAtIsSet() const;
+    void unsetEdited_at();
+
+    void setEditedAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getEditedUtc() const;
+    bool editedUtcIsSet() const;
+    void unsetEdited_utc();
+
+    void setEditedUtc(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getExclusionCode() const;
+    bool exclusionCodeIsSet() const;
+    void unsetExclusion_code();
+
+    void setExclusionCode(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getExclusionDescription() const;
+    bool exclusionDescriptionIsSet() const;
+    void unsetExclusion_description();
+
+    void setExclusionDescription(const utility::string_t& value);
 
     /// <summary>
     /// 
@@ -167,6 +232,20 @@ public:
 
 
 protected:
+    utility::string_t m_Translated_comment;
+    bool m_Translated_commentIsSet;
+    utility::string_t m_Translation_language;
+    bool m_Translation_languageIsSet;
+    std::shared_ptr<AllegroSellerReply> m_Seller_reply;
+    bool m_Seller_replyIsSet;
+    utility::string_t m_Edited_at;
+    bool m_Edited_atIsSet;
+    double m_Edited_utc;
+    bool m_Edited_utcIsSet;
+    utility::string_t m_Exclusion_code;
+    bool m_Exclusion_codeIsSet;
+    utility::string_t m_Exclusion_description;
+    bool m_Exclusion_descriptionIsSet;
     utility::string_t m_Id;
     bool m_IdIsSet;
     bool m_Recommended;

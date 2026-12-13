@@ -45,6 +45,64 @@ AllegroDetail::AllegroDetail()
     m_Rating_count = 0;
     m_Rating_countIsSet = false;
     m_ParametersIsSet = false;
+    m_Offer_status = utility::conversions::to_string_t("");
+    m_Offer_statusIsSet = false;
+    m_Original_title = utility::conversions::to_string_t("");
+    m_Original_titleIsSet = false;
+    m_Buy_now = false;
+    m_Buy_nowIsSet = false;
+    m_Buyer_count = 0;
+    m_Buyer_countIsSet = false;
+    m_Offer_count = 0;
+    m_Offer_countIsSet = false;
+    m_Product_offers_url = utility::conversions::to_string_t("");
+    m_Product_offers_urlIsSet = false;
+    m_Dispatch_country = utility::conversions::to_string_t("");
+    m_Dispatch_countryIsSet = false;
+    m_Dispatch_country_name = utility::conversions::to_string_t("");
+    m_Dispatch_country_nameIsSet = false;
+    m_Foreign_dispatch = false;
+    m_Foreign_dispatchIsSet = false;
+    m_Handling_time_label = utility::conversions::to_string_t("");
+    m_Handling_time_labelIsSet = false;
+    m_Cheapest_delivery_price = utility::conversions::to_string_t("");
+    m_Cheapest_delivery_priceIsSet = false;
+    m_Price_with_delivery_label = utility::conversions::to_string_t("");
+    m_Price_with_delivery_labelIsSet = false;
+    m_Warranty_period_label = utility::conversions::to_string_t("");
+    m_Warranty_period_labelIsSet = false;
+    m_Warranty_type_label = utility::conversions::to_string_t("");
+    m_Warranty_type_labelIsSet = false;
+    m_Implied_warranty_period_label = utility::conversions::to_string_t("");
+    m_Implied_warranty_period_labelIsSet = false;
+    m_Business_implied_warranty_period_label = utility::conversions::to_string_t("");
+    m_Business_implied_warranty_period_labelIsSet = false;
+    m_Withdrawal_period_label = utility::conversions::to_string_t("");
+    m_Withdrawal_period_labelIsSet = false;
+    m_Return_cost_label = utility::conversions::to_string_t("");
+    m_Return_cost_labelIsSet = false;
+    m_Seller_company_verified = false;
+    m_Seller_company_verifiedIsSet = false;
+    m_Seller_positive_count_last_year = 0;
+    m_Seller_positive_count_last_yearIsSet = false;
+    m_Seller_negative_count_last_year = 0;
+    m_Seller_negative_count_last_yearIsSet = false;
+    m_Seller_positive_percent_last_year = 0.0;
+    m_Seller_positive_percent_last_yearIsSet = false;
+    m_Seller_negative_percent_last_year = 0.0;
+    m_Seller_negative_percent_last_yearIsSet = false;
+    m_Started_at = utility::conversions::to_string_t("");
+    m_Started_atIsSet = false;
+    m_Started_utc = 0.0;
+    m_Started_utcIsSet = false;
+    m_Ending_at = utility::conversions::to_string_t("");
+    m_Ending_atIsSet = false;
+    m_Ending_utc = 0.0;
+    m_Ending_utcIsSet = false;
+    m_Ended_at = utility::conversions::to_string_t("");
+    m_Ended_atIsSet = false;
+    m_Ended_utc = 0.0;
+    m_Ended_utcIsSet = false;
     m_Product_name = utility::conversions::to_string_t("");
     m_Product_nameIsSet = false;
     m_Seller_logo = utility::conversions::to_string_t("");
@@ -178,6 +236,122 @@ web::json::value AllegroDetail::toJson() const
     if(m_ParametersIsSet)
     {
         val[utility::conversions::to_string_t(U("parameters"))] = ModelBase::toJson(m_Parameters);
+    }
+    if(m_Offer_statusIsSet)
+    {
+        val[utility::conversions::to_string_t(U("offer_status"))] = ModelBase::toJson(m_Offer_status);
+    }
+    if(m_Original_titleIsSet)
+    {
+        val[utility::conversions::to_string_t(U("original_title"))] = ModelBase::toJson(m_Original_title);
+    }
+    if(m_Buy_nowIsSet)
+    {
+        val[utility::conversions::to_string_t(U("buy_now"))] = ModelBase::toJson(m_Buy_now);
+    }
+    if(m_Buyer_countIsSet)
+    {
+        val[utility::conversions::to_string_t(U("buyer_count"))] = ModelBase::toJson(m_Buyer_count);
+    }
+    if(m_Offer_countIsSet)
+    {
+        val[utility::conversions::to_string_t(U("offer_count"))] = ModelBase::toJson(m_Offer_count);
+    }
+    if(m_Product_offers_urlIsSet)
+    {
+        val[utility::conversions::to_string_t(U("product_offers_url"))] = ModelBase::toJson(m_Product_offers_url);
+    }
+    if(m_Dispatch_countryIsSet)
+    {
+        val[utility::conversions::to_string_t(U("dispatch_country"))] = ModelBase::toJson(m_Dispatch_country);
+    }
+    if(m_Dispatch_country_nameIsSet)
+    {
+        val[utility::conversions::to_string_t(U("dispatch_country_name"))] = ModelBase::toJson(m_Dispatch_country_name);
+    }
+    if(m_Foreign_dispatchIsSet)
+    {
+        val[utility::conversions::to_string_t(U("foreign_dispatch"))] = ModelBase::toJson(m_Foreign_dispatch);
+    }
+    if(m_Handling_time_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("handling_time_label"))] = ModelBase::toJson(m_Handling_time_label);
+    }
+    if(m_Cheapest_delivery_priceIsSet)
+    {
+        val[utility::conversions::to_string_t(U("cheapest_delivery_price"))] = ModelBase::toJson(m_Cheapest_delivery_price);
+    }
+    if(m_Price_with_delivery_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("price_with_delivery_label"))] = ModelBase::toJson(m_Price_with_delivery_label);
+    }
+    if(m_Warranty_period_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("warranty_period_label"))] = ModelBase::toJson(m_Warranty_period_label);
+    }
+    if(m_Warranty_type_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("warranty_type_label"))] = ModelBase::toJson(m_Warranty_type_label);
+    }
+    if(m_Implied_warranty_period_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("implied_warranty_period_label"))] = ModelBase::toJson(m_Implied_warranty_period_label);
+    }
+    if(m_Business_implied_warranty_period_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("business_implied_warranty_period_label"))] = ModelBase::toJson(m_Business_implied_warranty_period_label);
+    }
+    if(m_Withdrawal_period_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("withdrawal_period_label"))] = ModelBase::toJson(m_Withdrawal_period_label);
+    }
+    if(m_Return_cost_labelIsSet)
+    {
+        val[utility::conversions::to_string_t(U("return_cost_label"))] = ModelBase::toJson(m_Return_cost_label);
+    }
+    if(m_Seller_company_verifiedIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_company_verified"))] = ModelBase::toJson(m_Seller_company_verified);
+    }
+    if(m_Seller_positive_count_last_yearIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_positive_count_last_year"))] = ModelBase::toJson(m_Seller_positive_count_last_year);
+    }
+    if(m_Seller_negative_count_last_yearIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_negative_count_last_year"))] = ModelBase::toJson(m_Seller_negative_count_last_year);
+    }
+    if(m_Seller_positive_percent_last_yearIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_positive_percent_last_year"))] = ModelBase::toJson(m_Seller_positive_percent_last_year);
+    }
+    if(m_Seller_negative_percent_last_yearIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_negative_percent_last_year"))] = ModelBase::toJson(m_Seller_negative_percent_last_year);
+    }
+    if(m_Started_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("started_at"))] = ModelBase::toJson(m_Started_at);
+    }
+    if(m_Started_utcIsSet)
+    {
+        val[utility::conversions::to_string_t(U("started_utc"))] = ModelBase::toJson(m_Started_utc);
+    }
+    if(m_Ending_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("ending_at"))] = ModelBase::toJson(m_Ending_at);
+    }
+    if(m_Ending_utcIsSet)
+    {
+        val[utility::conversions::to_string_t(U("ending_utc"))] = ModelBase::toJson(m_Ending_utc);
+    }
+    if(m_Ended_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("ended_at"))] = ModelBase::toJson(m_Ended_at);
+    }
+    if(m_Ended_utcIsSet)
+    {
+        val[utility::conversions::to_string_t(U("ended_utc"))] = ModelBase::toJson(m_Ended_utc);
     }
     if(m_Product_nameIsSet)
     {
@@ -461,6 +635,296 @@ bool AllegroDetail::fromJson(const web::json::value& val)
             std::map<utility::string_t, std::vector<utility::string_t>> refVal_setParameters;
             ok &= ModelBase::fromJson(fieldValue, refVal_setParameters);
             setParameters(refVal_setParameters);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("offer_status"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("offer_status")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setOfferStatus;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setOfferStatus);
+            setOfferStatus(refVal_setOfferStatus);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("original_title"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("original_title")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setOriginalTitle;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setOriginalTitle);
+            setOriginalTitle(refVal_setOriginalTitle);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("buy_now"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("buy_now")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setBuyNow;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setBuyNow);
+            setBuyNow(refVal_setBuyNow);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("buyer_count"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("buyer_count")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setBuyerCount;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setBuyerCount);
+            setBuyerCount(refVal_setBuyerCount);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("offer_count"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("offer_count")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setOfferCount;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setOfferCount);
+            setOfferCount(refVal_setOfferCount);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("product_offers_url"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("product_offers_url")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setProductOffersUrl;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setProductOffersUrl);
+            setProductOffersUrl(refVal_setProductOffersUrl);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("dispatch_country"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("dispatch_country")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setDispatchCountry;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setDispatchCountry);
+            setDispatchCountry(refVal_setDispatchCountry);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("dispatch_country_name"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("dispatch_country_name")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setDispatchCountryName;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setDispatchCountryName);
+            setDispatchCountryName(refVal_setDispatchCountryName);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("foreign_dispatch"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("foreign_dispatch")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setForeignDispatch;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setForeignDispatch);
+            setForeignDispatch(refVal_setForeignDispatch);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("handling_time_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("handling_time_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setHandlingTimeLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setHandlingTimeLabel);
+            setHandlingTimeLabel(refVal_setHandlingTimeLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("cheapest_delivery_price"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("cheapest_delivery_price")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setCheapestDeliveryPrice;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setCheapestDeliveryPrice);
+            setCheapestDeliveryPrice(refVal_setCheapestDeliveryPrice);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("price_with_delivery_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("price_with_delivery_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setPriceWithDeliveryLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setPriceWithDeliveryLabel);
+            setPriceWithDeliveryLabel(refVal_setPriceWithDeliveryLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("warranty_period_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("warranty_period_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setWarrantyPeriodLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setWarrantyPeriodLabel);
+            setWarrantyPeriodLabel(refVal_setWarrantyPeriodLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("warranty_type_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("warranty_type_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setWarrantyTypeLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setWarrantyTypeLabel);
+            setWarrantyTypeLabel(refVal_setWarrantyTypeLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("implied_warranty_period_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("implied_warranty_period_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setImpliedWarrantyPeriodLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setImpliedWarrantyPeriodLabel);
+            setImpliedWarrantyPeriodLabel(refVal_setImpliedWarrantyPeriodLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("business_implied_warranty_period_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("business_implied_warranty_period_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setBusinessImpliedWarrantyPeriodLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setBusinessImpliedWarrantyPeriodLabel);
+            setBusinessImpliedWarrantyPeriodLabel(refVal_setBusinessImpliedWarrantyPeriodLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("withdrawal_period_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("withdrawal_period_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setWithdrawalPeriodLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setWithdrawalPeriodLabel);
+            setWithdrawalPeriodLabel(refVal_setWithdrawalPeriodLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("return_cost_label"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("return_cost_label")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setReturnCostLabel;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setReturnCostLabel);
+            setReturnCostLabel(refVal_setReturnCostLabel);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_company_verified"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_company_verified")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setSellerCompanyVerified;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerCompanyVerified);
+            setSellerCompanyVerified(refVal_setSellerCompanyVerified);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_positive_count_last_year"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_positive_count_last_year")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setSellerPositiveCountLastYear;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerPositiveCountLastYear);
+            setSellerPositiveCountLastYear(refVal_setSellerPositiveCountLastYear);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_negative_count_last_year"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_negative_count_last_year")));
+        if(!fieldValue.is_null())
+        {
+            int32_t refVal_setSellerNegativeCountLastYear;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerNegativeCountLastYear);
+            setSellerNegativeCountLastYear(refVal_setSellerNegativeCountLastYear);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_positive_percent_last_year"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_positive_percent_last_year")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setSellerPositivePercentLastYear;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerPositivePercentLastYear);
+            setSellerPositivePercentLastYear(refVal_setSellerPositivePercentLastYear);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_negative_percent_last_year"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_negative_percent_last_year")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setSellerNegativePercentLastYear;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerNegativePercentLastYear);
+            setSellerNegativePercentLastYear(refVal_setSellerNegativePercentLastYear);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("started_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("started_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setStartedAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setStartedAt);
+            setStartedAt(refVal_setStartedAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("started_utc"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("started_utc")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setStartedUtc;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setStartedUtc);
+            setStartedUtc(refVal_setStartedUtc);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("ending_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("ending_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setEndingAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEndingAt);
+            setEndingAt(refVal_setEndingAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("ending_utc"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("ending_utc")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setEndingUtc;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEndingUtc);
+            setEndingUtc(refVal_setEndingUtc);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("ended_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("ended_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setEndedAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEndedAt);
+            setEndedAt(refVal_setEndedAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("ended_utc"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("ended_utc")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setEndedUtc;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEndedUtc);
+            setEndedUtc(refVal_setEndedUtc);
         }
     }
     if(val.has_field(utility::conversions::to_string_t(U("product_name"))))
@@ -911,6 +1375,122 @@ void AllegroDetail::toMultipart(std::shared_ptr<MultipartFormData> multipart, co
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("parameters")), m_Parameters));
     }
+    if(m_Offer_statusIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("offer_status")), m_Offer_status));
+    }
+    if(m_Original_titleIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("original_title")), m_Original_title));
+    }
+    if(m_Buy_nowIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("buy_now")), m_Buy_now));
+    }
+    if(m_Buyer_countIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("buyer_count")), m_Buyer_count));
+    }
+    if(m_Offer_countIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("offer_count")), m_Offer_count));
+    }
+    if(m_Product_offers_urlIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("product_offers_url")), m_Product_offers_url));
+    }
+    if(m_Dispatch_countryIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("dispatch_country")), m_Dispatch_country));
+    }
+    if(m_Dispatch_country_nameIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("dispatch_country_name")), m_Dispatch_country_name));
+    }
+    if(m_Foreign_dispatchIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("foreign_dispatch")), m_Foreign_dispatch));
+    }
+    if(m_Handling_time_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("handling_time_label")), m_Handling_time_label));
+    }
+    if(m_Cheapest_delivery_priceIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("cheapest_delivery_price")), m_Cheapest_delivery_price));
+    }
+    if(m_Price_with_delivery_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("price_with_delivery_label")), m_Price_with_delivery_label));
+    }
+    if(m_Warranty_period_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("warranty_period_label")), m_Warranty_period_label));
+    }
+    if(m_Warranty_type_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("warranty_type_label")), m_Warranty_type_label));
+    }
+    if(m_Implied_warranty_period_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("implied_warranty_period_label")), m_Implied_warranty_period_label));
+    }
+    if(m_Business_implied_warranty_period_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("business_implied_warranty_period_label")), m_Business_implied_warranty_period_label));
+    }
+    if(m_Withdrawal_period_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("withdrawal_period_label")), m_Withdrawal_period_label));
+    }
+    if(m_Return_cost_labelIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("return_cost_label")), m_Return_cost_label));
+    }
+    if(m_Seller_company_verifiedIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_company_verified")), m_Seller_company_verified));
+    }
+    if(m_Seller_positive_count_last_yearIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_positive_count_last_year")), m_Seller_positive_count_last_year));
+    }
+    if(m_Seller_negative_count_last_yearIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_negative_count_last_year")), m_Seller_negative_count_last_year));
+    }
+    if(m_Seller_positive_percent_last_yearIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_positive_percent_last_year")), m_Seller_positive_percent_last_year));
+    }
+    if(m_Seller_negative_percent_last_yearIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_negative_percent_last_year")), m_Seller_negative_percent_last_year));
+    }
+    if(m_Started_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("started_at")), m_Started_at));
+    }
+    if(m_Started_utcIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("started_utc")), m_Started_utc));
+    }
+    if(m_Ending_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("ending_at")), m_Ending_at));
+    }
+    if(m_Ending_utcIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("ending_utc")), m_Ending_utc));
+    }
+    if(m_Ended_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("ended_at")), m_Ended_at));
+    }
+    if(m_Ended_utcIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("ended_utc")), m_Ended_utc));
+    }
     if(m_Product_nameIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("product_name")), m_Product_name));
@@ -1149,6 +1729,180 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
         std::map<utility::string_t, std::vector<utility::string_t>> refVal_setParameters;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("parameters"))), refVal_setParameters );
         setParameters(refVal_setParameters);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("offer_status"))))
+    {
+        utility::string_t refVal_setOfferStatus;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("offer_status"))), refVal_setOfferStatus );
+        setOfferStatus(refVal_setOfferStatus);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("original_title"))))
+    {
+        utility::string_t refVal_setOriginalTitle;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("original_title"))), refVal_setOriginalTitle );
+        setOriginalTitle(refVal_setOriginalTitle);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("buy_now"))))
+    {
+        bool refVal_setBuyNow;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("buy_now"))), refVal_setBuyNow );
+        setBuyNow(refVal_setBuyNow);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("buyer_count"))))
+    {
+        int32_t refVal_setBuyerCount;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("buyer_count"))), refVal_setBuyerCount );
+        setBuyerCount(refVal_setBuyerCount);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("offer_count"))))
+    {
+        int32_t refVal_setOfferCount;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("offer_count"))), refVal_setOfferCount );
+        setOfferCount(refVal_setOfferCount);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("product_offers_url"))))
+    {
+        utility::string_t refVal_setProductOffersUrl;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("product_offers_url"))), refVal_setProductOffersUrl );
+        setProductOffersUrl(refVal_setProductOffersUrl);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("dispatch_country"))))
+    {
+        utility::string_t refVal_setDispatchCountry;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("dispatch_country"))), refVal_setDispatchCountry );
+        setDispatchCountry(refVal_setDispatchCountry);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("dispatch_country_name"))))
+    {
+        utility::string_t refVal_setDispatchCountryName;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("dispatch_country_name"))), refVal_setDispatchCountryName );
+        setDispatchCountryName(refVal_setDispatchCountryName);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("foreign_dispatch"))))
+    {
+        bool refVal_setForeignDispatch;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("foreign_dispatch"))), refVal_setForeignDispatch );
+        setForeignDispatch(refVal_setForeignDispatch);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("handling_time_label"))))
+    {
+        utility::string_t refVal_setHandlingTimeLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("handling_time_label"))), refVal_setHandlingTimeLabel );
+        setHandlingTimeLabel(refVal_setHandlingTimeLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("cheapest_delivery_price"))))
+    {
+        utility::string_t refVal_setCheapestDeliveryPrice;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("cheapest_delivery_price"))), refVal_setCheapestDeliveryPrice );
+        setCheapestDeliveryPrice(refVal_setCheapestDeliveryPrice);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("price_with_delivery_label"))))
+    {
+        utility::string_t refVal_setPriceWithDeliveryLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("price_with_delivery_label"))), refVal_setPriceWithDeliveryLabel );
+        setPriceWithDeliveryLabel(refVal_setPriceWithDeliveryLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("warranty_period_label"))))
+    {
+        utility::string_t refVal_setWarrantyPeriodLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("warranty_period_label"))), refVal_setWarrantyPeriodLabel );
+        setWarrantyPeriodLabel(refVal_setWarrantyPeriodLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("warranty_type_label"))))
+    {
+        utility::string_t refVal_setWarrantyTypeLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("warranty_type_label"))), refVal_setWarrantyTypeLabel );
+        setWarrantyTypeLabel(refVal_setWarrantyTypeLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("implied_warranty_period_label"))))
+    {
+        utility::string_t refVal_setImpliedWarrantyPeriodLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("implied_warranty_period_label"))), refVal_setImpliedWarrantyPeriodLabel );
+        setImpliedWarrantyPeriodLabel(refVal_setImpliedWarrantyPeriodLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("business_implied_warranty_period_label"))))
+    {
+        utility::string_t refVal_setBusinessImpliedWarrantyPeriodLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("business_implied_warranty_period_label"))), refVal_setBusinessImpliedWarrantyPeriodLabel );
+        setBusinessImpliedWarrantyPeriodLabel(refVal_setBusinessImpliedWarrantyPeriodLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("withdrawal_period_label"))))
+    {
+        utility::string_t refVal_setWithdrawalPeriodLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("withdrawal_period_label"))), refVal_setWithdrawalPeriodLabel );
+        setWithdrawalPeriodLabel(refVal_setWithdrawalPeriodLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("return_cost_label"))))
+    {
+        utility::string_t refVal_setReturnCostLabel;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("return_cost_label"))), refVal_setReturnCostLabel );
+        setReturnCostLabel(refVal_setReturnCostLabel);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_company_verified"))))
+    {
+        bool refVal_setSellerCompanyVerified;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_company_verified"))), refVal_setSellerCompanyVerified );
+        setSellerCompanyVerified(refVal_setSellerCompanyVerified);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_positive_count_last_year"))))
+    {
+        int32_t refVal_setSellerPositiveCountLastYear;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_positive_count_last_year"))), refVal_setSellerPositiveCountLastYear );
+        setSellerPositiveCountLastYear(refVal_setSellerPositiveCountLastYear);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_negative_count_last_year"))))
+    {
+        int32_t refVal_setSellerNegativeCountLastYear;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_negative_count_last_year"))), refVal_setSellerNegativeCountLastYear );
+        setSellerNegativeCountLastYear(refVal_setSellerNegativeCountLastYear);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_positive_percent_last_year"))))
+    {
+        double refVal_setSellerPositivePercentLastYear;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_positive_percent_last_year"))), refVal_setSellerPositivePercentLastYear );
+        setSellerPositivePercentLastYear(refVal_setSellerPositivePercentLastYear);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_negative_percent_last_year"))))
+    {
+        double refVal_setSellerNegativePercentLastYear;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_negative_percent_last_year"))), refVal_setSellerNegativePercentLastYear );
+        setSellerNegativePercentLastYear(refVal_setSellerNegativePercentLastYear);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("started_at"))))
+    {
+        utility::string_t refVal_setStartedAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("started_at"))), refVal_setStartedAt );
+        setStartedAt(refVal_setStartedAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("started_utc"))))
+    {
+        double refVal_setStartedUtc;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("started_utc"))), refVal_setStartedUtc );
+        setStartedUtc(refVal_setStartedUtc);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("ending_at"))))
+    {
+        utility::string_t refVal_setEndingAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ending_at"))), refVal_setEndingAt );
+        setEndingAt(refVal_setEndingAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("ending_utc"))))
+    {
+        double refVal_setEndingUtc;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ending_utc"))), refVal_setEndingUtc );
+        setEndingUtc(refVal_setEndingUtc);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("ended_at"))))
+    {
+        utility::string_t refVal_setEndedAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ended_at"))), refVal_setEndedAt );
+        setEndedAt(refVal_setEndedAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("ended_utc"))))
+    {
+        double refVal_setEndedUtc;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ended_utc"))), refVal_setEndedUtc );
+        setEndedUtc(refVal_setEndedUtc);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("product_name"))))
     {
@@ -1626,6 +2380,586 @@ bool AllegroDetail::parametersIsSet() const
 void AllegroDetail::unsetParameters()
 {
     m_ParametersIsSet = false;
+}
+utility::string_t AllegroDetail::getOfferStatus() const
+{
+    return m_Offer_status;
+}
+
+void AllegroDetail::setOfferStatus(const utility::string_t& value)
+{
+    m_Offer_status = value;
+    m_Offer_statusIsSet = true;
+}
+
+bool AllegroDetail::offerStatusIsSet() const
+{
+    return m_Offer_statusIsSet;
+}
+
+void AllegroDetail::unsetOffer_status()
+{
+    m_Offer_statusIsSet = false;
+}
+utility::string_t AllegroDetail::getOriginalTitle() const
+{
+    return m_Original_title;
+}
+
+void AllegroDetail::setOriginalTitle(const utility::string_t& value)
+{
+    m_Original_title = value;
+    m_Original_titleIsSet = true;
+}
+
+bool AllegroDetail::originalTitleIsSet() const
+{
+    return m_Original_titleIsSet;
+}
+
+void AllegroDetail::unsetOriginal_title()
+{
+    m_Original_titleIsSet = false;
+}
+bool AllegroDetail::isBuyNow() const
+{
+    return m_Buy_now;
+}
+
+void AllegroDetail::setBuyNow(bool value)
+{
+    m_Buy_now = value;
+    m_Buy_nowIsSet = true;
+}
+
+bool AllegroDetail::buyNowIsSet() const
+{
+    return m_Buy_nowIsSet;
+}
+
+void AllegroDetail::unsetBuy_now()
+{
+    m_Buy_nowIsSet = false;
+}
+int32_t AllegroDetail::getBuyerCount() const
+{
+    return m_Buyer_count;
+}
+
+void AllegroDetail::setBuyerCount(int32_t value)
+{
+    m_Buyer_count = value;
+    m_Buyer_countIsSet = true;
+}
+
+bool AllegroDetail::buyerCountIsSet() const
+{
+    return m_Buyer_countIsSet;
+}
+
+void AllegroDetail::unsetBuyer_count()
+{
+    m_Buyer_countIsSet = false;
+}
+int32_t AllegroDetail::getOfferCount() const
+{
+    return m_Offer_count;
+}
+
+void AllegroDetail::setOfferCount(int32_t value)
+{
+    m_Offer_count = value;
+    m_Offer_countIsSet = true;
+}
+
+bool AllegroDetail::offerCountIsSet() const
+{
+    return m_Offer_countIsSet;
+}
+
+void AllegroDetail::unsetOffer_count()
+{
+    m_Offer_countIsSet = false;
+}
+utility::string_t AllegroDetail::getProductOffersUrl() const
+{
+    return m_Product_offers_url;
+}
+
+void AllegroDetail::setProductOffersUrl(const utility::string_t& value)
+{
+    m_Product_offers_url = value;
+    m_Product_offers_urlIsSet = true;
+}
+
+bool AllegroDetail::productOffersUrlIsSet() const
+{
+    return m_Product_offers_urlIsSet;
+}
+
+void AllegroDetail::unsetProduct_offers_url()
+{
+    m_Product_offers_urlIsSet = false;
+}
+utility::string_t AllegroDetail::getDispatchCountry() const
+{
+    return m_Dispatch_country;
+}
+
+void AllegroDetail::setDispatchCountry(const utility::string_t& value)
+{
+    m_Dispatch_country = value;
+    m_Dispatch_countryIsSet = true;
+}
+
+bool AllegroDetail::dispatchCountryIsSet() const
+{
+    return m_Dispatch_countryIsSet;
+}
+
+void AllegroDetail::unsetDispatch_country()
+{
+    m_Dispatch_countryIsSet = false;
+}
+utility::string_t AllegroDetail::getDispatchCountryName() const
+{
+    return m_Dispatch_country_name;
+}
+
+void AllegroDetail::setDispatchCountryName(const utility::string_t& value)
+{
+    m_Dispatch_country_name = value;
+    m_Dispatch_country_nameIsSet = true;
+}
+
+bool AllegroDetail::dispatchCountryNameIsSet() const
+{
+    return m_Dispatch_country_nameIsSet;
+}
+
+void AllegroDetail::unsetDispatch_country_name()
+{
+    m_Dispatch_country_nameIsSet = false;
+}
+bool AllegroDetail::isForeignDispatch() const
+{
+    return m_Foreign_dispatch;
+}
+
+void AllegroDetail::setForeignDispatch(bool value)
+{
+    m_Foreign_dispatch = value;
+    m_Foreign_dispatchIsSet = true;
+}
+
+bool AllegroDetail::foreignDispatchIsSet() const
+{
+    return m_Foreign_dispatchIsSet;
+}
+
+void AllegroDetail::unsetForeign_dispatch()
+{
+    m_Foreign_dispatchIsSet = false;
+}
+utility::string_t AllegroDetail::getHandlingTimeLabel() const
+{
+    return m_Handling_time_label;
+}
+
+void AllegroDetail::setHandlingTimeLabel(const utility::string_t& value)
+{
+    m_Handling_time_label = value;
+    m_Handling_time_labelIsSet = true;
+}
+
+bool AllegroDetail::handlingTimeLabelIsSet() const
+{
+    return m_Handling_time_labelIsSet;
+}
+
+void AllegroDetail::unsetHandling_time_label()
+{
+    m_Handling_time_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getCheapestDeliveryPrice() const
+{
+    return m_Cheapest_delivery_price;
+}
+
+void AllegroDetail::setCheapestDeliveryPrice(const utility::string_t& value)
+{
+    m_Cheapest_delivery_price = value;
+    m_Cheapest_delivery_priceIsSet = true;
+}
+
+bool AllegroDetail::cheapestDeliveryPriceIsSet() const
+{
+    return m_Cheapest_delivery_priceIsSet;
+}
+
+void AllegroDetail::unsetCheapest_delivery_price()
+{
+    m_Cheapest_delivery_priceIsSet = false;
+}
+utility::string_t AllegroDetail::getPriceWithDeliveryLabel() const
+{
+    return m_Price_with_delivery_label;
+}
+
+void AllegroDetail::setPriceWithDeliveryLabel(const utility::string_t& value)
+{
+    m_Price_with_delivery_label = value;
+    m_Price_with_delivery_labelIsSet = true;
+}
+
+bool AllegroDetail::priceWithDeliveryLabelIsSet() const
+{
+    return m_Price_with_delivery_labelIsSet;
+}
+
+void AllegroDetail::unsetPrice_with_delivery_label()
+{
+    m_Price_with_delivery_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getWarrantyPeriodLabel() const
+{
+    return m_Warranty_period_label;
+}
+
+void AllegroDetail::setWarrantyPeriodLabel(const utility::string_t& value)
+{
+    m_Warranty_period_label = value;
+    m_Warranty_period_labelIsSet = true;
+}
+
+bool AllegroDetail::warrantyPeriodLabelIsSet() const
+{
+    return m_Warranty_period_labelIsSet;
+}
+
+void AllegroDetail::unsetWarranty_period_label()
+{
+    m_Warranty_period_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getWarrantyTypeLabel() const
+{
+    return m_Warranty_type_label;
+}
+
+void AllegroDetail::setWarrantyTypeLabel(const utility::string_t& value)
+{
+    m_Warranty_type_label = value;
+    m_Warranty_type_labelIsSet = true;
+}
+
+bool AllegroDetail::warrantyTypeLabelIsSet() const
+{
+    return m_Warranty_type_labelIsSet;
+}
+
+void AllegroDetail::unsetWarranty_type_label()
+{
+    m_Warranty_type_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getImpliedWarrantyPeriodLabel() const
+{
+    return m_Implied_warranty_period_label;
+}
+
+void AllegroDetail::setImpliedWarrantyPeriodLabel(const utility::string_t& value)
+{
+    m_Implied_warranty_period_label = value;
+    m_Implied_warranty_period_labelIsSet = true;
+}
+
+bool AllegroDetail::impliedWarrantyPeriodLabelIsSet() const
+{
+    return m_Implied_warranty_period_labelIsSet;
+}
+
+void AllegroDetail::unsetImplied_warranty_period_label()
+{
+    m_Implied_warranty_period_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getBusinessImpliedWarrantyPeriodLabel() const
+{
+    return m_Business_implied_warranty_period_label;
+}
+
+void AllegroDetail::setBusinessImpliedWarrantyPeriodLabel(const utility::string_t& value)
+{
+    m_Business_implied_warranty_period_label = value;
+    m_Business_implied_warranty_period_labelIsSet = true;
+}
+
+bool AllegroDetail::businessImpliedWarrantyPeriodLabelIsSet() const
+{
+    return m_Business_implied_warranty_period_labelIsSet;
+}
+
+void AllegroDetail::unsetBusiness_implied_warranty_period_label()
+{
+    m_Business_implied_warranty_period_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getWithdrawalPeriodLabel() const
+{
+    return m_Withdrawal_period_label;
+}
+
+void AllegroDetail::setWithdrawalPeriodLabel(const utility::string_t& value)
+{
+    m_Withdrawal_period_label = value;
+    m_Withdrawal_period_labelIsSet = true;
+}
+
+bool AllegroDetail::withdrawalPeriodLabelIsSet() const
+{
+    return m_Withdrawal_period_labelIsSet;
+}
+
+void AllegroDetail::unsetWithdrawal_period_label()
+{
+    m_Withdrawal_period_labelIsSet = false;
+}
+utility::string_t AllegroDetail::getReturnCostLabel() const
+{
+    return m_Return_cost_label;
+}
+
+void AllegroDetail::setReturnCostLabel(const utility::string_t& value)
+{
+    m_Return_cost_label = value;
+    m_Return_cost_labelIsSet = true;
+}
+
+bool AllegroDetail::returnCostLabelIsSet() const
+{
+    return m_Return_cost_labelIsSet;
+}
+
+void AllegroDetail::unsetReturn_cost_label()
+{
+    m_Return_cost_labelIsSet = false;
+}
+bool AllegroDetail::isSellerCompanyVerified() const
+{
+    return m_Seller_company_verified;
+}
+
+void AllegroDetail::setSellerCompanyVerified(bool value)
+{
+    m_Seller_company_verified = value;
+    m_Seller_company_verifiedIsSet = true;
+}
+
+bool AllegroDetail::sellerCompanyVerifiedIsSet() const
+{
+    return m_Seller_company_verifiedIsSet;
+}
+
+void AllegroDetail::unsetSeller_company_verified()
+{
+    m_Seller_company_verifiedIsSet = false;
+}
+int32_t AllegroDetail::getSellerPositiveCountLastYear() const
+{
+    return m_Seller_positive_count_last_year;
+}
+
+void AllegroDetail::setSellerPositiveCountLastYear(int32_t value)
+{
+    m_Seller_positive_count_last_year = value;
+    m_Seller_positive_count_last_yearIsSet = true;
+}
+
+bool AllegroDetail::sellerPositiveCountLastYearIsSet() const
+{
+    return m_Seller_positive_count_last_yearIsSet;
+}
+
+void AllegroDetail::unsetSeller_positive_count_last_year()
+{
+    m_Seller_positive_count_last_yearIsSet = false;
+}
+int32_t AllegroDetail::getSellerNegativeCountLastYear() const
+{
+    return m_Seller_negative_count_last_year;
+}
+
+void AllegroDetail::setSellerNegativeCountLastYear(int32_t value)
+{
+    m_Seller_negative_count_last_year = value;
+    m_Seller_negative_count_last_yearIsSet = true;
+}
+
+bool AllegroDetail::sellerNegativeCountLastYearIsSet() const
+{
+    return m_Seller_negative_count_last_yearIsSet;
+}
+
+void AllegroDetail::unsetSeller_negative_count_last_year()
+{
+    m_Seller_negative_count_last_yearIsSet = false;
+}
+double AllegroDetail::getSellerPositivePercentLastYear() const
+{
+    return m_Seller_positive_percent_last_year;
+}
+
+void AllegroDetail::setSellerPositivePercentLastYear(double value)
+{
+    m_Seller_positive_percent_last_year = value;
+    m_Seller_positive_percent_last_yearIsSet = true;
+}
+
+bool AllegroDetail::sellerPositivePercentLastYearIsSet() const
+{
+    return m_Seller_positive_percent_last_yearIsSet;
+}
+
+void AllegroDetail::unsetSeller_positive_percent_last_year()
+{
+    m_Seller_positive_percent_last_yearIsSet = false;
+}
+double AllegroDetail::getSellerNegativePercentLastYear() const
+{
+    return m_Seller_negative_percent_last_year;
+}
+
+void AllegroDetail::setSellerNegativePercentLastYear(double value)
+{
+    m_Seller_negative_percent_last_year = value;
+    m_Seller_negative_percent_last_yearIsSet = true;
+}
+
+bool AllegroDetail::sellerNegativePercentLastYearIsSet() const
+{
+    return m_Seller_negative_percent_last_yearIsSet;
+}
+
+void AllegroDetail::unsetSeller_negative_percent_last_year()
+{
+    m_Seller_negative_percent_last_yearIsSet = false;
+}
+utility::string_t AllegroDetail::getStartedAt() const
+{
+    return m_Started_at;
+}
+
+void AllegroDetail::setStartedAt(const utility::string_t& value)
+{
+    m_Started_at = value;
+    m_Started_atIsSet = true;
+}
+
+bool AllegroDetail::startedAtIsSet() const
+{
+    return m_Started_atIsSet;
+}
+
+void AllegroDetail::unsetStarted_at()
+{
+    m_Started_atIsSet = false;
+}
+double AllegroDetail::getStartedUtc() const
+{
+    return m_Started_utc;
+}
+
+void AllegroDetail::setStartedUtc(double value)
+{
+    m_Started_utc = value;
+    m_Started_utcIsSet = true;
+}
+
+bool AllegroDetail::startedUtcIsSet() const
+{
+    return m_Started_utcIsSet;
+}
+
+void AllegroDetail::unsetStarted_utc()
+{
+    m_Started_utcIsSet = false;
+}
+utility::string_t AllegroDetail::getEndingAt() const
+{
+    return m_Ending_at;
+}
+
+void AllegroDetail::setEndingAt(const utility::string_t& value)
+{
+    m_Ending_at = value;
+    m_Ending_atIsSet = true;
+}
+
+bool AllegroDetail::endingAtIsSet() const
+{
+    return m_Ending_atIsSet;
+}
+
+void AllegroDetail::unsetEnding_at()
+{
+    m_Ending_atIsSet = false;
+}
+double AllegroDetail::getEndingUtc() const
+{
+    return m_Ending_utc;
+}
+
+void AllegroDetail::setEndingUtc(double value)
+{
+    m_Ending_utc = value;
+    m_Ending_utcIsSet = true;
+}
+
+bool AllegroDetail::endingUtcIsSet() const
+{
+    return m_Ending_utcIsSet;
+}
+
+void AllegroDetail::unsetEnding_utc()
+{
+    m_Ending_utcIsSet = false;
+}
+utility::string_t AllegroDetail::getEndedAt() const
+{
+    return m_Ended_at;
+}
+
+void AllegroDetail::setEndedAt(const utility::string_t& value)
+{
+    m_Ended_at = value;
+    m_Ended_atIsSet = true;
+}
+
+bool AllegroDetail::endedAtIsSet() const
+{
+    return m_Ended_atIsSet;
+}
+
+void AllegroDetail::unsetEnded_at()
+{
+    m_Ended_atIsSet = false;
+}
+double AllegroDetail::getEndedUtc() const
+{
+    return m_Ended_utc;
+}
+
+void AllegroDetail::setEndedUtc(double value)
+{
+    m_Ended_utc = value;
+    m_Ended_utcIsSet = true;
+}
+
+bool AllegroDetail::endedUtcIsSet() const
+{
+    return m_Ended_utcIsSet;
+}
+
+void AllegroDetail::unsetEnded_utc()
+{
+    m_Ended_utcIsSet = false;
 }
 utility::string_t AllegroDetail::getProductName() const
 {

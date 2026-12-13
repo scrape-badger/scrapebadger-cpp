@@ -179,6 +179,267 @@ public:
     /// <summary>
     /// 
     /// </summary>
+    utility::string_t getOfferStatus() const;
+    bool offerStatusIsSet() const;
+    void unsetOffer_status();
+
+    void setOfferStatus(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getOriginalTitle() const;
+    bool originalTitleIsSet() const;
+    void unsetOriginal_title();
+
+    void setOriginalTitle(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isBuyNow() const;
+    bool buyNowIsSet() const;
+    void unsetBuy_now();
+
+    void setBuyNow(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getBuyerCount() const;
+    bool buyerCountIsSet() const;
+    void unsetBuyer_count();
+
+    void setBuyerCount(int32_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getOfferCount() const;
+    bool offerCountIsSet() const;
+    void unsetOffer_count();
+
+    void setOfferCount(int32_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getProductOffersUrl() const;
+    bool productOffersUrlIsSet() const;
+    void unsetProduct_offers_url();
+
+    void setProductOffersUrl(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getDispatchCountry() const;
+    bool dispatchCountryIsSet() const;
+    void unsetDispatch_country();
+
+    void setDispatchCountry(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getDispatchCountryName() const;
+    bool dispatchCountryNameIsSet() const;
+    void unsetDispatch_country_name();
+
+    void setDispatchCountryName(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isForeignDispatch() const;
+    bool foreignDispatchIsSet() const;
+    void unsetForeign_dispatch();
+
+    void setForeignDispatch(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getHandlingTimeLabel() const;
+    bool handlingTimeLabelIsSet() const;
+    void unsetHandling_time_label();
+
+    void setHandlingTimeLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getCheapestDeliveryPrice() const;
+    bool cheapestDeliveryPriceIsSet() const;
+    void unsetCheapest_delivery_price();
+
+    void setCheapestDeliveryPrice(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getPriceWithDeliveryLabel() const;
+    bool priceWithDeliveryLabelIsSet() const;
+    void unsetPrice_with_delivery_label();
+
+    void setPriceWithDeliveryLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getWarrantyPeriodLabel() const;
+    bool warrantyPeriodLabelIsSet() const;
+    void unsetWarranty_period_label();
+
+    void setWarrantyPeriodLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getWarrantyTypeLabel() const;
+    bool warrantyTypeLabelIsSet() const;
+    void unsetWarranty_type_label();
+
+    void setWarrantyTypeLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getImpliedWarrantyPeriodLabel() const;
+    bool impliedWarrantyPeriodLabelIsSet() const;
+    void unsetImplied_warranty_period_label();
+
+    void setImpliedWarrantyPeriodLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getBusinessImpliedWarrantyPeriodLabel() const;
+    bool businessImpliedWarrantyPeriodLabelIsSet() const;
+    void unsetBusiness_implied_warranty_period_label();
+
+    void setBusinessImpliedWarrantyPeriodLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getWithdrawalPeriodLabel() const;
+    bool withdrawalPeriodLabelIsSet() const;
+    void unsetWithdrawal_period_label();
+
+    void setWithdrawalPeriodLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getReturnCostLabel() const;
+    bool returnCostLabelIsSet() const;
+    void unsetReturn_cost_label();
+
+    void setReturnCostLabel(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    bool isSellerCompanyVerified() const;
+    bool sellerCompanyVerifiedIsSet() const;
+    void unsetSeller_company_verified();
+
+    void setSellerCompanyVerified(bool value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getSellerPositiveCountLastYear() const;
+    bool sellerPositiveCountLastYearIsSet() const;
+    void unsetSeller_positive_count_last_year();
+
+    void setSellerPositiveCountLastYear(int32_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    int32_t getSellerNegativeCountLastYear() const;
+    bool sellerNegativeCountLastYearIsSet() const;
+    void unsetSeller_negative_count_last_year();
+
+    void setSellerNegativeCountLastYear(int32_t value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getSellerPositivePercentLastYear() const;
+    bool sellerPositivePercentLastYearIsSet() const;
+    void unsetSeller_positive_percent_last_year();
+
+    void setSellerPositivePercentLastYear(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getSellerNegativePercentLastYear() const;
+    bool sellerNegativePercentLastYearIsSet() const;
+    void unsetSeller_negative_percent_last_year();
+
+    void setSellerNegativePercentLastYear(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getStartedAt() const;
+    bool startedAtIsSet() const;
+    void unsetStarted_at();
+
+    void setStartedAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getStartedUtc() const;
+    bool startedUtcIsSet() const;
+    void unsetStarted_utc();
+
+    void setStartedUtc(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getEndingAt() const;
+    bool endingAtIsSet() const;
+    void unsetEnding_at();
+
+    void setEndingAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getEndingUtc() const;
+    bool endingUtcIsSet() const;
+    void unsetEnding_utc();
+
+    void setEndingUtc(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    utility::string_t getEndedAt() const;
+    bool endedAtIsSet() const;
+    void unsetEnded_at();
+
+    void setEndedAt(const utility::string_t& value);
+
+    /// <summary>
+    /// 
+    /// </summary>
+    double getEndedUtc() const;
+    bool endedUtcIsSet() const;
+    void unsetEnded_utc();
+
+    void setEndedUtc(double value);
+
+    /// <summary>
+    /// 
+    /// </summary>
     utility::string_t getProductName() const;
     bool productNameIsSet() const;
     void unsetProduct_name();
@@ -553,6 +814,64 @@ protected:
     bool m_Rating_countIsSet;
     std::map<utility::string_t, std::vector<utility::string_t>> m_Parameters;
     bool m_ParametersIsSet;
+    utility::string_t m_Offer_status;
+    bool m_Offer_statusIsSet;
+    utility::string_t m_Original_title;
+    bool m_Original_titleIsSet;
+    bool m_Buy_now;
+    bool m_Buy_nowIsSet;
+    int32_t m_Buyer_count;
+    bool m_Buyer_countIsSet;
+    int32_t m_Offer_count;
+    bool m_Offer_countIsSet;
+    utility::string_t m_Product_offers_url;
+    bool m_Product_offers_urlIsSet;
+    utility::string_t m_Dispatch_country;
+    bool m_Dispatch_countryIsSet;
+    utility::string_t m_Dispatch_country_name;
+    bool m_Dispatch_country_nameIsSet;
+    bool m_Foreign_dispatch;
+    bool m_Foreign_dispatchIsSet;
+    utility::string_t m_Handling_time_label;
+    bool m_Handling_time_labelIsSet;
+    utility::string_t m_Cheapest_delivery_price;
+    bool m_Cheapest_delivery_priceIsSet;
+    utility::string_t m_Price_with_delivery_label;
+    bool m_Price_with_delivery_labelIsSet;
+    utility::string_t m_Warranty_period_label;
+    bool m_Warranty_period_labelIsSet;
+    utility::string_t m_Warranty_type_label;
+    bool m_Warranty_type_labelIsSet;
+    utility::string_t m_Implied_warranty_period_label;
+    bool m_Implied_warranty_period_labelIsSet;
+    utility::string_t m_Business_implied_warranty_period_label;
+    bool m_Business_implied_warranty_period_labelIsSet;
+    utility::string_t m_Withdrawal_period_label;
+    bool m_Withdrawal_period_labelIsSet;
+    utility::string_t m_Return_cost_label;
+    bool m_Return_cost_labelIsSet;
+    bool m_Seller_company_verified;
+    bool m_Seller_company_verifiedIsSet;
+    int32_t m_Seller_positive_count_last_year;
+    bool m_Seller_positive_count_last_yearIsSet;
+    int32_t m_Seller_negative_count_last_year;
+    bool m_Seller_negative_count_last_yearIsSet;
+    double m_Seller_positive_percent_last_year;
+    bool m_Seller_positive_percent_last_yearIsSet;
+    double m_Seller_negative_percent_last_year;
+    bool m_Seller_negative_percent_last_yearIsSet;
+    utility::string_t m_Started_at;
+    bool m_Started_atIsSet;
+    double m_Started_utc;
+    bool m_Started_utcIsSet;
+    utility::string_t m_Ending_at;
+    bool m_Ending_atIsSet;
+    double m_Ending_utc;
+    bool m_Ending_utcIsSet;
+    utility::string_t m_Ended_at;
+    bool m_Ended_atIsSet;
+    double m_Ended_utc;
+    bool m_Ended_utcIsSet;
     utility::string_t m_Product_name;
     bool m_Product_nameIsSet;
     utility::string_t m_Seller_logo;

@@ -95,6 +95,7 @@ include/scrapebadger/model/AllegroRatings.h
 include/scrapebadger/model/AllegroRepresentativeOffer.h
 include/scrapebadger/model/AllegroReview.h
 include/scrapebadger/model/AllegroReviews.h
+include/scrapebadger/model/AllegroSellerReply.h
 include/scrapebadger/model/AllegroSellerSummary.h
 include/scrapebadger/model/AllegroShippingOption.h
 include/scrapebadger/model/AllegroShop.h
@@ -406,6 +407,7 @@ src/model/AllegroRatings.cpp
 src/model/AllegroRepresentativeOffer.cpp
 src/model/AllegroReview.cpp
 src/model/AllegroReviews.cpp
+src/model/AllegroSellerReply.cpp
 src/model/AllegroSellerSummary.cpp
 src/model/AllegroShippingOption.cpp
 src/model/AllegroShop.cpp

@@ -22,6 +22,19 @@ namespace model {
 
 AllegroRating::AllegroRating()
 {
+    m_Translated_comment = utility::conversions::to_string_t("");
+    m_Translated_commentIsSet = false;
+    m_Translation_language = utility::conversions::to_string_t("");
+    m_Translation_languageIsSet = false;
+    m_Seller_replyIsSet = false;
+    m_Edited_at = utility::conversions::to_string_t("");
+    m_Edited_atIsSet = false;
+    m_Edited_utc = 0.0;
+    m_Edited_utcIsSet = false;
+    m_Exclusion_code = utility::conversions::to_string_t("");
+    m_Exclusion_codeIsSet = false;
+    m_Exclusion_description = utility::conversions::to_string_t("");
+    m_Exclusion_descriptionIsSet = false;
     m_Id = utility::conversions::to_string_t("");
     m_IdIsSet = false;
     m_Recommended = false;
@@ -60,6 +73,34 @@ web::json::value AllegroRating::toJson() const
 
     web::json::value val = web::json::value::object();
     
+    if(m_Translated_commentIsSet)
+    {
+        val[utility::conversions::to_string_t(U("translated_comment"))] = ModelBase::toJson(m_Translated_comment);
+    }
+    if(m_Translation_languageIsSet)
+    {
+        val[utility::conversions::to_string_t(U("translation_language"))] = ModelBase::toJson(m_Translation_language);
+    }
+    if(m_Seller_replyIsSet)
+    {
+        val[utility::conversions::to_string_t(U("seller_reply"))] = ModelBase::toJson(m_Seller_reply);
+    }
+    if(m_Edited_atIsSet)
+    {
+        val[utility::conversions::to_string_t(U("edited_at"))] = ModelBase::toJson(m_Edited_at);
+    }
+    if(m_Edited_utcIsSet)
+    {
+        val[utility::conversions::to_string_t(U("edited_utc"))] = ModelBase::toJson(m_Edited_utc);
+    }
+    if(m_Exclusion_codeIsSet)
+    {
+        val[utility::conversions::to_string_t(U("exclusion_code"))] = ModelBase::toJson(m_Exclusion_code);
+    }
+    if(m_Exclusion_descriptionIsSet)
+    {
+        val[utility::conversions::to_string_t(U("exclusion_description"))] = ModelBase::toJson(m_Exclusion_description);
+    }
     if(m_IdIsSet)
     {
         val[utility::conversions::to_string_t(U("id"))] = ModelBase::toJson(m_Id);
@@ -116,6 +157,76 @@ bool AllegroRating::fromJson(const web::json::value& val)
 {
     bool ok = true;
     
+    if(val.has_field(utility::conversions::to_string_t(U("translated_comment"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("translated_comment")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setTranslatedComment;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setTranslatedComment);
+            setTranslatedComment(refVal_setTranslatedComment);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("translation_language"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("translation_language")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setTranslationLanguage;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setTranslationLanguage);
+            setTranslationLanguage(refVal_setTranslationLanguage);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("seller_reply"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_reply")));
+        if(!fieldValue.is_null())
+        {
+            std::shared_ptr<AllegroSellerReply> refVal_setSellerReply;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setSellerReply);
+            setSellerReply(refVal_setSellerReply);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("edited_at"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("edited_at")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setEditedAt;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEditedAt);
+            setEditedAt(refVal_setEditedAt);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("edited_utc"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("edited_utc")));
+        if(!fieldValue.is_null())
+        {
+            double refVal_setEditedUtc;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setEditedUtc);
+            setEditedUtc(refVal_setEditedUtc);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("exclusion_code"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("exclusion_code")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setExclusionCode;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setExclusionCode);
+            setExclusionCode(refVal_setExclusionCode);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("exclusion_description"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("exclusion_description")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setExclusionDescription;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setExclusionDescription);
+            setExclusionDescription(refVal_setExclusionDescription);
+        }
+    }
     if(val.has_field(utility::conversions::to_string_t(U("id"))))
     {
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
@@ -246,6 +357,34 @@ void AllegroRating::toMultipart(std::shared_ptr<MultipartFormData> multipart, co
     {
         namePrefix += utility::conversions::to_string_t(U("."));
     }
+    if(m_Translated_commentIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("translated_comment")), m_Translated_comment));
+    }
+    if(m_Translation_languageIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("translation_language")), m_Translation_language));
+    }
+    if(m_Seller_replyIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("seller_reply")), m_Seller_reply));
+    }
+    if(m_Edited_atIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("edited_at")), m_Edited_at));
+    }
+    if(m_Edited_utcIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("edited_utc")), m_Edited_utc));
+    }
+    if(m_Exclusion_codeIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("exclusion_code")), m_Exclusion_code));
+    }
+    if(m_Exclusion_descriptionIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("exclusion_description")), m_Exclusion_description));
+    }
     if(m_IdIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("id")), m_Id));
@@ -305,6 +444,48 @@ bool AllegroRating::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
         namePrefix += utility::conversions::to_string_t(U("."));
     }
 
+    if(multipart->hasContent(utility::conversions::to_string_t(U("translated_comment"))))
+    {
+        utility::string_t refVal_setTranslatedComment;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("translated_comment"))), refVal_setTranslatedComment );
+        setTranslatedComment(refVal_setTranslatedComment);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("translation_language"))))
+    {
+        utility::string_t refVal_setTranslationLanguage;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("translation_language"))), refVal_setTranslationLanguage );
+        setTranslationLanguage(refVal_setTranslationLanguage);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("seller_reply"))))
+    {
+        std::shared_ptr<AllegroSellerReply> refVal_setSellerReply;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_reply"))), refVal_setSellerReply );
+        setSellerReply(refVal_setSellerReply);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("edited_at"))))
+    {
+        utility::string_t refVal_setEditedAt;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("edited_at"))), refVal_setEditedAt );
+        setEditedAt(refVal_setEditedAt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("edited_utc"))))
+    {
+        double refVal_setEditedUtc;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("edited_utc"))), refVal_setEditedUtc );
+        setEditedUtc(refVal_setEditedUtc);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("exclusion_code"))))
+    {
+        utility::string_t refVal_setExclusionCode;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("exclusion_code"))), refVal_setExclusionCode );
+        setExclusionCode(refVal_setExclusionCode);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("exclusion_description"))))
+    {
+        utility::string_t refVal_setExclusionDescription;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("exclusion_description"))), refVal_setExclusionDescription );
+        setExclusionDescription(refVal_setExclusionDescription);
+    }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
         utility::string_t refVal_setId;
@@ -380,6 +561,146 @@ bool AllegroRating::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     return ok;
 }
 
+utility::string_t AllegroRating::getTranslatedComment() const
+{
+    return m_Translated_comment;
+}
+
+void AllegroRating::setTranslatedComment(const utility::string_t& value)
+{
+    m_Translated_comment = value;
+    m_Translated_commentIsSet = true;
+}
+
+bool AllegroRating::translatedCommentIsSet() const
+{
+    return m_Translated_commentIsSet;
+}
+
+void AllegroRating::unsetTranslated_comment()
+{
+    m_Translated_commentIsSet = false;
+}
+utility::string_t AllegroRating::getTranslationLanguage() const
+{
+    return m_Translation_language;
+}
+
+void AllegroRating::setTranslationLanguage(const utility::string_t& value)
+{
+    m_Translation_language = value;
+    m_Translation_languageIsSet = true;
+}
+
+bool AllegroRating::translationLanguageIsSet() const
+{
+    return m_Translation_languageIsSet;
+}
+
+void AllegroRating::unsetTranslation_language()
+{
+    m_Translation_languageIsSet = false;
+}
+std::shared_ptr<AllegroSellerReply> AllegroRating::getSellerReply() const
+{
+    return m_Seller_reply;
+}
+
+void AllegroRating::setSellerReply(const std::shared_ptr<AllegroSellerReply>& value)
+{
+    m_Seller_reply = value;
+    m_Seller_replyIsSet = true;
+}
+
+bool AllegroRating::sellerReplyIsSet() const
+{
+    return m_Seller_replyIsSet;
+}
+
+void AllegroRating::unsetSeller_reply()
+{
+    m_Seller_replyIsSet = false;
+}
+utility::string_t AllegroRating::getEditedAt() const
+{
+    return m_Edited_at;
+}
+
+void AllegroRating::setEditedAt(const utility::string_t& value)
+{
+    m_Edited_at = value;
+    m_Edited_atIsSet = true;
+}
+
+bool AllegroRating::editedAtIsSet() const
+{
+    return m_Edited_atIsSet;
+}
+
+void AllegroRating::unsetEdited_at()
+{
+    m_Edited_atIsSet = false;
+}
+double AllegroRating::getEditedUtc() const
+{
+    return m_Edited_utc;
+}
+
+void AllegroRating::setEditedUtc(double value)
+{
+    m_Edited_utc = value;
+    m_Edited_utcIsSet = true;
+}
+
+bool AllegroRating::editedUtcIsSet() const
+{
+    return m_Edited_utcIsSet;
+}
+
+void AllegroRating::unsetEdited_utc()
+{
+    m_Edited_utcIsSet = false;
+}
+utility::string_t AllegroRating::getExclusionCode() const
+{
+    return m_Exclusion_code;
+}
+
+void AllegroRating::setExclusionCode(const utility::string_t& value)
+{
+    m_Exclusion_code = value;
+    m_Exclusion_codeIsSet = true;
+}
+
+bool AllegroRating::exclusionCodeIsSet() const
+{
+    return m_Exclusion_codeIsSet;
+}
+
+void AllegroRating::unsetExclusion_code()
+{
+    m_Exclusion_codeIsSet = false;
+}
+utility::string_t AllegroRating::getExclusionDescription() const
+{
+    return m_Exclusion_description;
+}
+
+void AllegroRating::setExclusionDescription(const utility::string_t& value)
+{
+    m_Exclusion_description = value;
+    m_Exclusion_descriptionIsSet = true;
+}
+
+bool AllegroRating::exclusionDescriptionIsSet() const
+{
+    return m_Exclusion_descriptionIsSet;
+}
+
+void AllegroRating::unsetExclusion_description()
+{
+    m_Exclusion_descriptionIsSet = false;
+}
 utility::string_t AllegroRating::getId() const
 {
     return m_Id;
