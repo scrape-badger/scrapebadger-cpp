@@ -64,7 +64,7 @@ public:
     void setRequestId(const utility::string_t& value);
 
     /// <summary>
-    /// Path of the call, e.g. &#x60;/v1/perplexity/ask&#x60; (never its query).
+    /// Path of the call, e.g. &#x60;/v1/chatgpt/ask&#x60; (never its query).
     /// </summary>
     utility::string_t getEndpoint() const;
     bool endpointIsSet() const;
