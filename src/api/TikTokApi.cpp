@@ -1232,7 +1232,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagVideos(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagVideos(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> source, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1285,6 +1285,10 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagVideos(utility::
     if (cursor)
     {
         localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (source)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("source")] = ApiClient::parameterToString(*source);
     }
     if (prefer)
     {
@@ -1737,7 +1741,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicSoundDetail(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicVideos(utility::string_t musicId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicVideos(utility::string_t musicId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> source, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1790,6 +1794,10 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicVideos(utility::st
     if (cursor)
     {
         localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (source)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("source")] = ApiClient::parameterToString(*source);
     }
     if (prefer)
     {

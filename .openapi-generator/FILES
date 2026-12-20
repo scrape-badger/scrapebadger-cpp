@@ -57,7 +57,6 @@ include/scrapebadger/api/RedditApi.h
 include/scrapebadger/api/RedfinApi.h
 include/scrapebadger/api/RequestsApi.h
 include/scrapebadger/api/ResultsApi.h
-include/scrapebadger/api/RufusApi.h
 include/scrapebadger/api/TargetApi.h
 include/scrapebadger/api/TikTokApi.h
 include/scrapebadger/api/TrustpilotApi.h
@@ -254,7 +253,6 @@ include/scrapebadger/model/Review.h
 include/scrapebadger/model/ReviewResponse.h
 include/scrapebadger/model/Review_1.h
 include/scrapebadger/model/ReviewsResponse.h
-include/scrapebadger/model/RufusAskRequest.h
 include/scrapebadger/model/ScreenshotRequest.h
 include/scrapebadger/model/SearchBusiness.h
 include/scrapebadger/model/Searchterm.h
@@ -368,7 +366,6 @@ src/api/RedditApi.cpp
 src/api/RedfinApi.cpp
 src/api/RequestsApi.cpp
 src/api/ResultsApi.cpp
-src/api/RufusApi.cpp
 src/api/TargetApi.cpp
 src/api/TikTokApi.cpp
 src/api/TrustpilotApi.cpp
@@ -565,7 +562,6 @@ src/model/Review.cpp
 src/model/ReviewResponse.cpp
 src/model/Review_1.cpp
 src/model/ReviewsResponse.cpp
-src/model/RufusAskRequest.cpp
 src/model/ScreenshotRequest.cpp
 src/model/SearchBusiness.cpp
 src/model/Searchterm.cpp
