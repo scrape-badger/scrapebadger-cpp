@@ -684,7 +684,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayEbayScraperHealthCheckHead() c
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemDetail(utility::string_t itemId, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemDetail(utility::string_t itemId, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> postalCode, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -729,6 +729,10 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemDetail(utility::string_
     if (domain)
     {
         localVarQueryParams[utility::conversions::to_string_t("domain")] = ApiClient::parameterToString(*domain);
+    }
+    if (postalCode)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("postal_code")] = ApiClient::parameterToString(*postalCode);
     }
     if (prefer)
     {
