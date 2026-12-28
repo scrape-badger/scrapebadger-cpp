@@ -208,8 +208,14 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestion(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(std::shared_ptr<GrokAskRequest> grokAskRequest, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
+
+    // verify the required parameter 'grokAskRequest' is set
+    if (grokAskRequest == nullptr)
+    {
+        throw ApiException(400, utility::conversions::to_string_t("Missing required parameter 'grokAskRequest' when calling GrokApi->grokAskGrokAQuestionPost"));
+    }
 
 
     std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
@@ -248,6 +254,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(boost::op
     localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+    localVarConsumeHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
 
     if (prefer)
     {
@@ -285,11 +292,27 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(boost::op
     if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+        web::json::value localVarJson;
+
+        localVarJson = ModelBase::toJson(grokAskRequest);
+        
+
+        localVarHttpBody = std::shared_ptr<IHttpBody>( new JsonBody( localVarJson ) );
     }
     // multipart formdata
     else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+        std::shared_ptr<MultipartFormData> localVarMultipart(new MultipartFormData);
+
+        if(grokAskRequest.get())
+        {
+            grokAskRequest->toMultipart(localVarMultipart, utility::conversions::to_string_t("grokAskRequest"));
+        }
+        
+
+        localVarHttpBody = localVarMultipart;
+        localVarRequestHttpContentType += utility::conversions::to_string_t("; boundary=") + localVarMultipart->getBoundary();
     }
     else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
     {
@@ -1123,8 +1146,14 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrok(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrokPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrokPost(std::shared_ptr<GrokBrandVisibilityRequest> grokBrandVisibilityRequest, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
+
+    // verify the required parameter 'grokBrandVisibilityRequest' is set
+    if (grokBrandVisibilityRequest == nullptr)
+    {
+        throw ApiException(400, utility::conversions::to_string_t("Missing required parameter 'grokBrandVisibilityRequest' when calling GrokApi->grokMeasureBrandVisibilityInGrokPost"));
+    }
 
 
     std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
@@ -1163,6 +1192,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrokPo
     localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+    localVarConsumeHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
 
     if (prefer)
     {
@@ -1200,11 +1230,27 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrokPo
     if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+        web::json::value localVarJson;
+
+        localVarJson = ModelBase::toJson(grokBrandVisibilityRequest);
+        
+
+        localVarHttpBody = std::shared_ptr<IHttpBody>( new JsonBody( localVarJson ) );
     }
     // multipart formdata
     else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+        std::shared_ptr<MultipartFormData> localVarMultipart(new MultipartFormData);
+
+        if(grokBrandVisibilityRequest.get())
+        {
+            grokBrandVisibilityRequest->toMultipart(localVarMultipart, utility::conversions::to_string_t("grokBrandVisibilityRequest"));
+        }
+        
+
+        localVarHttpBody = localVarMultipart;
+        localVarRequestHttpContentType += utility::conversions::to_string_t("; boundary=") + localVarMultipart->getBoundary();
     }
     else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
     {

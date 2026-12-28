@@ -208,8 +208,14 @@ pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptAskChatgptAQuestion(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptAskChatgptAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptAskChatgptAQuestionPost(std::shared_ptr<ChatGPTAskRequest> chatGPTAskRequest, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
+
+    // verify the required parameter 'chatGPTAskRequest' is set
+    if (chatGPTAskRequest == nullptr)
+    {
+        throw ApiException(400, utility::conversions::to_string_t("Missing required parameter 'chatGPTAskRequest' when calling ChatGPTApi->chatgptAskChatgptAQuestionPost"));
+    }
 
 
     std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
@@ -248,6 +254,7 @@ pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptAskChatgptAQuestionPost(
     localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+    localVarConsumeHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
 
     if (prefer)
     {
@@ -285,11 +292,27 @@ pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptAskChatgptAQuestionPost(
     if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+        web::json::value localVarJson;
+
+        localVarJson = ModelBase::toJson(chatGPTAskRequest);
+        
+
+        localVarHttpBody = std::shared_ptr<IHttpBody>( new JsonBody( localVarJson ) );
     }
     // multipart formdata
     else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+        std::shared_ptr<MultipartFormData> localVarMultipart(new MultipartFormData);
+
+        if(chatGPTAskRequest.get())
+        {
+            chatGPTAskRequest->toMultipart(localVarMultipart, utility::conversions::to_string_t("chatGPTAskRequest"));
+        }
+        
+
+        localVarHttpBody = localVarMultipart;
+        localVarRequestHttpContentType += utility::conversions::to_string_t("; boundary=") + localVarMultipart->getBoundary();
     }
     else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
     {
@@ -972,8 +995,14 @@ pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptMeasureABrandSVisibility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptMeasureABrandSVisibilityInAChatgptAnswerPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptMeasureABrandSVisibilityInAChatgptAnswerPost(std::shared_ptr<ChatGPTBrandVisibilityRequest> chatGPTBrandVisibilityRequest, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
+
+    // verify the required parameter 'chatGPTBrandVisibilityRequest' is set
+    if (chatGPTBrandVisibilityRequest == nullptr)
+    {
+        throw ApiException(400, utility::conversions::to_string_t("Missing required parameter 'chatGPTBrandVisibilityRequest' when calling ChatGPTApi->chatgptMeasureABrandSVisibilityInAChatgptAnswerPost"));
+    }
 
 
     std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
@@ -1012,6 +1041,7 @@ pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptMeasureABrandSVisibility
     localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+    localVarConsumeHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
 
     if (prefer)
     {
@@ -1049,11 +1079,27 @@ pplx::task<std::shared_ptr<AnyType>> ChatGPTApi::chatgptMeasureABrandSVisibility
     if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+        web::json::value localVarJson;
+
+        localVarJson = ModelBase::toJson(chatGPTBrandVisibilityRequest);
+        
+
+        localVarHttpBody = std::shared_ptr<IHttpBody>( new JsonBody( localVarJson ) );
     }
     // multipart formdata
     else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+        std::shared_ptr<MultipartFormData> localVarMultipart(new MultipartFormData);
+
+        if(chatGPTBrandVisibilityRequest.get())
+        {
+            chatGPTBrandVisibilityRequest->toMultipart(localVarMultipart, utility::conversions::to_string_t("chatGPTBrandVisibilityRequest"));
+        }
+        
+
+        localVarHttpBody = localVarMultipart;
+        localVarRequestHttpContentType += utility::conversions::to_string_t("; boundary=") + localVarMultipart->getBoundary();
     }
     else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
     {

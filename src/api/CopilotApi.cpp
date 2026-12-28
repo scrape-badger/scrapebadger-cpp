@@ -208,8 +208,14 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestion(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestionPost(std::shared_ptr<CopilotAskRequest> copilotAskRequest, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
+
+    // verify the required parameter 'copilotAskRequest' is set
+    if (copilotAskRequest == nullptr)
+    {
+        throw ApiException(400, utility::conversions::to_string_t("Missing required parameter 'copilotAskRequest' when calling CopilotApi->copilotAskCopilotAQuestionPost"));
+    }
 
 
     std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
@@ -248,6 +254,7 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestionPost(
     localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+    localVarConsumeHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
 
     if (prefer)
     {
@@ -285,11 +292,27 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestionPost(
     if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+        web::json::value localVarJson;
+
+        localVarJson = ModelBase::toJson(copilotAskRequest);
+        
+
+        localVarHttpBody = std::shared_ptr<IHttpBody>( new JsonBody( localVarJson ) );
     }
     // multipart formdata
     else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+        std::shared_ptr<MultipartFormData> localVarMultipart(new MultipartFormData);
+
+        if(copilotAskRequest.get())
+        {
+            copilotAskRequest->toMultipart(localVarMultipart, utility::conversions::to_string_t("copilotAskRequest"));
+        }
+        
+
+        localVarHttpBody = localVarMultipart;
+        localVarRequestHttpContentType += utility::conversions::to_string_t("; boundary=") + localVarMultipart->getBoundary();
     }
     else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
     {
@@ -972,8 +995,14 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibilityInACopilotAnswerPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibilityInACopilotAnswerPost(std::shared_ptr<CopilotBrandVisibilityRequest> copilotBrandVisibilityRequest, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
+
+    // verify the required parameter 'copilotBrandVisibilityRequest' is set
+    if (copilotBrandVisibilityRequest == nullptr)
+    {
+        throw ApiException(400, utility::conversions::to_string_t("Missing required parameter 'copilotBrandVisibilityRequest' when calling CopilotApi->copilotMeasureABrandSVisibilityInACopilotAnswerPost"));
+    }
 
 
     std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
@@ -1012,6 +1041,7 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibility
     localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+    localVarConsumeHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
 
     if (prefer)
     {
@@ -1049,11 +1079,27 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibility
     if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+        web::json::value localVarJson;
+
+        localVarJson = ModelBase::toJson(copilotBrandVisibilityRequest);
+        
+
+        localVarHttpBody = std::shared_ptr<IHttpBody>( new JsonBody( localVarJson ) );
     }
     // multipart formdata
     else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
     {
         localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+        std::shared_ptr<MultipartFormData> localVarMultipart(new MultipartFormData);
+
+        if(copilotBrandVisibilityRequest.get())
+        {
+            copilotBrandVisibilityRequest->toMultipart(localVarMultipart, utility::conversions::to_string_t("copilotBrandVisibilityRequest"));
+        }
+        
+
+        localVarHttpBody = localVarMultipart;
+        localVarRequestHttpContentType += utility::conversions::to_string_t("; boundary=") + localVarMultipart->getBoundary();
     }
     else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
     {
