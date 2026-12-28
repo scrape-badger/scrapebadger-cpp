@@ -28,7 +28,7 @@ GitHubProfile::GitHubProfile()
     m_LinkIsSet = false;
     m_Is_organization = false;
     m_Is_organizationIsSet = false;
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Node_id = utility::conversions::to_string_t("");
     m_Node_idIsSet = false;
@@ -66,21 +66,21 @@ GitHubProfile::GitHubProfile()
     m_HireableIsSet = false;
     m_Social_accountsIsSet = false;
     m_StatusIsSet = false;
-    m_Followers = 0;
+    m_Followers = 0L;
     m_FollowersIsSet = false;
-    m_Following = 0;
+    m_Following = 0L;
     m_FollowingIsSet = false;
-    m_Repos = 0;
+    m_Repos = 0L;
     m_ReposIsSet = false;
-    m_Public_repos = 0;
+    m_Public_repos = 0L;
     m_Public_reposIsSet = false;
-    m_Public_gists = 0;
+    m_Public_gists = 0L;
     m_Public_gistsIsSet = false;
-    m_Followers_display_count = 0;
+    m_Followers_display_count = 0L;
     m_Followers_display_countIsSet = false;
-    m_Following_display_count = 0;
+    m_Following_display_count = 0L;
     m_Following_display_countIsSet = false;
-    m_Repos_display_count = 0;
+    m_Repos_display_count = 0L;
     m_Repos_display_countIsSet = false;
     m_Followers_approximate = false;
     m_Followers_approximateIsSet = false;
@@ -88,19 +88,19 @@ GitHubProfile::GitHubProfile()
     m_Following_approximateIsSet = false;
     m_Repos_approximate = false;
     m_Repos_approximateIsSet = false;
-    m_Starred_count = 0;
+    m_Starred_count = 0L;
     m_Starred_countIsSet = false;
     m_Starred_count_approximate = false;
     m_Starred_count_approximateIsSet = false;
-    m_Projects_count = 0;
+    m_Projects_count = 0L;
     m_Projects_countIsSet = false;
     m_Projects_count_approximate = false;
     m_Projects_count_approximateIsSet = false;
-    m_Packages_count = 0;
+    m_Packages_count = 0L;
     m_Packages_countIsSet = false;
     m_Packages_count_approximate = false;
     m_Packages_count_approximateIsSet = false;
-    m_Sponsoring_count = 0;
+    m_Sponsoring_count = 0L;
     m_Sponsoring_countIsSet = false;
     m_Sponsoring_count_approximate = false;
     m_Sponsoring_count_approximateIsSet = false;
@@ -114,15 +114,15 @@ GitHubProfile::GitHubProfile()
     m_Has_organization_projectsIsSet = false;
     m_Has_repository_projects = false;
     m_Has_repository_projectsIsSet = false;
-    m_Created_at = utility::conversions::to_string_t("");
+    m_Created_at = utility::datetime();
     m_Created_atIsSet = false;
     m_Created_utc = 0.0;
     m_Created_utcIsSet = false;
-    m_Updated_at = utility::conversions::to_string_t("");
+    m_Updated_at = utility::datetime();
     m_Updated_atIsSet = false;
     m_Updated_utc = 0.0;
     m_Updated_utcIsSet = false;
-    m_Archived_at = utility::conversions::to_string_t("");
+    m_Archived_at = utility::datetime();
     m_Archived_atIsSet = false;
     m_Archived_utc = 0.0;
     m_Archived_utcIsSet = false;
@@ -397,7 +397,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -597,7 +597,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("followers")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFollowers;
+            int64_t refVal_setFollowers;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFollowers);
             setFollowers(refVal_setFollowers);
         }
@@ -607,7 +607,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("following")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFollowing;
+            int64_t refVal_setFollowing;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFollowing);
             setFollowing(refVal_setFollowing);
         }
@@ -617,7 +617,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("repos")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRepos;
+            int64_t refVal_setRepos;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRepos);
             setRepos(refVal_setRepos);
         }
@@ -627,7 +627,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("public_repos")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPublicRepos;
+            int64_t refVal_setPublicRepos;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublicRepos);
             setPublicRepos(refVal_setPublicRepos);
         }
@@ -637,7 +637,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("public_gists")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPublicGists;
+            int64_t refVal_setPublicGists;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublicGists);
             setPublicGists(refVal_setPublicGists);
         }
@@ -647,7 +647,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("followers_display_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFollowersDisplayCount;
+            int64_t refVal_setFollowersDisplayCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFollowersDisplayCount);
             setFollowersDisplayCount(refVal_setFollowersDisplayCount);
         }
@@ -657,7 +657,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("following_display_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFollowingDisplayCount;
+            int64_t refVal_setFollowingDisplayCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFollowingDisplayCount);
             setFollowingDisplayCount(refVal_setFollowingDisplayCount);
         }
@@ -667,7 +667,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("repos_display_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReposDisplayCount;
+            int64_t refVal_setReposDisplayCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReposDisplayCount);
             setReposDisplayCount(refVal_setReposDisplayCount);
         }
@@ -707,7 +707,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("starred_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStarredCount;
+            int64_t refVal_setStarredCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStarredCount);
             setStarredCount(refVal_setStarredCount);
         }
@@ -727,7 +727,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("projects_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setProjectsCount;
+            int64_t refVal_setProjectsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProjectsCount);
             setProjectsCount(refVal_setProjectsCount);
         }
@@ -747,7 +747,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("packages_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPackagesCount;
+            int64_t refVal_setPackagesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPackagesCount);
             setPackagesCount(refVal_setPackagesCount);
         }
@@ -767,7 +767,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("sponsoring_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSponsoringCount;
+            int64_t refVal_setSponsoringCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSponsoringCount);
             setSponsoringCount(refVal_setSponsoringCount);
         }
@@ -837,7 +837,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("created_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setCreatedAt;
+            utility::datetime refVal_setCreatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCreatedAt);
             setCreatedAt(refVal_setCreatedAt);
         }
@@ -857,7 +857,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("updated_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setUpdatedAt;
+            utility::datetime refVal_setUpdatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUpdatedAt);
             setUpdatedAt(refVal_setUpdatedAt);
         }
@@ -877,7 +877,7 @@ bool GitHubProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("archived_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setArchivedAt;
+            utility::datetime refVal_setArchivedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setArchivedAt);
             setArchivedAt(refVal_setArchivedAt);
         }
@@ -1145,7 +1145,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -1265,49 +1265,49 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("followers"))))
     {
-        int32_t refVal_setFollowers;
+        int64_t refVal_setFollowers;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("followers"))), refVal_setFollowers );
         setFollowers(refVal_setFollowers);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("following"))))
     {
-        int32_t refVal_setFollowing;
+        int64_t refVal_setFollowing;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("following"))), refVal_setFollowing );
         setFollowing(refVal_setFollowing);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("repos"))))
     {
-        int32_t refVal_setRepos;
+        int64_t refVal_setRepos;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("repos"))), refVal_setRepos );
         setRepos(refVal_setRepos);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("public_repos"))))
     {
-        int32_t refVal_setPublicRepos;
+        int64_t refVal_setPublicRepos;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("public_repos"))), refVal_setPublicRepos );
         setPublicRepos(refVal_setPublicRepos);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("public_gists"))))
     {
-        int32_t refVal_setPublicGists;
+        int64_t refVal_setPublicGists;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("public_gists"))), refVal_setPublicGists );
         setPublicGists(refVal_setPublicGists);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("followers_display_count"))))
     {
-        int32_t refVal_setFollowersDisplayCount;
+        int64_t refVal_setFollowersDisplayCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("followers_display_count"))), refVal_setFollowersDisplayCount );
         setFollowersDisplayCount(refVal_setFollowersDisplayCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("following_display_count"))))
     {
-        int32_t refVal_setFollowingDisplayCount;
+        int64_t refVal_setFollowingDisplayCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("following_display_count"))), refVal_setFollowingDisplayCount );
         setFollowingDisplayCount(refVal_setFollowingDisplayCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("repos_display_count"))))
     {
-        int32_t refVal_setReposDisplayCount;
+        int64_t refVal_setReposDisplayCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("repos_display_count"))), refVal_setReposDisplayCount );
         setReposDisplayCount(refVal_setReposDisplayCount);
     }
@@ -1331,7 +1331,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("starred_count"))))
     {
-        int32_t refVal_setStarredCount;
+        int64_t refVal_setStarredCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("starred_count"))), refVal_setStarredCount );
         setStarredCount(refVal_setStarredCount);
     }
@@ -1343,7 +1343,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("projects_count"))))
     {
-        int32_t refVal_setProjectsCount;
+        int64_t refVal_setProjectsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("projects_count"))), refVal_setProjectsCount );
         setProjectsCount(refVal_setProjectsCount);
     }
@@ -1355,7 +1355,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("packages_count"))))
     {
-        int32_t refVal_setPackagesCount;
+        int64_t refVal_setPackagesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("packages_count"))), refVal_setPackagesCount );
         setPackagesCount(refVal_setPackagesCount);
     }
@@ -1367,7 +1367,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("sponsoring_count"))))
     {
-        int32_t refVal_setSponsoringCount;
+        int64_t refVal_setSponsoringCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("sponsoring_count"))), refVal_setSponsoringCount );
         setSponsoringCount(refVal_setSponsoringCount);
     }
@@ -1409,7 +1409,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("created_at"))))
     {
-        utility::string_t refVal_setCreatedAt;
+        utility::datetime refVal_setCreatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("created_at"))), refVal_setCreatedAt );
         setCreatedAt(refVal_setCreatedAt);
     }
@@ -1421,7 +1421,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("updated_at"))))
     {
-        utility::string_t refVal_setUpdatedAt;
+        utility::datetime refVal_setUpdatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("updated_at"))), refVal_setUpdatedAt );
         setUpdatedAt(refVal_setUpdatedAt);
     }
@@ -1433,7 +1433,7 @@ bool GitHubProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("archived_at"))))
     {
-        utility::string_t refVal_setArchivedAt;
+        utility::datetime refVal_setArchivedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("archived_at"))), refVal_setArchivedAt );
         setArchivedAt(refVal_setArchivedAt);
     }
@@ -1506,12 +1506,12 @@ void GitHubProfile::unsetIs_organization()
 {
     m_Is_organizationIsSet = false;
 }
-int32_t GitHubProfile::getId() const
+int64_t GitHubProfile::getId() const
 {
     return m_Id;
 }
 
-void GitHubProfile::setId(int32_t value)
+void GitHubProfile::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -1906,12 +1906,12 @@ void GitHubProfile::unsetStatus()
 {
     m_StatusIsSet = false;
 }
-int32_t GitHubProfile::getFollowers() const
+int64_t GitHubProfile::getFollowers() const
 {
     return m_Followers;
 }
 
-void GitHubProfile::setFollowers(int32_t value)
+void GitHubProfile::setFollowers(int64_t value)
 {
     m_Followers = value;
     m_FollowersIsSet = true;
@@ -1926,12 +1926,12 @@ void GitHubProfile::unsetFollowers()
 {
     m_FollowersIsSet = false;
 }
-int32_t GitHubProfile::getFollowing() const
+int64_t GitHubProfile::getFollowing() const
 {
     return m_Following;
 }
 
-void GitHubProfile::setFollowing(int32_t value)
+void GitHubProfile::setFollowing(int64_t value)
 {
     m_Following = value;
     m_FollowingIsSet = true;
@@ -1946,12 +1946,12 @@ void GitHubProfile::unsetFollowing()
 {
     m_FollowingIsSet = false;
 }
-int32_t GitHubProfile::getRepos() const
+int64_t GitHubProfile::getRepos() const
 {
     return m_Repos;
 }
 
-void GitHubProfile::setRepos(int32_t value)
+void GitHubProfile::setRepos(int64_t value)
 {
     m_Repos = value;
     m_ReposIsSet = true;
@@ -1966,12 +1966,12 @@ void GitHubProfile::unsetRepos()
 {
     m_ReposIsSet = false;
 }
-int32_t GitHubProfile::getPublicRepos() const
+int64_t GitHubProfile::getPublicRepos() const
 {
     return m_Public_repos;
 }
 
-void GitHubProfile::setPublicRepos(int32_t value)
+void GitHubProfile::setPublicRepos(int64_t value)
 {
     m_Public_repos = value;
     m_Public_reposIsSet = true;
@@ -1986,12 +1986,12 @@ void GitHubProfile::unsetPublic_repos()
 {
     m_Public_reposIsSet = false;
 }
-int32_t GitHubProfile::getPublicGists() const
+int64_t GitHubProfile::getPublicGists() const
 {
     return m_Public_gists;
 }
 
-void GitHubProfile::setPublicGists(int32_t value)
+void GitHubProfile::setPublicGists(int64_t value)
 {
     m_Public_gists = value;
     m_Public_gistsIsSet = true;
@@ -2006,12 +2006,12 @@ void GitHubProfile::unsetPublic_gists()
 {
     m_Public_gistsIsSet = false;
 }
-int32_t GitHubProfile::getFollowersDisplayCount() const
+int64_t GitHubProfile::getFollowersDisplayCount() const
 {
     return m_Followers_display_count;
 }
 
-void GitHubProfile::setFollowersDisplayCount(int32_t value)
+void GitHubProfile::setFollowersDisplayCount(int64_t value)
 {
     m_Followers_display_count = value;
     m_Followers_display_countIsSet = true;
@@ -2026,12 +2026,12 @@ void GitHubProfile::unsetFollowers_display_count()
 {
     m_Followers_display_countIsSet = false;
 }
-int32_t GitHubProfile::getFollowingDisplayCount() const
+int64_t GitHubProfile::getFollowingDisplayCount() const
 {
     return m_Following_display_count;
 }
 
-void GitHubProfile::setFollowingDisplayCount(int32_t value)
+void GitHubProfile::setFollowingDisplayCount(int64_t value)
 {
     m_Following_display_count = value;
     m_Following_display_countIsSet = true;
@@ -2046,12 +2046,12 @@ void GitHubProfile::unsetFollowing_display_count()
 {
     m_Following_display_countIsSet = false;
 }
-int32_t GitHubProfile::getReposDisplayCount() const
+int64_t GitHubProfile::getReposDisplayCount() const
 {
     return m_Repos_display_count;
 }
 
-void GitHubProfile::setReposDisplayCount(int32_t value)
+void GitHubProfile::setReposDisplayCount(int64_t value)
 {
     m_Repos_display_count = value;
     m_Repos_display_countIsSet = true;
@@ -2126,12 +2126,12 @@ void GitHubProfile::unsetRepos_approximate()
 {
     m_Repos_approximateIsSet = false;
 }
-int32_t GitHubProfile::getStarredCount() const
+int64_t GitHubProfile::getStarredCount() const
 {
     return m_Starred_count;
 }
 
-void GitHubProfile::setStarredCount(int32_t value)
+void GitHubProfile::setStarredCount(int64_t value)
 {
     m_Starred_count = value;
     m_Starred_countIsSet = true;
@@ -2166,12 +2166,12 @@ void GitHubProfile::unsetStarred_count_approximate()
 {
     m_Starred_count_approximateIsSet = false;
 }
-int32_t GitHubProfile::getProjectsCount() const
+int64_t GitHubProfile::getProjectsCount() const
 {
     return m_Projects_count;
 }
 
-void GitHubProfile::setProjectsCount(int32_t value)
+void GitHubProfile::setProjectsCount(int64_t value)
 {
     m_Projects_count = value;
     m_Projects_countIsSet = true;
@@ -2206,12 +2206,12 @@ void GitHubProfile::unsetProjects_count_approximate()
 {
     m_Projects_count_approximateIsSet = false;
 }
-int32_t GitHubProfile::getPackagesCount() const
+int64_t GitHubProfile::getPackagesCount() const
 {
     return m_Packages_count;
 }
 
-void GitHubProfile::setPackagesCount(int32_t value)
+void GitHubProfile::setPackagesCount(int64_t value)
 {
     m_Packages_count = value;
     m_Packages_countIsSet = true;
@@ -2246,12 +2246,12 @@ void GitHubProfile::unsetPackages_count_approximate()
 {
     m_Packages_count_approximateIsSet = false;
 }
-int32_t GitHubProfile::getSponsoringCount() const
+int64_t GitHubProfile::getSponsoringCount() const
 {
     return m_Sponsoring_count;
 }
 
-void GitHubProfile::setSponsoringCount(int32_t value)
+void GitHubProfile::setSponsoringCount(int64_t value)
 {
     m_Sponsoring_count = value;
     m_Sponsoring_countIsSet = true;
@@ -2386,12 +2386,12 @@ void GitHubProfile::unsetHas_repository_projects()
 {
     m_Has_repository_projectsIsSet = false;
 }
-utility::string_t GitHubProfile::getCreatedAt() const
+utility::datetime GitHubProfile::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void GitHubProfile::setCreatedAt(const utility::string_t& value)
+void GitHubProfile::setCreatedAt(const utility::datetime& value)
 {
     m_Created_at = value;
     m_Created_atIsSet = true;
@@ -2426,12 +2426,12 @@ void GitHubProfile::unsetCreated_utc()
 {
     m_Created_utcIsSet = false;
 }
-utility::string_t GitHubProfile::getUpdatedAt() const
+utility::datetime GitHubProfile::getUpdatedAt() const
 {
     return m_Updated_at;
 }
 
-void GitHubProfile::setUpdatedAt(const utility::string_t& value)
+void GitHubProfile::setUpdatedAt(const utility::datetime& value)
 {
     m_Updated_at = value;
     m_Updated_atIsSet = true;
@@ -2466,12 +2466,12 @@ void GitHubProfile::unsetUpdated_utc()
 {
     m_Updated_utcIsSet = false;
 }
-utility::string_t GitHubProfile::getArchivedAt() const
+utility::datetime GitHubProfile::getArchivedAt() const
 {
     return m_Archived_at;
 }
 
-void GitHubProfile::setArchivedAt(const utility::string_t& value)
+void GitHubProfile::setArchivedAt(const utility::datetime& value)
 {
     m_Archived_at = value;
     m_Archived_atIsSet = true;

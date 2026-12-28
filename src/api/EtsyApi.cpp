@@ -35,7 +35,7 @@ EtsyApi::~EtsyApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetCategories(boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetCategories(boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -205,7 +205,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetCategories(boost::optional<
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetListingDetail(utility::string_t listingId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetListingDetail(utility::string_t listingId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -376,7 +376,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetListingDetail(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetListingReviews(utility::string_t listingId, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetListingReviews(utility::string_t listingId, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -555,7 +555,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetListingReviews(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -728,7 +728,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetSearchSuggestions(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopListings(utility::string_t shopName, boost::optional<int32_t> page, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopListings(utility::string_t shopName, boost::optional<int64_t> page, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -903,7 +903,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopListings(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopProfile(utility::string_t shopName, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopProfile(utility::string_t shopName, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1074,7 +1074,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopProfile(utility::string
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopReviews(utility::string_t shopName, boost::optional<int32_t> page, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopReviews(utility::string_t shopName, boost::optional<int64_t> page, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1249,7 +1249,7 @@ pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsyGetShopReviews(utility::string
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsySearchListings(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> sort, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EtsyApi::etsySearchListings(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> sort, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

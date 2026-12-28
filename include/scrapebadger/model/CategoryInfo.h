@@ -88,11 +88,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBusinessCount() const;
+    int64_t getBusinessCount() const;
     bool businessCountIsSet() const;
     void unsetBusiness_count();
 
-    void setBusinessCount(int32_t value);
+    void setBusinessCount(int64_t value);
 
     /// <summary>
     /// 
@@ -111,7 +111,7 @@ protected:
     bool m_NameIsSet;
     utility::string_t m_Parent_id;
     bool m_Parent_idIsSet;
-    int32_t m_Business_count;
+    int64_t m_Business_count;
     bool m_Business_countIsSet;
     std::vector<std::shared_ptr<CategoryLevel>> m_Subcategories;
     bool m_SubcategoriesIsSet;

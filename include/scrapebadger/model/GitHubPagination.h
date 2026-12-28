@@ -68,23 +68,23 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNextPage() const;
+    int64_t getNextPage() const;
     bool nextPageIsSet() const;
     void unsetNext_page();
 
-    void setNextPage(int32_t value);
+    void setNextPage(int64_t value);
 
     /// <summary>
-    /// 
+    /// Opaque cursor for the stars tab only.
     /// </summary>
     utility::string_t getNextPageToken() const;
     bool nextPageTokenIsSet() const;
@@ -95,34 +95,34 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotal() const;
+    int64_t getTotal() const;
     bool totalIsSet() const;
     void unsetTotal();
 
-    void setTotal(int32_t value);
+    void setTotal(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPageCount() const;
+    int64_t getPageCount() const;
     bool pageCountIsSet() const;
     void unsetPage_count();
 
-    void setPageCount(int32_t value);
+    void setPageCount(int64_t value);
 
 
 protected:
     bool m_Has_next;
     bool m_Has_nextIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Next_page;
+    int64_t m_Next_page;
     bool m_Next_pageIsSet;
     utility::string_t m_Next_page_token;
     bool m_Next_page_tokenIsSet;
-    int32_t m_Total;
+    int64_t m_Total;
     bool m_TotalIsSet;
-    int32_t m_Page_count;
+    int64_t m_Page_count;
     bool m_Page_countIsSet;
 };
 

@@ -34,11 +34,11 @@ GitHubLatestCommit::GitHubLatestCommit()
     m_BodyIsSet = false;
     m_Body_html = utility::conversions::to_string_t("");
     m_Body_htmlIsSet = false;
-    m_Committed_at = utility::conversions::to_string_t("");
+    m_Committed_at = utility::datetime();
     m_Committed_atIsSet = false;
     m_Committed_utc = 0.0;
     m_Committed_utcIsSet = false;
-    m_Pushed_at = utility::conversions::to_string_t("");
+    m_Pushed_at = utility::datetime();
     m_Pushed_atIsSet = false;
     m_Pushed_utc = 0.0;
     m_Pushed_utcIsSet = false;
@@ -197,7 +197,7 @@ bool GitHubLatestCommit::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("committed_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setCommittedAt;
+            utility::datetime refVal_setCommittedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCommittedAt);
             setCommittedAt(refVal_setCommittedAt);
         }
@@ -217,7 +217,7 @@ bool GitHubLatestCommit::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("pushed_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setPushedAt;
+            utility::datetime refVal_setPushedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPushedAt);
             setPushedAt(refVal_setPushedAt);
         }
@@ -401,7 +401,7 @@ bool GitHubLatestCommit::fromMultiPart(std::shared_ptr<MultipartFormData> multip
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("committed_at"))))
     {
-        utility::string_t refVal_setCommittedAt;
+        utility::datetime refVal_setCommittedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("committed_at"))), refVal_setCommittedAt );
         setCommittedAt(refVal_setCommittedAt);
     }
@@ -413,7 +413,7 @@ bool GitHubLatestCommit::fromMultiPart(std::shared_ptr<MultipartFormData> multip
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("pushed_at"))))
     {
-        utility::string_t refVal_setPushedAt;
+        utility::datetime refVal_setPushedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("pushed_at"))), refVal_setPushedAt );
         setPushedAt(refVal_setPushedAt);
     }
@@ -576,12 +576,12 @@ void GitHubLatestCommit::unsetBody_html()
 {
     m_Body_htmlIsSet = false;
 }
-utility::string_t GitHubLatestCommit::getCommittedAt() const
+utility::datetime GitHubLatestCommit::getCommittedAt() const
 {
     return m_Committed_at;
 }
 
-void GitHubLatestCommit::setCommittedAt(const utility::string_t& value)
+void GitHubLatestCommit::setCommittedAt(const utility::datetime& value)
 {
     m_Committed_at = value;
     m_Committed_atIsSet = true;
@@ -616,12 +616,12 @@ void GitHubLatestCommit::unsetCommitted_utc()
 {
     m_Committed_utcIsSet = false;
 }
-utility::string_t GitHubLatestCommit::getPushedAt() const
+utility::datetime GitHubLatestCommit::getPushedAt() const
 {
     return m_Pushed_at;
 }
 
-void GitHubLatestCommit::setPushedAt(const utility::string_t& value)
+void GitHubLatestCommit::setPushedAt(const utility::datetime& value)
 {
     m_Pushed_at = value;
     m_Pushed_atIsSet = true;

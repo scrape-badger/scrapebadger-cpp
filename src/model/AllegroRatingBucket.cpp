@@ -22,9 +22,9 @@ namespace model {
 
 AllegroRatingBucket::AllegroRatingBucket()
 {
-    m_Count = 0;
+    m_Count = 0L;
     m_CountIsSet = false;
-    m_Percent = 0;
+    m_Percent = 0L;
     m_PercentIsSet = false;
 }
 
@@ -63,7 +63,7 @@ bool AllegroRatingBucket::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCount;
+            int64_t refVal_setCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCount);
             setCount(refVal_setCount);
         }
@@ -73,7 +73,7 @@ bool AllegroRatingBucket::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("percent")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPercent;
+            int64_t refVal_setPercent;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPercent);
             setPercent(refVal_setPercent);
         }
@@ -109,25 +109,25 @@ bool AllegroRatingBucket::fromMultiPart(std::shared_ptr<MultipartFormData> multi
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("count"))))
     {
-        int32_t refVal_setCount;
+        int64_t refVal_setCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("count"))), refVal_setCount );
         setCount(refVal_setCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("percent"))))
     {
-        int32_t refVal_setPercent;
+        int64_t refVal_setPercent;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("percent"))), refVal_setPercent );
         setPercent(refVal_setPercent);
     }
     return ok;
 }
 
-int32_t AllegroRatingBucket::getCount() const
+int64_t AllegroRatingBucket::getCount() const
 {
     return m_Count;
 }
 
-void AllegroRatingBucket::setCount(int32_t value)
+void AllegroRatingBucket::setCount(int64_t value)
 {
     m_Count = value;
     m_CountIsSet = true;
@@ -142,12 +142,12 @@ void AllegroRatingBucket::unsetCount()
 {
     m_CountIsSet = false;
 }
-int32_t AllegroRatingBucket::getPercent() const
+int64_t AllegroRatingBucket::getPercent() const
 {
     return m_Percent;
 }
 
-void AllegroRatingBucket::setPercent(int32_t value)
+void AllegroRatingBucket::setPercent(int64_t value)
 {
     m_Percent = value;
     m_PercentIsSet = true;

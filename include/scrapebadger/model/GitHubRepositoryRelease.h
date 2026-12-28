@@ -86,11 +86,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getPublishedAt() const;
+    utility::datetime getPublishedAt() const;
     bool publishedAtIsSet() const;
     void unsetPublished_at();
 
-    void setPublishedAt(const utility::string_t& value);
+    void setPublishedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -109,7 +109,7 @@ protected:
     bool m_LinkIsSet;
     utility::string_t m_Tag;
     bool m_TagIsSet;
-    utility::string_t m_Published_at;
+    utility::datetime m_Published_at;
     bool m_Published_atIsSet;
     double m_Published_utc;
     bool m_Published_utcIsSet;

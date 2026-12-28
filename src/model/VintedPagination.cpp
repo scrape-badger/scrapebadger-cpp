@@ -22,15 +22,15 @@ namespace model {
 
 VintedPagination::VintedPagination()
 {
-    m_Current_page = 0;
+    m_Current_page = 0L;
     m_Current_pageIsSet = false;
-    m_Total_pages = 0;
+    m_Total_pages = 0L;
     m_Total_pagesIsSet = false;
-    m_Total_entries = 0;
+    m_Total_entries = 0L;
     m_Total_entriesIsSet = false;
-    m_Per_page = 0;
+    m_Per_page = 0L;
     m_Per_pageIsSet = false;
-    m_Time = 0;
+    m_Time = 0L;
     m_TimeIsSet = false;
 }
 
@@ -81,7 +81,7 @@ bool VintedPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("current_page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCurrentPage;
+            int64_t refVal_setCurrentPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCurrentPage);
             setCurrentPage(refVal_setCurrentPage);
         }
@@ -91,7 +91,7 @@ bool VintedPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_pages")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalPages;
+            int64_t refVal_setTotalPages;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalPages);
             setTotalPages(refVal_setTotalPages);
         }
@@ -101,7 +101,7 @@ bool VintedPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_entries")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalEntries;
+            int64_t refVal_setTotalEntries;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalEntries);
             setTotalEntries(refVal_setTotalEntries);
         }
@@ -111,7 +111,7 @@ bool VintedPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("per_page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPerPage;
+            int64_t refVal_setPerPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPerPage);
             setPerPage(refVal_setPerPage);
         }
@@ -121,7 +121,7 @@ bool VintedPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("time")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTime;
+            int64_t refVal_setTime;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTime);
             setTime(refVal_setTime);
         }
@@ -169,43 +169,43 @@ bool VintedPagination::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("current_page"))))
     {
-        int32_t refVal_setCurrentPage;
+        int64_t refVal_setCurrentPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("current_page"))), refVal_setCurrentPage );
         setCurrentPage(refVal_setCurrentPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_pages"))))
     {
-        int32_t refVal_setTotalPages;
+        int64_t refVal_setTotalPages;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_pages"))), refVal_setTotalPages );
         setTotalPages(refVal_setTotalPages);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_entries"))))
     {
-        int32_t refVal_setTotalEntries;
+        int64_t refVal_setTotalEntries;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_entries"))), refVal_setTotalEntries );
         setTotalEntries(refVal_setTotalEntries);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("per_page"))))
     {
-        int32_t refVal_setPerPage;
+        int64_t refVal_setPerPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("per_page"))), refVal_setPerPage );
         setPerPage(refVal_setPerPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("time"))))
     {
-        int32_t refVal_setTime;
+        int64_t refVal_setTime;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("time"))), refVal_setTime );
         setTime(refVal_setTime);
     }
     return ok;
 }
 
-int32_t VintedPagination::getCurrentPage() const
+int64_t VintedPagination::getCurrentPage() const
 {
     return m_Current_page;
 }
 
-void VintedPagination::setCurrentPage(int32_t value)
+void VintedPagination::setCurrentPage(int64_t value)
 {
     m_Current_page = value;
     m_Current_pageIsSet = true;
@@ -220,12 +220,12 @@ void VintedPagination::unsetCurrent_page()
 {
     m_Current_pageIsSet = false;
 }
-int32_t VintedPagination::getTotalPages() const
+int64_t VintedPagination::getTotalPages() const
 {
     return m_Total_pages;
 }
 
-void VintedPagination::setTotalPages(int32_t value)
+void VintedPagination::setTotalPages(int64_t value)
 {
     m_Total_pages = value;
     m_Total_pagesIsSet = true;
@@ -240,12 +240,12 @@ void VintedPagination::unsetTotal_pages()
 {
     m_Total_pagesIsSet = false;
 }
-int32_t VintedPagination::getTotalEntries() const
+int64_t VintedPagination::getTotalEntries() const
 {
     return m_Total_entries;
 }
 
-void VintedPagination::setTotalEntries(int32_t value)
+void VintedPagination::setTotalEntries(int64_t value)
 {
     m_Total_entries = value;
     m_Total_entriesIsSet = true;
@@ -260,12 +260,12 @@ void VintedPagination::unsetTotal_entries()
 {
     m_Total_entriesIsSet = false;
 }
-int32_t VintedPagination::getPerPage() const
+int64_t VintedPagination::getPerPage() const
 {
     return m_Per_page;
 }
 
-void VintedPagination::setPerPage(int32_t value)
+void VintedPagination::setPerPage(int64_t value)
 {
     m_Per_page = value;
     m_Per_pageIsSet = true;
@@ -280,12 +280,12 @@ void VintedPagination::unsetPer_page()
 {
     m_Per_pageIsSet = false;
 }
-int32_t VintedPagination::getTime() const
+int64_t VintedPagination::getTime() const
 {
     return m_Time;
 }
 
-void VintedPagination::setTime(int32_t value)
+void VintedPagination::setTime(int64_t value)
 {
     m_Time = value;
     m_TimeIsSet = true;

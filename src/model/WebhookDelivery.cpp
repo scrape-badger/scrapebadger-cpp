@@ -28,15 +28,15 @@ WebhookDelivery::WebhookDelivery()
     m_EndpointIsSet = false;
     m_State = utility::conversions::to_string_t("");
     m_StateIsSet = false;
-    m_Attempts = 0;
+    m_Attempts = 0L;
     m_AttemptsIsSet = false;
-    m_Last_status = 0;
+    m_Last_status = 0L;
     m_Last_statusIsSet = false;
     m_Last_error = utility::conversions::to_string_t("");
     m_Last_errorIsSet = false;
-    m_Created_at = 0;
+    m_Created_at = 0L;
     m_Created_atIsSet = false;
-    m_Delivered_at = 0;
+    m_Delivered_at = 0L;
     m_Delivered_atIsSet = false;
     m_Callback_host = utility::conversions::to_string_t("");
     m_Callback_hostIsSet = false;
@@ -135,7 +135,7 @@ bool WebhookDelivery::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("attempts")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setAttempts;
+            int64_t refVal_setAttempts;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAttempts);
             setAttempts(refVal_setAttempts);
         }
@@ -145,7 +145,7 @@ bool WebhookDelivery::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("last_status")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLastStatus;
+            int64_t refVal_setLastStatus;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLastStatus);
             setLastStatus(refVal_setLastStatus);
         }
@@ -165,7 +165,7 @@ bool WebhookDelivery::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("created_at")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCreatedAt;
+            int64_t refVal_setCreatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCreatedAt);
             setCreatedAt(refVal_setCreatedAt);
         }
@@ -175,7 +175,7 @@ bool WebhookDelivery::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("delivered_at")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setDeliveredAt;
+            int64_t refVal_setDeliveredAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDeliveredAt);
             setDeliveredAt(refVal_setDeliveredAt);
         }
@@ -267,13 +267,13 @@ bool WebhookDelivery::fromMultiPart(std::shared_ptr<MultipartFormData> multipart
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("attempts"))))
     {
-        int32_t refVal_setAttempts;
+        int64_t refVal_setAttempts;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("attempts"))), refVal_setAttempts );
         setAttempts(refVal_setAttempts);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("last_status"))))
     {
-        int32_t refVal_setLastStatus;
+        int64_t refVal_setLastStatus;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("last_status"))), refVal_setLastStatus );
         setLastStatus(refVal_setLastStatus);
     }
@@ -285,13 +285,13 @@ bool WebhookDelivery::fromMultiPart(std::shared_ptr<MultipartFormData> multipart
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("created_at"))))
     {
-        int32_t refVal_setCreatedAt;
+        int64_t refVal_setCreatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("created_at"))), refVal_setCreatedAt );
         setCreatedAt(refVal_setCreatedAt);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("delivered_at"))))
     {
-        int32_t refVal_setDeliveredAt;
+        int64_t refVal_setDeliveredAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("delivered_at"))), refVal_setDeliveredAt );
         setDeliveredAt(refVal_setDeliveredAt);
     }
@@ -364,12 +364,12 @@ void WebhookDelivery::unsetState()
 {
     m_StateIsSet = false;
 }
-int32_t WebhookDelivery::getAttempts() const
+int64_t WebhookDelivery::getAttempts() const
 {
     return m_Attempts;
 }
 
-void WebhookDelivery::setAttempts(int32_t value)
+void WebhookDelivery::setAttempts(int64_t value)
 {
     m_Attempts = value;
     m_AttemptsIsSet = true;
@@ -384,12 +384,12 @@ void WebhookDelivery::unsetAttempts()
 {
     m_AttemptsIsSet = false;
 }
-int32_t WebhookDelivery::getLastStatus() const
+int64_t WebhookDelivery::getLastStatus() const
 {
     return m_Last_status;
 }
 
-void WebhookDelivery::setLastStatus(int32_t value)
+void WebhookDelivery::setLastStatus(int64_t value)
 {
     m_Last_status = value;
     m_Last_statusIsSet = true;
@@ -424,12 +424,12 @@ void WebhookDelivery::unsetLast_error()
 {
     m_Last_errorIsSet = false;
 }
-int32_t WebhookDelivery::getCreatedAt() const
+int64_t WebhookDelivery::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void WebhookDelivery::setCreatedAt(int32_t value)
+void WebhookDelivery::setCreatedAt(int64_t value)
 {
     m_Created_at = value;
     m_Created_atIsSet = true;
@@ -444,12 +444,12 @@ void WebhookDelivery::unsetCreated_at()
 {
     m_Created_atIsSet = false;
 }
-int32_t WebhookDelivery::getDeliveredAt() const
+int64_t WebhookDelivery::getDeliveredAt() const
 {
     return m_Delivered_at;
 }
 
-void WebhookDelivery::setDeliveredAt(int32_t value)
+void WebhookDelivery::setDeliveredAt(int64_t value)
 {
     m_Delivered_at = value;
     m_Delivered_atIsSet = true;

@@ -26,9 +26,9 @@ ReplyBehavior::ReplyBehavior()
     m_Reply_percentageIsSet = false;
     m_Average_days_to_reply = 0.0;
     m_Average_days_to_replyIsSet = false;
-    m_Negative_reviews_count = 0;
+    m_Negative_reviews_count = 0L;
     m_Negative_reviews_countIsSet = false;
-    m_Negative_reviews_with_replies_count = 0;
+    m_Negative_reviews_with_replies_count = 0L;
     m_Negative_reviews_with_replies_countIsSet = false;
     m_Last_reply_to_negative_review_at = utility::conversions::to_string_t("");
     m_Last_reply_to_negative_review_atIsSet = false;
@@ -101,7 +101,7 @@ bool ReplyBehavior::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("negative_reviews_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNegativeReviewsCount;
+            int64_t refVal_setNegativeReviewsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNegativeReviewsCount);
             setNegativeReviewsCount(refVal_setNegativeReviewsCount);
         }
@@ -111,7 +111,7 @@ bool ReplyBehavior::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("negative_reviews_with_replies_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNegativeReviewsWithRepliesCount;
+            int64_t refVal_setNegativeReviewsWithRepliesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNegativeReviewsWithRepliesCount);
             setNegativeReviewsWithRepliesCount(refVal_setNegativeReviewsWithRepliesCount);
         }
@@ -181,13 +181,13 @@ bool ReplyBehavior::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("negative_reviews_count"))))
     {
-        int32_t refVal_setNegativeReviewsCount;
+        int64_t refVal_setNegativeReviewsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("negative_reviews_count"))), refVal_setNegativeReviewsCount );
         setNegativeReviewsCount(refVal_setNegativeReviewsCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("negative_reviews_with_replies_count"))))
     {
-        int32_t refVal_setNegativeReviewsWithRepliesCount;
+        int64_t refVal_setNegativeReviewsWithRepliesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("negative_reviews_with_replies_count"))), refVal_setNegativeReviewsWithRepliesCount );
         setNegativeReviewsWithRepliesCount(refVal_setNegativeReviewsWithRepliesCount);
     }
@@ -240,12 +240,12 @@ void ReplyBehavior::unsetAverage_days_to_reply()
 {
     m_Average_days_to_replyIsSet = false;
 }
-int32_t ReplyBehavior::getNegativeReviewsCount() const
+int64_t ReplyBehavior::getNegativeReviewsCount() const
 {
     return m_Negative_reviews_count;
 }
 
-void ReplyBehavior::setNegativeReviewsCount(int32_t value)
+void ReplyBehavior::setNegativeReviewsCount(int64_t value)
 {
     m_Negative_reviews_count = value;
     m_Negative_reviews_countIsSet = true;
@@ -260,12 +260,12 @@ void ReplyBehavior::unsetNegative_reviews_count()
 {
     m_Negative_reviews_countIsSet = false;
 }
-int32_t ReplyBehavior::getNegativeReviewsWithRepliesCount() const
+int64_t ReplyBehavior::getNegativeReviewsWithRepliesCount() const
 {
     return m_Negative_reviews_with_replies_count;
 }
 
-void ReplyBehavior::setNegativeReviewsWithRepliesCount(int32_t value)
+void ReplyBehavior::setNegativeReviewsWithRepliesCount(int64_t value)
 {
     m_Negative_reviews_with_replies_count = value;
     m_Negative_reviews_with_replies_countIsSet = true;

@@ -38,7 +38,7 @@ SubscriptionInfo::SubscriptionInfo()
     m_Cancel_at_period_endIsSet = false;
     m_Cancel_effective_at = utility::datetime();
     m_Cancel_effective_atIsSet = false;
-    m_Monthly_credits = 0;
+    m_Monthly_credits = 0L;
     m_Monthly_creditsIsSet = false;
     m_Pending_plan_code = utility::conversions::to_string_t("");
     m_Pending_plan_codeIsSet = false;
@@ -203,7 +203,7 @@ bool SubscriptionInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("monthly_credits")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setMonthlyCredits;
+            int64_t refVal_setMonthlyCredits;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMonthlyCredits);
             setMonthlyCredits(refVal_setMonthlyCredits);
         }
@@ -357,7 +357,7 @@ bool SubscriptionInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("monthly_credits"))))
     {
-        int32_t refVal_setMonthlyCredits;
+        int64_t refVal_setMonthlyCredits;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("monthly_credits"))), refVal_setMonthlyCredits );
         setMonthlyCredits(refVal_setMonthlyCredits);
     }
@@ -542,12 +542,12 @@ void SubscriptionInfo::unsetCancel_effective_at()
 {
     m_Cancel_effective_atIsSet = false;
 }
-int32_t SubscriptionInfo::getMonthlyCredits() const
+int64_t SubscriptionInfo::getMonthlyCredits() const
 {
     return m_Monthly_credits;
 }
 
-void SubscriptionInfo::setMonthlyCredits(int32_t value)
+void SubscriptionInfo::setMonthlyCredits(int64_t value)
 {
     m_Monthly_credits = value;
     m_Monthly_creditsIsSet = true;

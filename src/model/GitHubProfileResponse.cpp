@@ -29,9 +29,9 @@ GitHubProfileResponse::GitHubProfileResponse()
     m_OrganizationsIsSet = false;
     m_SponsorsIsSet = false;
     m_SponsoringIsSet = false;
-    m_Additional_sponsors_count = 0;
+    m_Additional_sponsors_count = 0L;
     m_Additional_sponsors_countIsSet = false;
-    m_Additional_sponsoring_count = 0;
+    m_Additional_sponsoring_count = 0L;
     m_Additional_sponsoring_countIsSet = false;
     m_AchievementsIsSet = false;
     m_HighlightsIsSet = false;
@@ -223,7 +223,7 @@ bool GitHubProfileResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("additional_sponsors_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setAdditionalSponsorsCount;
+            int64_t refVal_setAdditionalSponsorsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAdditionalSponsorsCount);
             setAdditionalSponsorsCount(refVal_setAdditionalSponsorsCount);
         }
@@ -233,7 +233,7 @@ bool GitHubProfileResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("additional_sponsoring_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setAdditionalSponsoringCount;
+            int64_t refVal_setAdditionalSponsoringCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAdditionalSponsoringCount);
             setAdditionalSponsoringCount(refVal_setAdditionalSponsoringCount);
         }
@@ -493,13 +493,13 @@ bool GitHubProfileResponse::fromMultiPart(std::shared_ptr<MultipartFormData> mul
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("additional_sponsors_count"))))
     {
-        int32_t refVal_setAdditionalSponsorsCount;
+        int64_t refVal_setAdditionalSponsorsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("additional_sponsors_count"))), refVal_setAdditionalSponsorsCount );
         setAdditionalSponsorsCount(refVal_setAdditionalSponsorsCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("additional_sponsoring_count"))))
     {
-        int32_t refVal_setAdditionalSponsoringCount;
+        int64_t refVal_setAdditionalSponsoringCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("additional_sponsoring_count"))), refVal_setAdditionalSponsoringCount );
         setAdditionalSponsoringCount(refVal_setAdditionalSponsoringCount);
     }
@@ -712,12 +712,12 @@ void GitHubProfileResponse::unsetSponsoring()
 {
     m_SponsoringIsSet = false;
 }
-int32_t GitHubProfileResponse::getAdditionalSponsorsCount() const
+int64_t GitHubProfileResponse::getAdditionalSponsorsCount() const
 {
     return m_Additional_sponsors_count;
 }
 
-void GitHubProfileResponse::setAdditionalSponsorsCount(int32_t value)
+void GitHubProfileResponse::setAdditionalSponsorsCount(int64_t value)
 {
     m_Additional_sponsors_count = value;
     m_Additional_sponsors_countIsSet = true;
@@ -732,12 +732,12 @@ void GitHubProfileResponse::unsetAdditional_sponsors_count()
 {
     m_Additional_sponsors_countIsSet = false;
 }
-int32_t GitHubProfileResponse::getAdditionalSponsoringCount() const
+int64_t GitHubProfileResponse::getAdditionalSponsoringCount() const
 {
     return m_Additional_sponsoring_count;
 }
 
-void GitHubProfileResponse::setAdditionalSponsoringCount(int32_t value)
+void GitHubProfileResponse::setAdditionalSponsoringCount(int64_t value)
 {
     m_Additional_sponsoring_count = value;
     m_Additional_sponsoring_countIsSet = true;

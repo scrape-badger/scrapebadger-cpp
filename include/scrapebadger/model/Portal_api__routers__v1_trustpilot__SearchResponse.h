@@ -79,29 +79,29 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalPages() const;
+    int64_t getTotalPages() const;
     bool totalPagesIsSet() const;
     void unsetTotal_pages();
 
-    void setTotalPages(int32_t value);
+    void setTotalPages(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalResults() const;
+    int64_t getTotalResults() const;
     bool totalResultsIsSet() const;
     void unsetTotal_results();
 
-    void setTotalResults(int32_t value);
+    void setTotalResults(int64_t value);
 
     /// <summary>
     /// 
@@ -127,11 +127,11 @@ protected:
     bool m_QueryIsSet;
     utility::string_t m_Country;
     bool m_CountryIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Total_pages;
+    int64_t m_Total_pages;
     bool m_Total_pagesIsSet;
-    int32_t m_Total_results;
+    int64_t m_Total_results;
     bool m_Total_resultsIsSet;
     bool m_Has_more;
     bool m_Has_moreIsSet;

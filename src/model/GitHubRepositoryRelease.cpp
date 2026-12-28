@@ -28,7 +28,7 @@ GitHubRepositoryRelease::GitHubRepositoryRelease()
     m_LinkIsSet = false;
     m_Tag = utility::conversions::to_string_t("");
     m_TagIsSet = false;
-    m_Published_at = utility::conversions::to_string_t("");
+    m_Published_at = utility::datetime();
     m_Published_atIsSet = false;
     m_Published_utc = 0.0;
     m_Published_utcIsSet = false;
@@ -111,7 +111,7 @@ bool GitHubRepositoryRelease::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("published_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setPublishedAt;
+            utility::datetime refVal_setPublishedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublishedAt);
             setPublishedAt(refVal_setPublishedAt);
         }
@@ -187,7 +187,7 @@ bool GitHubRepositoryRelease::fromMultiPart(std::shared_ptr<MultipartFormData> m
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("published_at"))))
     {
-        utility::string_t refVal_setPublishedAt;
+        utility::datetime refVal_setPublishedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("published_at"))), refVal_setPublishedAt );
         setPublishedAt(refVal_setPublishedAt);
     }
@@ -260,12 +260,12 @@ void GitHubRepositoryRelease::unsetTag()
 {
     m_TagIsSet = false;
 }
-utility::string_t GitHubRepositoryRelease::getPublishedAt() const
+utility::datetime GitHubRepositoryRelease::getPublishedAt() const
 {
     return m_Published_at;
 }
 
-void GitHubRepositoryRelease::setPublishedAt(const utility::string_t& value)
+void GitHubRepositoryRelease::setPublishedAt(const utility::datetime& value)
 {
     m_Published_at = value;
     m_Published_atIsSet = true;

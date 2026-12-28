@@ -116,11 +116,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getCommittedAt() const;
+    utility::datetime getCommittedAt() const;
     bool committedAtIsSet() const;
     void unsetCommitted_at();
 
-    void setCommittedAt(const utility::string_t& value);
+    void setCommittedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -134,11 +134,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getPushedAt() const;
+    utility::datetime getPushedAt() const;
     bool pushedAtIsSet() const;
     void unsetPushed_at();
 
-    void setPushedAt(const utility::string_t& value);
+    void setPushedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -208,11 +208,11 @@ protected:
     bool m_BodyIsSet;
     utility::string_t m_Body_html;
     bool m_Body_htmlIsSet;
-    utility::string_t m_Committed_at;
+    utility::datetime m_Committed_at;
     bool m_Committed_atIsSet;
     double m_Committed_utc;
     bool m_Committed_utcIsSet;
-    utility::string_t m_Pushed_at;
+    utility::datetime m_Pushed_at;
     bool m_Pushed_atIsSet;
     double m_Pushed_utc;
     bool m_Pushed_utcIsSet;

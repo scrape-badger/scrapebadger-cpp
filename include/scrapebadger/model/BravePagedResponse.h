@@ -25,7 +25,6 @@
 #include "scrapebadger/model/BraveResult.h"
 #include <cpprest/details/basic_types.h>
 #include <map>
-#include "scrapebadger/model/Next_Page.h"
 #include <vector>
 
 namespace org {
@@ -98,11 +97,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getResultCount() const;
+    int64_t getResultCount() const;
     bool resultCountIsSet() const;
     void unsetResult_count();
 
-    void setResultCount(int32_t value);
+    void setResultCount(int64_t value);
 
     /// <summary>
     /// 
@@ -152,11 +151,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
@@ -170,11 +169,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Next_Page> getNextPage() const;
+    int64_t getNextPage() const;
     bool nextPageIsSet() const;
     void unsetNext_page();
 
-    void setNextPage(const std::shared_ptr<Next_Page>& value);
+    void setNextPage(int64_t value);
 
 
 protected:
@@ -186,7 +185,7 @@ protected:
     bool m_Ui_languageIsSet;
     utility::string_t m_Safe_search;
     bool m_Safe_searchIsSet;
-    int32_t m_Result_count;
+    int64_t m_Result_count;
     bool m_Result_countIsSet;
     std::vector<std::shared_ptr<BraveResult>> m_Results;
     bool m_ResultsIsSet;
@@ -198,11 +197,11 @@ protected:
     bool m_Fetched_atIsSet;
     double m_Fetched_utc;
     bool m_Fetched_utcIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
     bool m_Has_next;
     bool m_Has_nextIsSet;
-    std::shared_ptr<Next_Page> m_Next_page;
+    int64_t m_Next_page;
     bool m_Next_pageIsSet;
 };
 

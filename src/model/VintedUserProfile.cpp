@@ -22,7 +22,7 @@ namespace model {
 
 VintedUserProfile::VintedUserProfile()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Login = utility::conversions::to_string_t("");
     m_LoginIsSet = false;
@@ -34,23 +34,23 @@ VintedUserProfile::VintedUserProfile()
     m_Country_codeIsSet = false;
     m_City = utility::conversions::to_string_t("");
     m_CityIsSet = false;
-    m_Feedback_count = 0;
+    m_Feedback_count = 0L;
     m_Feedback_countIsSet = false;
     m_Feedback_reputation = 0.0;
     m_Feedback_reputationIsSet = false;
-    m_Positive_feedback_count = 0;
+    m_Positive_feedback_count = 0L;
     m_Positive_feedback_countIsSet = false;
-    m_Neutral_feedback_count = 0;
+    m_Neutral_feedback_count = 0L;
     m_Neutral_feedback_countIsSet = false;
-    m_Negative_feedback_count = 0;
+    m_Negative_feedback_count = 0L;
     m_Negative_feedback_countIsSet = false;
-    m_Item_count = 0;
+    m_Item_count = 0L;
     m_Item_countIsSet = false;
-    m_Total_items_count = 0;
+    m_Total_items_count = 0L;
     m_Total_items_countIsSet = false;
-    m_Followers_count = 0;
+    m_Followers_count = 0L;
     m_Followers_countIsSet = false;
-    m_Following_count = 0;
+    m_Following_count = 0L;
     m_Following_countIsSet = false;
     m_Is_online = false;
     m_Is_onlineIsSet = false;
@@ -171,7 +171,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -231,7 +231,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("feedback_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFeedbackCount;
+            int64_t refVal_setFeedbackCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFeedbackCount);
             setFeedbackCount(refVal_setFeedbackCount);
         }
@@ -251,7 +251,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("positive_feedback_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPositiveFeedbackCount;
+            int64_t refVal_setPositiveFeedbackCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPositiveFeedbackCount);
             setPositiveFeedbackCount(refVal_setPositiveFeedbackCount);
         }
@@ -261,7 +261,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("neutral_feedback_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNeutralFeedbackCount;
+            int64_t refVal_setNeutralFeedbackCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNeutralFeedbackCount);
             setNeutralFeedbackCount(refVal_setNeutralFeedbackCount);
         }
@@ -271,7 +271,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("negative_feedback_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNegativeFeedbackCount;
+            int64_t refVal_setNegativeFeedbackCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNegativeFeedbackCount);
             setNegativeFeedbackCount(refVal_setNegativeFeedbackCount);
         }
@@ -281,7 +281,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("item_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setItemCount;
+            int64_t refVal_setItemCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setItemCount);
             setItemCount(refVal_setItemCount);
         }
@@ -291,7 +291,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_items_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalItemsCount;
+            int64_t refVal_setTotalItemsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalItemsCount);
             setTotalItemsCount(refVal_setTotalItemsCount);
         }
@@ -301,7 +301,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("followers_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFollowersCount;
+            int64_t refVal_setFollowersCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFollowersCount);
             setFollowersCount(refVal_setFollowersCount);
         }
@@ -311,7 +311,7 @@ bool VintedUserProfile::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("following_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFollowingCount;
+            int64_t refVal_setFollowingCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFollowingCount);
             setFollowingCount(refVal_setFollowingCount);
         }
@@ -469,7 +469,7 @@ bool VintedUserProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -505,7 +505,7 @@ bool VintedUserProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("feedback_count"))))
     {
-        int32_t refVal_setFeedbackCount;
+        int64_t refVal_setFeedbackCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("feedback_count"))), refVal_setFeedbackCount );
         setFeedbackCount(refVal_setFeedbackCount);
     }
@@ -517,43 +517,43 @@ bool VintedUserProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("positive_feedback_count"))))
     {
-        int32_t refVal_setPositiveFeedbackCount;
+        int64_t refVal_setPositiveFeedbackCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("positive_feedback_count"))), refVal_setPositiveFeedbackCount );
         setPositiveFeedbackCount(refVal_setPositiveFeedbackCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("neutral_feedback_count"))))
     {
-        int32_t refVal_setNeutralFeedbackCount;
+        int64_t refVal_setNeutralFeedbackCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("neutral_feedback_count"))), refVal_setNeutralFeedbackCount );
         setNeutralFeedbackCount(refVal_setNeutralFeedbackCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("negative_feedback_count"))))
     {
-        int32_t refVal_setNegativeFeedbackCount;
+        int64_t refVal_setNegativeFeedbackCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("negative_feedback_count"))), refVal_setNegativeFeedbackCount );
         setNegativeFeedbackCount(refVal_setNegativeFeedbackCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("item_count"))))
     {
-        int32_t refVal_setItemCount;
+        int64_t refVal_setItemCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("item_count"))), refVal_setItemCount );
         setItemCount(refVal_setItemCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_items_count"))))
     {
-        int32_t refVal_setTotalItemsCount;
+        int64_t refVal_setTotalItemsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_items_count"))), refVal_setTotalItemsCount );
         setTotalItemsCount(refVal_setTotalItemsCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("followers_count"))))
     {
-        int32_t refVal_setFollowersCount;
+        int64_t refVal_setFollowersCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("followers_count"))), refVal_setFollowersCount );
         setFollowersCount(refVal_setFollowersCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("following_count"))))
     {
-        int32_t refVal_setFollowingCount;
+        int64_t refVal_setFollowingCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("following_count"))), refVal_setFollowingCount );
         setFollowingCount(refVal_setFollowingCount);
     }
@@ -590,12 +590,12 @@ bool VintedUserProfile::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     return ok;
 }
 
-int32_t VintedUserProfile::getId() const
+int64_t VintedUserProfile::getId() const
 {
     return m_Id;
 }
 
-void VintedUserProfile::setId(int32_t value)
+void VintedUserProfile::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -710,12 +710,12 @@ void VintedUserProfile::unsetCity()
 {
     m_CityIsSet = false;
 }
-int32_t VintedUserProfile::getFeedbackCount() const
+int64_t VintedUserProfile::getFeedbackCount() const
 {
     return m_Feedback_count;
 }
 
-void VintedUserProfile::setFeedbackCount(int32_t value)
+void VintedUserProfile::setFeedbackCount(int64_t value)
 {
     m_Feedback_count = value;
     m_Feedback_countIsSet = true;
@@ -750,12 +750,12 @@ void VintedUserProfile::unsetFeedback_reputation()
 {
     m_Feedback_reputationIsSet = false;
 }
-int32_t VintedUserProfile::getPositiveFeedbackCount() const
+int64_t VintedUserProfile::getPositiveFeedbackCount() const
 {
     return m_Positive_feedback_count;
 }
 
-void VintedUserProfile::setPositiveFeedbackCount(int32_t value)
+void VintedUserProfile::setPositiveFeedbackCount(int64_t value)
 {
     m_Positive_feedback_count = value;
     m_Positive_feedback_countIsSet = true;
@@ -770,12 +770,12 @@ void VintedUserProfile::unsetPositive_feedback_count()
 {
     m_Positive_feedback_countIsSet = false;
 }
-int32_t VintedUserProfile::getNeutralFeedbackCount() const
+int64_t VintedUserProfile::getNeutralFeedbackCount() const
 {
     return m_Neutral_feedback_count;
 }
 
-void VintedUserProfile::setNeutralFeedbackCount(int32_t value)
+void VintedUserProfile::setNeutralFeedbackCount(int64_t value)
 {
     m_Neutral_feedback_count = value;
     m_Neutral_feedback_countIsSet = true;
@@ -790,12 +790,12 @@ void VintedUserProfile::unsetNeutral_feedback_count()
 {
     m_Neutral_feedback_countIsSet = false;
 }
-int32_t VintedUserProfile::getNegativeFeedbackCount() const
+int64_t VintedUserProfile::getNegativeFeedbackCount() const
 {
     return m_Negative_feedback_count;
 }
 
-void VintedUserProfile::setNegativeFeedbackCount(int32_t value)
+void VintedUserProfile::setNegativeFeedbackCount(int64_t value)
 {
     m_Negative_feedback_count = value;
     m_Negative_feedback_countIsSet = true;
@@ -810,12 +810,12 @@ void VintedUserProfile::unsetNegative_feedback_count()
 {
     m_Negative_feedback_countIsSet = false;
 }
-int32_t VintedUserProfile::getItemCount() const
+int64_t VintedUserProfile::getItemCount() const
 {
     return m_Item_count;
 }
 
-void VintedUserProfile::setItemCount(int32_t value)
+void VintedUserProfile::setItemCount(int64_t value)
 {
     m_Item_count = value;
     m_Item_countIsSet = true;
@@ -830,12 +830,12 @@ void VintedUserProfile::unsetItem_count()
 {
     m_Item_countIsSet = false;
 }
-int32_t VintedUserProfile::getTotalItemsCount() const
+int64_t VintedUserProfile::getTotalItemsCount() const
 {
     return m_Total_items_count;
 }
 
-void VintedUserProfile::setTotalItemsCount(int32_t value)
+void VintedUserProfile::setTotalItemsCount(int64_t value)
 {
     m_Total_items_count = value;
     m_Total_items_countIsSet = true;
@@ -850,12 +850,12 @@ void VintedUserProfile::unsetTotal_items_count()
 {
     m_Total_items_countIsSet = false;
 }
-int32_t VintedUserProfile::getFollowersCount() const
+int64_t VintedUserProfile::getFollowersCount() const
 {
     return m_Followers_count;
 }
 
-void VintedUserProfile::setFollowersCount(int32_t value)
+void VintedUserProfile::setFollowersCount(int64_t value)
 {
     m_Followers_count = value;
     m_Followers_countIsSet = true;
@@ -870,12 +870,12 @@ void VintedUserProfile::unsetFollowers_count()
 {
     m_Followers_countIsSet = false;
 }
-int32_t VintedUserProfile::getFollowingCount() const
+int64_t VintedUserProfile::getFollowingCount() const
 {
     return m_Following_count;
 }
 
-void VintedUserProfile::setFollowingCount(int32_t value)
+void VintedUserProfile::setFollowingCount(int64_t value)
 {
     m_Following_count = value;
     m_Following_countIsSet = true;

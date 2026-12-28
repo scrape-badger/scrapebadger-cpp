@@ -86,11 +86,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getResultCount() const;
+    int64_t getResultCount() const;
     bool resultCountIsSet() const;
     void unsetResult_count();
 
-    void setResultCount(int32_t value);
+    void setResultCount(int64_t value);
 
     /// <summary>
     /// 
@@ -127,7 +127,7 @@ protected:
     bool m_CountryIsSet;
     std::vector<std::shared_ptr<BraveSuggestion>> m_Suggestions;
     bool m_SuggestionsIsSet;
-    int32_t m_Result_count;
+    int64_t m_Result_count;
     bool m_Result_countIsSet;
     utility::string_t m_Source_url;
     bool m_Source_urlIsSet;

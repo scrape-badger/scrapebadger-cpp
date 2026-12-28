@@ -22,15 +22,15 @@ namespace model {
 
 VintedBrand::VintedBrand()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Title = utility::conversions::to_string_t("");
     m_TitleIsSet = false;
     m_Slug = utility::conversions::to_string_t("");
     m_SlugIsSet = false;
-    m_Item_count = 0;
+    m_Item_count = 0L;
     m_Item_countIsSet = false;
-    m_Favourite_count = 0;
+    m_Favourite_count = 0L;
     m_Favourite_countIsSet = false;
     m_Is_luxury = false;
     m_Is_luxuryIsSet = false;
@@ -93,7 +93,7 @@ bool VintedBrand::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -123,7 +123,7 @@ bool VintedBrand::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("item_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setItemCount;
+            int64_t refVal_setItemCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setItemCount);
             setItemCount(refVal_setItemCount);
         }
@@ -133,7 +133,7 @@ bool VintedBrand::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("favourite_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFavouriteCount;
+            int64_t refVal_setFavouriteCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFavouriteCount);
             setFavouriteCount(refVal_setFavouriteCount);
         }
@@ -209,7 +209,7 @@ bool VintedBrand::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -227,13 +227,13 @@ bool VintedBrand::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("item_count"))))
     {
-        int32_t refVal_setItemCount;
+        int64_t refVal_setItemCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("item_count"))), refVal_setItemCount );
         setItemCount(refVal_setItemCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("favourite_count"))))
     {
-        int32_t refVal_setFavouriteCount;
+        int64_t refVal_setFavouriteCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("favourite_count"))), refVal_setFavouriteCount );
         setFavouriteCount(refVal_setFavouriteCount);
     }
@@ -252,12 +252,12 @@ bool VintedBrand::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     return ok;
 }
 
-int32_t VintedBrand::getId() const
+int64_t VintedBrand::getId() const
 {
     return m_Id;
 }
 
-void VintedBrand::setId(int32_t value)
+void VintedBrand::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -312,12 +312,12 @@ void VintedBrand::unsetSlug()
 {
     m_SlugIsSet = false;
 }
-int32_t VintedBrand::getItemCount() const
+int64_t VintedBrand::getItemCount() const
 {
     return m_Item_count;
 }
 
-void VintedBrand::setItemCount(int32_t value)
+void VintedBrand::setItemCount(int64_t value)
 {
     m_Item_count = value;
     m_Item_countIsSet = true;
@@ -332,12 +332,12 @@ void VintedBrand::unsetItem_count()
 {
     m_Item_countIsSet = false;
 }
-int32_t VintedBrand::getFavouriteCount() const
+int64_t VintedBrand::getFavouriteCount() const
 {
     return m_Favourite_count;
 }
 
-void VintedBrand::setFavouriteCount(int32_t value)
+void VintedBrand::setFavouriteCount(int64_t value)
 {
     m_Favourite_count = value;
     m_Favourite_countIsSet = true;

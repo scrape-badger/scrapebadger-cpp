@@ -35,7 +35,7 @@ EBayApi::~EBayApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayBrowseACategory(utility::string_t categoryId, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<int32_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayBrowseACategory(utility::string_t categoryId, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<int64_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -218,7 +218,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayBrowseACategory(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayCompletedSoldListings(boost::optional<utility::string_t> query, boost::optional<utility::string_t> seller, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> categoryId, boost::optional<int32_t> page, boost::optional<int32_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> condition, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> location, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayCompletedSoldListings(boost::optional<utility::string_t> query, boost::optional<utility::string_t> seller, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> categoryId, boost::optional<int64_t> page, boost::optional<int64_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> condition, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> location, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -684,7 +684,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayEbayScraperHealthCheckHead() c
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemDetail(utility::string_t itemId, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemDetail(utility::string_t itemId, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -847,7 +847,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemDetail(utility::string_
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemReviews(utility::string_t itemId, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemReviews(utility::string_t itemId, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1014,7 +1014,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetItemReviews(utility::string
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerFeedback(utility::string_t username, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerFeedback(utility::string_t username, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1181,7 +1181,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerFeedback(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerListings(utility::string_t username, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> query, boost::optional<int32_t> page, boost::optional<int32_t> perPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerListings(utility::string_t username, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> query, boost::optional<int64_t> page, boost::optional<int64_t> perPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1356,7 +1356,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerListings(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerProfile(utility::string_t username, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerProfile(utility::string_t username, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1519,7 +1519,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayGetSellerProfile(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayKeywordSuggestions(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayKeywordSuggestions(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1684,7 +1684,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayKeywordSuggestions(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayListCategories(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayListCategories(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1842,7 +1842,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayListCategories(boost::optional
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2000,7 +2000,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebayListMarkets(boost::optional<ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchByImage(std::map<utility::string_t, std::shared_ptr<AnyType>> requestBody, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchByImage(std::map<utility::string_t, std::shared_ptr<AnyType>> requestBody, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2180,7 +2180,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchByImage(std::map<utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchListings(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> categoryId, boost::optional<int32_t> page, boost::optional<int32_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> buyingFormat, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<bool> freeShipping, boost::optional<utility::string_t> location, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchListings(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> categoryId, boost::optional<int64_t> page, boost::optional<int64_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> buyingFormat, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<bool> freeShipping, boost::optional<utility::string_t> location, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

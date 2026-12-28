@@ -35,7 +35,7 @@ BaiduApi::~BaiduApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduImageSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduImageSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -200,7 +200,7 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduImageSearch(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduNewsSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduNewsSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -629,7 +629,7 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduScraperHealthCheckHead(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduWebSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<int32_t> num, boost::optional<utility::string_t> language, boost::optional<int32_t> timeFrom, boost::optional<int32_t> timeTo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduWebSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<int64_t> num, boost::optional<utility::string_t> language, boost::optional<int64_t> timeFrom, boost::optional<int64_t> timeTo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -810,7 +810,7 @@ pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduBaiduWebSearch(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BaiduApi::baiduSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

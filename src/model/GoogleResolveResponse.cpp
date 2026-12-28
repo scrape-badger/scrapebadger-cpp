@@ -23,7 +23,7 @@ namespace model {
 GoogleResolveResponse::GoogleResolveResponse()
 {
     m_ResultsIsSet = false;
-    m_Retry_after_seconds = 0;
+    m_Retry_after_seconds = 0L;
     m_Retry_after_secondsIsSet = false;
 }
 
@@ -72,7 +72,7 @@ bool GoogleResolveResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("retry_after_seconds")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRetryAfterSeconds;
+            int64_t refVal_setRetryAfterSeconds;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRetryAfterSeconds);
             setRetryAfterSeconds(refVal_setRetryAfterSeconds);
         }
@@ -114,7 +114,7 @@ bool GoogleResolveResponse::fromMultiPart(std::shared_ptr<MultipartFormData> mul
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("retry_after_seconds"))))
     {
-        int32_t refVal_setRetryAfterSeconds;
+        int64_t refVal_setRetryAfterSeconds;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("retry_after_seconds"))), refVal_setRetryAfterSeconds );
         setRetryAfterSeconds(refVal_setRetryAfterSeconds);
     }
@@ -141,12 +141,12 @@ void GoogleResolveResponse::unsetResults()
 {
     m_ResultsIsSet = false;
 }
-int32_t GoogleResolveResponse::getRetryAfterSeconds() const
+int64_t GoogleResolveResponse::getRetryAfterSeconds() const
 {
     return m_Retry_after_seconds;
 }
 
-void GoogleResolveResponse::setRetryAfterSeconds(int32_t value)
+void GoogleResolveResponse::setRetryAfterSeconds(int64_t value)
 {
     m_Retry_after_seconds = value;
     m_Retry_after_secondsIsSet = true;

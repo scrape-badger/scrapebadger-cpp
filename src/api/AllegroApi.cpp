@@ -35,7 +35,7 @@ AllegroApi::~AllegroApi()
 {
 }
 
-pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroBrowseCategory(utility::string_t category, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroBrowseCategory(utility::string_t category, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -214,7 +214,7 @@ pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroBrowseCategory(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroDetail>> AllegroApi::allegroGetOffer(utility::string_t offerId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroDetail>> AllegroApi::allegroGetOffer(utility::string_t offerId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -377,7 +377,7 @@ pplx::task<std::shared_ptr<AllegroDetail>> AllegroApi::allegroGetOffer(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroGetProductOffers(utility::string_t product, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroGetProductOffers(utility::string_t product, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -556,7 +556,7 @@ pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroGetProductOffers(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroReviews>> AllegroApi::allegroGetProductReviews(utility::string_t offerId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroReviews>> AllegroApi::allegroGetProductReviews(utility::string_t offerId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -719,7 +719,7 @@ pplx::task<std::shared_ptr<AllegroReviews>> AllegroApi::allegroGetProductReviews
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroRepresentativeOffer>> AllegroApi::allegroGetRepresentativeOffer(utility::string_t productId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroRepresentativeOffer>> AllegroApi::allegroGetRepresentativeOffer(utility::string_t productId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -882,7 +882,7 @@ pplx::task<std::shared_ptr<AllegroRepresentativeOffer>> AllegroApi::allegroGetRe
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroGetSellerOffers(utility::string_t login, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroGetSellerOffers(utility::string_t login, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1061,7 +1061,7 @@ pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroGetSellerOffers(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroShop>> AllegroApi::allegroGetSellerShop(utility::string_t login, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroShop>> AllegroApi::allegroGetSellerShop(utility::string_t login, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1224,7 +1224,7 @@ pplx::task<std::shared_ptr<AllegroShop>> AllegroApi::allegroGetSellerShop(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroSellerSummary>> AllegroApi::allegroGetSellerSummary(utility::string_t login, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroSellerSummary>> AllegroApi::allegroGetSellerSummary(utility::string_t login, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1387,7 +1387,7 @@ pplx::task<std::shared_ptr<AllegroSellerSummary>> AllegroApi::allegroGetSellerSu
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroSuggestions>> AllegroApi::allegroGetSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroSuggestions>> AllegroApi::allegroGetSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1552,7 +1552,7 @@ pplx::task<std::shared_ptr<AllegroSuggestions>> AllegroApi::allegroGetSuggestion
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroOpinions>> AllegroApi::allegroListProductReviews(utility::string_t productId, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<int32_t> rating, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> featureId, boost::optional<utility::string_t> sentiment, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroOpinions>> AllegroApi::allegroListProductReviews(utility::string_t productId, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<int64_t> rating, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> featureId, boost::optional<utility::string_t> sentiment, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1735,7 +1735,7 @@ pplx::task<std::shared_ptr<AllegroOpinions>> AllegroApi::allegroListProductRevie
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroRatings>> AllegroApi::allegroListSellerRatings(utility::string_t sellerId, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<utility::string_t> recommend, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroRatings>> AllegroApi::allegroListSellerRatings(utility::string_t sellerId, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<utility::string_t> recommend, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1906,7 +1906,7 @@ pplx::task<std::shared_ptr<AllegroRatings>> AllegroApi::allegroListSellerRatings
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroSearchOffers(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AllegroPage>> AllegroApi::allegroSearchOffers(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> minPrice, boost::optional<utility::string_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

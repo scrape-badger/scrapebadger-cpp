@@ -28,9 +28,9 @@ VintedImageSearchRequest::VintedImageSearchRequest()
     m_Image_base64IsSet = false;
     m_Market = utility::conversions::to_string_t("");
     m_MarketIsSet = false;
-    m_Page = 0;
+    m_Page = 0L;
     m_PageIsSet = false;
-    m_Per_page = 0;
+    m_Per_page = 0L;
     m_Per_pageIsSet = false;
     m_Price_from = 0.0;
     m_Price_fromIsSet = false;
@@ -48,7 +48,7 @@ VintedImageSearchRequest::VintedImageSearchRequest()
     m_Material_idsIsSet = false;
     m_Status_ids = utility::conversions::to_string_t("");
     m_Status_idsIsSet = false;
-    m_Time = 0;
+    m_Time = 0L;
     m_TimeIsSet = false;
     m_Search_session_id = utility::conversions::to_string_t("");
     m_Search_session_idIsSet = false;
@@ -171,7 +171,7 @@ bool VintedImageSearchRequest::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPage;
+            int64_t refVal_setPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPage);
             setPage(refVal_setPage);
         }
@@ -181,7 +181,7 @@ bool VintedImageSearchRequest::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("per_page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPerPage;
+            int64_t refVal_setPerPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPerPage);
             setPerPage(refVal_setPerPage);
         }
@@ -271,7 +271,7 @@ bool VintedImageSearchRequest::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("time")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTime;
+            int64_t refVal_setTime;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTime);
             setTime(refVal_setTime);
         }
@@ -387,13 +387,13 @@ bool VintedImageSearchRequest::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page"))))
     {
-        int32_t refVal_setPage;
+        int64_t refVal_setPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page"))), refVal_setPage );
         setPage(refVal_setPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("per_page"))))
     {
-        int32_t refVal_setPerPage;
+        int64_t refVal_setPerPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("per_page"))), refVal_setPerPage );
         setPerPage(refVal_setPerPage);
     }
@@ -447,7 +447,7 @@ bool VintedImageSearchRequest::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("time"))))
     {
-        int32_t refVal_setTime;
+        int64_t refVal_setTime;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("time"))), refVal_setTime );
         setTime(refVal_setTime);
     }
@@ -520,12 +520,12 @@ void VintedImageSearchRequest::unsetMarket()
 {
     m_MarketIsSet = false;
 }
-int32_t VintedImageSearchRequest::getPage() const
+int64_t VintedImageSearchRequest::getPage() const
 {
     return m_Page;
 }
 
-void VintedImageSearchRequest::setPage(int32_t value)
+void VintedImageSearchRequest::setPage(int64_t value)
 {
     m_Page = value;
     m_PageIsSet = true;
@@ -540,12 +540,12 @@ void VintedImageSearchRequest::unsetPage()
 {
     m_PageIsSet = false;
 }
-int32_t VintedImageSearchRequest::getPerPage() const
+int64_t VintedImageSearchRequest::getPerPage() const
 {
     return m_Per_page;
 }
 
-void VintedImageSearchRequest::setPerPage(int32_t value)
+void VintedImageSearchRequest::setPerPage(int64_t value)
 {
     m_Per_page = value;
     m_Per_pageIsSet = true;
@@ -720,12 +720,12 @@ void VintedImageSearchRequest::unsetStatus_ids()
 {
     m_Status_idsIsSet = false;
 }
-int32_t VintedImageSearchRequest::getTime() const
+int64_t VintedImageSearchRequest::getTime() const
 {
     return m_Time;
 }
 
-void VintedImageSearchRequest::setTime(int32_t value)
+void VintedImageSearchRequest::setTime(int64_t value)
 {
     m_Time = value;
     m_TimeIsSet = true;

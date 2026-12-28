@@ -88,38 +88,38 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCommitsPercentage() const;
+    int64_t getCommitsPercentage() const;
     bool commitsPercentageIsSet() const;
     void unsetCommits_percentage();
 
-    void setCommitsPercentage(int32_t value);
+    void setCommitsPercentage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCodeReviewPercentage() const;
+    int64_t getCodeReviewPercentage() const;
     bool codeReviewPercentageIsSet() const;
     void unsetCode_review_percentage();
 
-    void setCodeReviewPercentage(int32_t value);
+    void setCodeReviewPercentage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPullRequestsPercentage() const;
+    int64_t getPullRequestsPercentage() const;
     bool pullRequestsPercentageIsSet() const;
     void unsetPull_requests_percentage();
 
-    void setPullRequestsPercentage(int32_t value);
+    void setPullRequestsPercentage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getIssuesPercentage() const;
+    int64_t getIssuesPercentage() const;
     bool issuesPercentageIsSet() const;
     void unsetIssues_percentage();
 
-    void setIssuesPercentage(int32_t value);
+    void setIssuesPercentage(int64_t value);
 
 
 protected:
@@ -129,13 +129,13 @@ protected:
     bool m_DescriptionIsSet;
     std::vector<std::shared_ptr<GitHubNamedLink>> m_Repositories;
     bool m_RepositoriesIsSet;
-    int32_t m_Commits_percentage;
+    int64_t m_Commits_percentage;
     bool m_Commits_percentageIsSet;
-    int32_t m_Code_review_percentage;
+    int64_t m_Code_review_percentage;
     bool m_Code_review_percentageIsSet;
-    int32_t m_Pull_requests_percentage;
+    int64_t m_Pull_requests_percentage;
     bool m_Pull_requests_percentageIsSet;
-    int32_t m_Issues_percentage;
+    int64_t m_Issues_percentage;
     bool m_Issues_percentageIsSet;
 };
 

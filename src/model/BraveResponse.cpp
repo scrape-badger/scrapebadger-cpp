@@ -30,7 +30,7 @@ BraveResponse::BraveResponse()
     m_Ui_languageIsSet = false;
     m_Safe_search = utility::conversions::to_string_t("");
     m_Safe_searchIsSet = false;
-    m_Result_count = 0;
+    m_Result_count = 0L;
     m_Result_countIsSet = false;
     m_ResultsIsSet = false;
     m_Query_infoIsSet = false;
@@ -149,7 +149,7 @@ bool BraveResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("result_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setResultCount;
+            int64_t refVal_setResultCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setResultCount);
             setResultCount(refVal_setResultCount);
         }
@@ -291,7 +291,7 @@ bool BraveResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("result_count"))))
     {
-        int32_t refVal_setResultCount;
+        int64_t refVal_setResultCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("result_count"))), refVal_setResultCount );
         setResultCount(refVal_setResultCount);
     }
@@ -408,12 +408,12 @@ void BraveResponse::unsetSafe_search()
 {
     m_Safe_searchIsSet = false;
 }
-int32_t BraveResponse::getResultCount() const
+int64_t BraveResponse::getResultCount() const
 {
     return m_Result_count;
 }
 
-void BraveResponse::setResultCount(int32_t value)
+void BraveResponse::setResultCount(int64_t value)
 {
     m_Result_count = value;
     m_Result_countIsSet = true;

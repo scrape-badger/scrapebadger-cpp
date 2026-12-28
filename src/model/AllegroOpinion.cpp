@@ -44,7 +44,7 @@ AllegroOpinion::AllegroOpinion()
     m_Translated_consIsSet = false;
     m_Id = utility::conversions::to_string_t("");
     m_IdIsSet = false;
-    m_Rating_percent = 0;
+    m_Rating_percent = 0L;
     m_Rating_percentIsSet = false;
     m_Pros = utility::conversions::to_string_t("");
     m_ProsIsSet = false;
@@ -56,9 +56,9 @@ AllegroOpinion::AllegroOpinion()
     m_SourceIsSet = false;
     m_Seller = utility::conversions::to_string_t("");
     m_SellerIsSet = false;
-    m_Helpful = 0;
+    m_Helpful = 0L;
     m_HelpfulIsSet = false;
-    m_Unhelpful = 0;
+    m_Unhelpful = 0L;
     m_UnhelpfulIsSet = false;
 }
 
@@ -289,7 +289,7 @@ bool AllegroOpinion::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating_percent")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRatingPercent;
+            int64_t refVal_setRatingPercent;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRatingPercent);
             setRatingPercent(refVal_setRatingPercent);
         }
@@ -349,7 +349,7 @@ bool AllegroOpinion::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("helpful")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setHelpful;
+            int64_t refVal_setHelpful;
             ok &= ModelBase::fromJson(fieldValue, refVal_setHelpful);
             setHelpful(refVal_setHelpful);
         }
@@ -359,7 +359,7 @@ bool AllegroOpinion::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("unhelpful")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setUnhelpful;
+            int64_t refVal_setUnhelpful;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUnhelpful);
             setUnhelpful(refVal_setUnhelpful);
         }
@@ -539,7 +539,7 @@ bool AllegroOpinion::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating_percent"))))
     {
-        int32_t refVal_setRatingPercent;
+        int64_t refVal_setRatingPercent;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating_percent"))), refVal_setRatingPercent );
         setRatingPercent(refVal_setRatingPercent);
     }
@@ -575,13 +575,13 @@ bool AllegroOpinion::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("helpful"))))
     {
-        int32_t refVal_setHelpful;
+        int64_t refVal_setHelpful;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("helpful"))), refVal_setHelpful );
         setHelpful(refVal_setHelpful);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("unhelpful"))))
     {
-        int32_t refVal_setUnhelpful;
+        int64_t refVal_setUnhelpful;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("unhelpful"))), refVal_setUnhelpful );
         setUnhelpful(refVal_setUnhelpful);
     }
@@ -828,12 +828,12 @@ void AllegroOpinion::unsetId()
 {
     m_IdIsSet = false;
 }
-int32_t AllegroOpinion::getRatingPercent() const
+int64_t AllegroOpinion::getRatingPercent() const
 {
     return m_Rating_percent;
 }
 
-void AllegroOpinion::setRatingPercent(int32_t value)
+void AllegroOpinion::setRatingPercent(int64_t value)
 {
     m_Rating_percent = value;
     m_Rating_percentIsSet = true;
@@ -948,12 +948,12 @@ void AllegroOpinion::unsetSeller()
 {
     m_SellerIsSet = false;
 }
-int32_t AllegroOpinion::getHelpful() const
+int64_t AllegroOpinion::getHelpful() const
 {
     return m_Helpful;
 }
 
-void AllegroOpinion::setHelpful(int32_t value)
+void AllegroOpinion::setHelpful(int64_t value)
 {
     m_Helpful = value;
     m_HelpfulIsSet = true;
@@ -968,12 +968,12 @@ void AllegroOpinion::unsetHelpful()
 {
     m_HelpfulIsSet = false;
 }
-int32_t AllegroOpinion::getUnhelpful() const
+int64_t AllegroOpinion::getUnhelpful() const
 {
     return m_Unhelpful;
 }
 
-void AllegroOpinion::setUnhelpful(int32_t value)
+void AllegroOpinion::setUnhelpful(int64_t value)
 {
     m_Unhelpful = value;
     m_UnhelpfulIsSet = true;

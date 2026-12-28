@@ -42,7 +42,7 @@ AllegroItem::AllegroItem()
     m_Super_sellerIsSet = false;
     m_Rating = 0.0;
     m_RatingIsSet = false;
-    m_Rating_count = 0;
+    m_Rating_count = 0L;
     m_Rating_countIsSet = false;
     m_ParametersIsSet = false;
     m_Large_image = utility::conversions::to_string_t("");
@@ -77,7 +77,7 @@ AllegroItem::AllegroItem()
     m_BadgesIsSet = false;
     m_Popularity_tooltip = utility::conversions::to_string_t("");
     m_Popularity_tooltipIsSet = false;
-    m_Position = 0;
+    m_Position = 0L;
     m_PositionIsSet = false;
     m_ImagesIsSet = false;
     m_Company = false;
@@ -109,7 +109,7 @@ AllegroItem::AllegroItem()
     m_DeliveryIsSet = false;
     m_Popularity = utility::conversions::to_string_t("");
     m_PopularityIsSet = false;
-    m_Offer_count = 0;
+    m_Offer_count = 0L;
     m_Offer_countIsSet = false;
     m_Sponsored = false;
     m_SponsoredIsSet = false;
@@ -444,7 +444,7 @@ bool AllegroItem::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRatingCount;
+            int64_t refVal_setRatingCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRatingCount);
             setRatingCount(refVal_setRatingCount);
         }
@@ -644,7 +644,7 @@ bool AllegroItem::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("position")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPosition;
+            int64_t refVal_setPosition;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPosition);
             setPosition(refVal_setPosition);
         }
@@ -814,7 +814,7 @@ bool AllegroItem::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("offer_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOfferCount;
+            int64_t refVal_setOfferCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOfferCount);
             setOfferCount(refVal_setOfferCount);
         }
@@ -1122,7 +1122,7 @@ bool AllegroItem::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating_count"))))
     {
-        int32_t refVal_setRatingCount;
+        int64_t refVal_setRatingCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating_count"))), refVal_setRatingCount );
         setRatingCount(refVal_setRatingCount);
     }
@@ -1242,7 +1242,7 @@ bool AllegroItem::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("position"))))
     {
-        int32_t refVal_setPosition;
+        int64_t refVal_setPosition;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("position"))), refVal_setPosition );
         setPosition(refVal_setPosition);
     }
@@ -1344,7 +1344,7 @@ bool AllegroItem::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("offer_count"))))
     {
-        int32_t refVal_setOfferCount;
+        int64_t refVal_setOfferCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("offer_count"))), refVal_setOfferCount );
         setOfferCount(refVal_setOfferCount);
     }
@@ -1563,12 +1563,12 @@ void AllegroItem::unsetRating()
 {
     m_RatingIsSet = false;
 }
-int32_t AllegroItem::getRatingCount() const
+int64_t AllegroItem::getRatingCount() const
 {
     return m_Rating_count;
 }
 
-void AllegroItem::setRatingCount(int32_t value)
+void AllegroItem::setRatingCount(int64_t value)
 {
     m_Rating_count = value;
     m_Rating_countIsSet = true;
@@ -1963,12 +1963,12 @@ void AllegroItem::unsetPopularity_tooltip()
 {
     m_Popularity_tooltipIsSet = false;
 }
-int32_t AllegroItem::getPosition() const
+int64_t AllegroItem::getPosition() const
 {
     return m_Position;
 }
 
-void AllegroItem::setPosition(int32_t value)
+void AllegroItem::setPosition(int64_t value)
 {
     m_Position = value;
     m_PositionIsSet = true;
@@ -2303,12 +2303,12 @@ void AllegroItem::unsetPopularity()
 {
     m_PopularityIsSet = false;
 }
-int32_t AllegroItem::getOfferCount() const
+int64_t AllegroItem::getOfferCount() const
 {
     return m_Offer_count;
 }
 
-void AllegroItem::setOfferCount(int32_t value)
+void AllegroItem::setOfferCount(int64_t value)
 {
     m_Offer_count = value;
     m_Offer_countIsSet = true;

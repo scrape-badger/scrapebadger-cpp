@@ -28,7 +28,7 @@ GitHubRepositoryLanguage::GitHubRepositoryLanguage()
     m_PercentageIsSet = false;
     m_Color = utility::conversions::to_string_t("");
     m_ColorIsSet = false;
-    m_Bytes = 0;
+    m_Bytes = 0L;
     m_BytesIsSet = false;
 }
 
@@ -105,7 +105,7 @@ bool GitHubRepositoryLanguage::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("bytes")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBytes;
+            int64_t refVal_setBytes;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBytes);
             setBytes(refVal_setBytes);
         }
@@ -167,7 +167,7 @@ bool GitHubRepositoryLanguage::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("bytes"))))
     {
-        int32_t refVal_setBytes;
+        int64_t refVal_setBytes;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("bytes"))), refVal_setBytes );
         setBytes(refVal_setBytes);
     }
@@ -234,12 +234,12 @@ void GitHubRepositoryLanguage::unsetColor()
 {
     m_ColorIsSet = false;
 }
-int32_t GitHubRepositoryLanguage::getBytes() const
+int64_t GitHubRepositoryLanguage::getBytes() const
 {
     return m_Bytes;
 }
 
-void GitHubRepositoryLanguage::setBytes(int32_t value)
+void GitHubRepositoryLanguage::setBytes(int64_t value)
 {
     m_Bytes = value;
     m_BytesIsSet = true;

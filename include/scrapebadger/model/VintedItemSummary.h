@@ -64,11 +64,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -172,20 +172,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFavouriteCount() const;
+    int64_t getFavouriteCount() const;
     bool favouriteCountIsSet() const;
     void unsetFavourite_count();
 
-    void setFavouriteCount(int32_t value);
+    void setFavouriteCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getViewCount() const;
+    int64_t getViewCount() const;
     bool viewCountIsSet() const;
     void unsetView_count();
 
-    void setViewCount(int32_t value);
+    void setViewCount(int64_t value);
 
     /// <summary>
     /// 
@@ -215,7 +215,7 @@ public:
     void setContentSource(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
     /// </summary>
     utility::string_t getSellerCountryCode() const;
     bool sellerCountryCodeIsSet() const;
@@ -224,7 +224,7 @@ public:
     void setSellerCountryCode(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Visual similarity to the query image, on Vinted&#39;s own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
     /// </summary>
     double getSimilarityScore() const;
     bool similarityScoreIsSet() const;
@@ -261,7 +261,7 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Title;
     bool m_TitleIsSet;
@@ -285,9 +285,9 @@ protected:
     bool m_Is_visibleIsSet;
     bool m_Promoted;
     bool m_PromotedIsSet;
-    int32_t m_Favourite_count;
+    int64_t m_Favourite_count;
     bool m_Favourite_countIsSet;
-    int32_t m_View_count;
+    int64_t m_View_count;
     bool m_View_countIsSet;
     utility::string_t m_Service_fee;
     bool m_Service_feeIsSet;

@@ -57,11 +57,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -92,7 +92,7 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Login;
     bool m_LoginIsSet;

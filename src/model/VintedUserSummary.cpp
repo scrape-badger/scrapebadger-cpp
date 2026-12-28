@@ -22,7 +22,7 @@ namespace model {
 
 VintedUserSummary::VintedUserSummary()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Login = utility::conversions::to_string_t("");
     m_LoginIsSet = false;
@@ -75,7 +75,7 @@ bool VintedUserSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -149,7 +149,7 @@ bool VintedUserSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -174,12 +174,12 @@ bool VintedUserSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     return ok;
 }
 
-int32_t VintedUserSummary::getId() const
+int64_t VintedUserSummary::getId() const
 {
     return m_Id;
 }
 
-void VintedUserSummary::setId(int32_t value)
+void VintedUserSummary::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;

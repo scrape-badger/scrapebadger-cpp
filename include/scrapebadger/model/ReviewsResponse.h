@@ -80,29 +80,29 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// Pages reachable, at most 10.
     /// </summary>
-    int32_t getTotalPages() const;
+    int64_t getTotalPages() const;
     bool totalPagesIsSet() const;
     void unsetTotal_pages();
 
-    void setTotalPages(int32_t value);
+    void setTotalPages(int64_t value);
 
     /// <summary>
     /// Reviews matching the filters.
     /// </summary>
-    int32_t getTotalReviews() const;
+    int64_t getTotalReviews() const;
     bool totalReviewsIsSet() const;
     void unsetTotal_reviews();
 
-    void setTotalReviews(int32_t value);
+    void setTotalReviews(int64_t value);
 
     /// <summary>
     /// 
@@ -114,7 +114,7 @@ public:
     void setHasMore(bool value);
 
     /// <summary>
-    /// The filters Trustpilot applied.
+    /// 
     /// </summary>
     std::shared_ptr<AppliedFilters> getFilters() const;
     bool filtersIsSet() const;
@@ -128,11 +128,11 @@ protected:
     bool m_BusinessIsSet;
     std::vector<std::shared_ptr<Review>> m_Reviews;
     bool m_ReviewsIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Total_pages;
+    int64_t m_Total_pages;
     bool m_Total_pagesIsSet;
-    int32_t m_Total_reviews;
+    int64_t m_Total_reviews;
     bool m_Total_reviewsIsSet;
     bool m_Has_more;
     bool m_Has_moreIsSet;

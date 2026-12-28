@@ -425,7 +425,7 @@ pplx::task<std::shared_ptr<WebhookSecret>> AccountApi::accountRotateTheWebhookSi
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<WebhookDeliveries>> AccountApi::accountWebhookDeliveries(boost::optional<int32_t> limit) const
+pplx::task<std::shared_ptr<WebhookDeliveries>> AccountApi::accountWebhookDeliveries(boost::optional<int64_t> limit) const
 {
 
 

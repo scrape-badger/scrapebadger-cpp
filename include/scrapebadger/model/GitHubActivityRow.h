@@ -70,11 +70,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCount() const;
+    int64_t getCount() const;
     bool countIsSet() const;
     void unsetCount();
 
-    void setCount(int32_t value);
+    void setCount(int64_t value);
 
     /// <summary>
     /// 
@@ -124,11 +124,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getCreatedAt() const;
+    utility::datetime getCreatedAt() const;
     bool createdAtIsSet() const;
     void unsetCreated_at();
 
-    void setCreatedAt(const utility::string_t& value);
+    void setCreatedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -143,7 +143,7 @@ public:
 protected:
     utility::string_t m_Text;
     bool m_TextIsSet;
-    int32_t m_Count;
+    int64_t m_Count;
     bool m_CountIsSet;
     utility::string_t m_Title;
     bool m_TitleIsSet;
@@ -155,7 +155,7 @@ protected:
     bool m_Repository_linkIsSet;
     std::vector<std::shared_ptr<GitHubTextLink>> m_Links;
     bool m_LinksIsSet;
-    utility::string_t m_Created_at;
+    utility::datetime m_Created_at;
     bool m_Created_atIsSet;
     double m_Created_utc;
     bool m_Created_utcIsSet;

@@ -62,11 +62,11 @@ public:
     /// <summary>
     /// 1-based place in Yelp&#39;s organic order across pages (page 2 starts at 11): Yelp&#39;s own number where it numbers the results; services searches are unnumbered and keep Yelp&#39;s order. For ads, the slot order.
     /// </summary>
-    int32_t getPosition() const;
+    int64_t getPosition() const;
     bool positionIsSet() const;
     void unsetPosition();
 
-    void setPosition(int32_t value);
+    void setPosition(int64_t value);
 
     /// <summary>
     /// 
@@ -125,14 +125,14 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReviewCount() const;
+    int64_t getReviewCount() const;
     bool reviewCountIsSet() const;
     void unsetReview_count();
 
-    void setReviewCount(int32_t value);
+    void setReviewCount(int64_t value);
 
     /// <summary>
-    /// 
+    /// Price symbols as shown, e.g. $$.
     /// </summary>
     utility::string_t getPrice() const;
     bool priceIsSet() const;
@@ -143,11 +143,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPriceLevel() const;
+    int64_t getPriceLevel() const;
     bool priceLevelIsSet() const;
     void unsetPrice_level();
 
-    void setPriceLevel(int32_t value);
+    void setPriceLevel(int64_t value);
 
     /// <summary>
     /// 
@@ -168,7 +168,7 @@ public:
     void setNeighborhoods(const std::vector<utility::string_t>& value);
 
     /// <summary>
-    /// 
+    /// Street line as shown on the card.
     /// </summary>
     utility::string_t getAddress() const;
     bool addressIsSet() const;
@@ -186,7 +186,7 @@ public:
     void setCity(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Shown on sponsored cards only.
     /// </summary>
     utility::string_t getPhone() const;
     bool phoneIsSet() const;
@@ -213,7 +213,7 @@ public:
     void setOpeningHours(const std::vector<std::shared_ptr<YelpHours>>& value);
 
     /// <summary>
-    /// 
+    /// Short excerpt, not a full review.
     /// </summary>
     utility::string_t getSnippet() const;
     bool snippetIsSet() const;
@@ -294,7 +294,7 @@ public:
     void setHasVerifiedLicense(bool value);
 
     /// <summary>
-    /// 
+    /// Ads only: Yelp&#39;s ad slot.
     /// </summary>
     utility::string_t getAdPlacement() const;
     bool adPlacementIsSet() const;
@@ -304,7 +304,7 @@ public:
 
 
 protected:
-    int32_t m_Position;
+    int64_t m_Position;
     bool m_PositionIsSet;
     bool m_Is_ad;
     bool m_Is_adIsSet;
@@ -318,11 +318,11 @@ protected:
     bool m_UrlIsSet;
     double m_Rating;
     bool m_RatingIsSet;
-    int32_t m_Review_count;
+    int64_t m_Review_count;
     bool m_Review_countIsSet;
     utility::string_t m_Price;
     bool m_PriceIsSet;
-    int32_t m_Price_level;
+    int64_t m_Price_level;
     bool m_Price_levelIsSet;
     std::vector<std::shared_ptr<YelpCategory>> m_Categories;
     bool m_CategoriesIsSet;

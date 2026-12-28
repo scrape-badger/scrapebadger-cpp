@@ -59,20 +59,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAhead() const;
+    int64_t getAhead() const;
     bool aheadIsSet() const;
     void unsetAhead();
 
-    void setAhead(int32_t value);
+    void setAhead(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBehind() const;
+    int64_t getBehind() const;
     bool behindIsSet() const;
     void unsetBehind();
 
-    void setBehind(int32_t value);
+    void setBehind(int64_t value);
 
     /// <summary>
     /// 
@@ -103,9 +103,9 @@ public:
 
 
 protected:
-    int32_t m_Ahead;
+    int64_t m_Ahead;
     bool m_AheadIsSet;
-    int32_t m_Behind;
+    int64_t m_Behind;
     bool m_BehindIsSet;
     utility::string_t m_Base_branch;
     bool m_Base_branchIsSet;

@@ -22,19 +22,19 @@ namespace model {
 
 Variant::Variant()
 {
-    m_VariantId = 0;
+    m_VariantId = 0L;
     m_VariantIdIsSet = false;
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Size = utility::conversions::to_string_t("");
     m_SizeIsSet = false;
     m_BrandSize = utility::conversions::to_string_t("");
     m_BrandSizeIsSet = false;
-    m_SizeId = 0;
+    m_SizeId = 0L;
     m_SizeIdIsSet = false;
     m_Colour = utility::conversions::to_string_t("");
     m_ColourIsSet = false;
-    m_ColourWayId = 0;
+    m_ColourWayId = 0L;
     m_ColourWayIdIsSet = false;
     m_Sku = utility::conversions::to_string_t("");
     m_SkuIsSet = false;
@@ -128,7 +128,7 @@ bool Variant::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("variantId")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setVariantId;
+            int64_t refVal_setVariantId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setVariantId);
             setVariantId(refVal_setVariantId);
         }
@@ -138,7 +138,7 @@ bool Variant::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -168,7 +168,7 @@ bool Variant::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("sizeId")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSizeId;
+            int64_t refVal_setSizeId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSizeId);
             setSizeId(refVal_setSizeId);
         }
@@ -188,7 +188,7 @@ bool Variant::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("colourWayId")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setColourWayId;
+            int64_t refVal_setColourWayId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setColourWayId);
             setColourWayId(refVal_setColourWayId);
         }
@@ -328,13 +328,13 @@ bool Variant::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("variantId"))))
     {
-        int32_t refVal_setVariantId;
+        int64_t refVal_setVariantId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("variantId"))), refVal_setVariantId );
         setVariantId(refVal_setVariantId);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -352,7 +352,7 @@ bool Variant::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("sizeId"))))
     {
-        int32_t refVal_setSizeId;
+        int64_t refVal_setSizeId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("sizeId"))), refVal_setSizeId );
         setSizeId(refVal_setSizeId);
     }
@@ -364,7 +364,7 @@ bool Variant::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("colourWayId"))))
     {
-        int32_t refVal_setColourWayId;
+        int64_t refVal_setColourWayId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("colourWayId"))), refVal_setColourWayId );
         setColourWayId(refVal_setColourWayId);
     }
@@ -407,12 +407,12 @@ bool Variant::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
     return ok;
 }
 
-int32_t Variant::getVariantId() const
+int64_t Variant::getVariantId() const
 {
     return m_VariantId;
 }
 
-void Variant::setVariantId(int32_t value)
+void Variant::setVariantId(int64_t value)
 {
     m_VariantId = value;
     m_VariantIdIsSet = true;
@@ -427,12 +427,12 @@ void Variant::unsetVariantId()
 {
     m_VariantIdIsSet = false;
 }
-int32_t Variant::getId() const
+int64_t Variant::getId() const
 {
     return m_Id;
 }
 
-void Variant::setId(int32_t value)
+void Variant::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -487,12 +487,12 @@ void Variant::unsetBrandSize()
 {
     m_BrandSizeIsSet = false;
 }
-int32_t Variant::getSizeId() const
+int64_t Variant::getSizeId() const
 {
     return m_SizeId;
 }
 
-void Variant::setSizeId(int32_t value)
+void Variant::setSizeId(int64_t value)
 {
     m_SizeId = value;
     m_SizeIdIsSet = true;
@@ -527,12 +527,12 @@ void Variant::unsetColour()
 {
     m_ColourIsSet = false;
 }
-int32_t Variant::getColourWayId() const
+int64_t Variant::getColourWayId() const
 {
     return m_ColourWayId;
 }
 
-void Variant::setColourWayId(int32_t value)
+void Variant::setColourWayId(int64_t value)
 {
     m_ColourWayId = value;
     m_ColourWayIdIsSet = true;

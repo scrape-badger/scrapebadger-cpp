@@ -165,7 +165,7 @@ pplx::task<std::shared_ptr<AnyType>> AutoScout24Api::autoscout24CheckAutoscout24
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AutoScout24ListingResponse>> AutoScout24Api::autoscout24GetListing(boost::optional<utility::string_t> url, boost::optional<utility::string_t> listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AutoScout24ListingResponse>> AutoScout24Api::autoscout24GetListing(boost::optional<utility::string_t> url, boost::optional<utility::string_t> listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -335,7 +335,7 @@ pplx::task<std::shared_ptr<AutoScout24ListingResponse>> AutoScout24Api::autoscou
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AutoScout24MarketsResponse>> AutoScout24Api::autoscout24ListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AutoScout24MarketsResponse>> AutoScout24Api::autoscout24ListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -493,7 +493,7 @@ pplx::task<std::shared_ptr<AutoScout24MarketsResponse>> AutoScout24Api::autoscou
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AutoScout24FiltersResponse>> AutoScout24Api::autoscout24ListSearchFilters(boost::optional<utility::string_t> market, boost::optional<utility::string_t> make, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AutoScout24FiltersResponse>> AutoScout24Api::autoscout24ListSearchFilters(boost::optional<utility::string_t> market, boost::optional<utility::string_t> make, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -659,7 +659,7 @@ pplx::task<std::shared_ptr<AutoScout24FiltersResponse>> AutoScout24Api::autoscou
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AutoScout24SearchResponse>> AutoScout24Api::autoscout24SearchVehicles(boost::optional<utility::string_t> market, boost::optional<utility::string_t> make, boost::optional<utility::string_t> model, boost::optional<int32_t> priceMin, boost::optional<int32_t> priceMax, boost::optional<int32_t> mileageMin, boost::optional<int32_t> mileageMax, boost::optional<int32_t> yearMin, boost::optional<int32_t> yearMax, boost::optional<int32_t> powerMin, boost::optional<int32_t> powerMax, boost::optional<utility::string_t> fuelType, boost::optional<utility::string_t> transmission, boost::optional<utility::string_t> bodyType, boost::optional<utility::string_t> sellerType, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> zip, boost::optional<int32_t> radius, boost::optional<utility::string_t> sortBy, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AutoScout24SearchResponse>> AutoScout24Api::autoscout24SearchVehicles(boost::optional<utility::string_t> market, boost::optional<utility::string_t> make, boost::optional<utility::string_t> model, boost::optional<int64_t> priceMin, boost::optional<int64_t> priceMax, boost::optional<int64_t> mileageMin, boost::optional<int64_t> mileageMax, boost::optional<int64_t> yearMin, boost::optional<int64_t> yearMax, boost::optional<int64_t> powerMin, boost::optional<int64_t> powerMax, boost::optional<utility::string_t> fuelType, boost::optional<utility::string_t> transmission, boost::optional<utility::string_t> bodyType, boost::optional<utility::string_t> sellerType, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> zip, boost::optional<int64_t> radius, boost::optional<utility::string_t> sortBy, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

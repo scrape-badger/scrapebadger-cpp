@@ -58,11 +58,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -94,11 +94,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFeedbackCount() const;
+    int64_t getFeedbackCount() const;
     bool feedbackCountIsSet() const;
     void unsetFeedback_count();
 
-    void setFeedbackCount(int32_t value);
+    void setFeedbackCount(int64_t value);
 
     /// <summary>
     /// 
@@ -112,11 +112,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getItemCount() const;
+    int64_t getItemCount() const;
     bool itemCountIsSet() const;
     void unsetItem_count();
 
-    void setItemCount(int32_t value);
+    void setItemCount(int64_t value);
 
     /// <summary>
     /// 
@@ -147,7 +147,7 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Login;
     bool m_LoginIsSet;
@@ -155,11 +155,11 @@ protected:
     bool m_Photo_urlIsSet;
     bool m_Business;
     bool m_BusinessIsSet;
-    int32_t m_Feedback_count;
+    int64_t m_Feedback_count;
     bool m_Feedback_countIsSet;
     double m_Feedback_reputation;
     bool m_Feedback_reputationIsSet;
-    int32_t m_Item_count;
+    int64_t m_Item_count;
     bool m_Item_countIsSet;
     utility::string_t m_Location;
     bool m_LocationIsSet;

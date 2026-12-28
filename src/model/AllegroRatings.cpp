@@ -24,13 +24,13 @@ AllegroRatings::AllegroRatings()
 {
     m_Market = utility::conversions::to_string_t("");
     m_MarketIsSet = false;
-    m_Total_results = 0;
+    m_Total_results = 0L;
     m_Total_resultsIsSet = false;
-    m_Total_pages = 0;
+    m_Total_pages = 0L;
     m_Total_pagesIsSet = false;
-    m_Page = 0;
+    m_Page = 0L;
     m_PageIsSet = false;
-    m_Next_page = 0;
+    m_Next_page = 0L;
     m_Next_pageIsSet = false;
     m_Seller_id = utility::conversions::to_string_t("");
     m_Seller_idIsSet = false;
@@ -102,7 +102,7 @@ bool AllegroRatings::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_results")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalResults;
+            int64_t refVal_setTotalResults;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalResults);
             setTotalResults(refVal_setTotalResults);
         }
@@ -112,7 +112,7 @@ bool AllegroRatings::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_pages")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalPages;
+            int64_t refVal_setTotalPages;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalPages);
             setTotalPages(refVal_setTotalPages);
         }
@@ -122,7 +122,7 @@ bool AllegroRatings::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPage;
+            int64_t refVal_setPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPage);
             setPage(refVal_setPage);
         }
@@ -132,7 +132,7 @@ bool AllegroRatings::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("next_page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNextPage;
+            int64_t refVal_setNextPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNextPage);
             setNextPage(refVal_setNextPage);
         }
@@ -214,25 +214,25 @@ bool AllegroRatings::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_results"))))
     {
-        int32_t refVal_setTotalResults;
+        int64_t refVal_setTotalResults;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_results"))), refVal_setTotalResults );
         setTotalResults(refVal_setTotalResults);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_pages"))))
     {
-        int32_t refVal_setTotalPages;
+        int64_t refVal_setTotalPages;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_pages"))), refVal_setTotalPages );
         setTotalPages(refVal_setTotalPages);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page"))))
     {
-        int32_t refVal_setPage;
+        int64_t refVal_setPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page"))), refVal_setPage );
         setPage(refVal_setPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("next_page"))))
     {
-        int32_t refVal_setNextPage;
+        int64_t refVal_setNextPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("next_page"))), refVal_setNextPage );
         setNextPage(refVal_setNextPage);
     }
@@ -271,12 +271,12 @@ void AllegroRatings::unsetMarket()
 {
     m_MarketIsSet = false;
 }
-int32_t AllegroRatings::getTotalResults() const
+int64_t AllegroRatings::getTotalResults() const
 {
     return m_Total_results;
 }
 
-void AllegroRatings::setTotalResults(int32_t value)
+void AllegroRatings::setTotalResults(int64_t value)
 {
     m_Total_results = value;
     m_Total_resultsIsSet = true;
@@ -291,12 +291,12 @@ void AllegroRatings::unsetTotal_results()
 {
     m_Total_resultsIsSet = false;
 }
-int32_t AllegroRatings::getTotalPages() const
+int64_t AllegroRatings::getTotalPages() const
 {
     return m_Total_pages;
 }
 
-void AllegroRatings::setTotalPages(int32_t value)
+void AllegroRatings::setTotalPages(int64_t value)
 {
     m_Total_pages = value;
     m_Total_pagesIsSet = true;
@@ -311,12 +311,12 @@ void AllegroRatings::unsetTotal_pages()
 {
     m_Total_pagesIsSet = false;
 }
-int32_t AllegroRatings::getPage() const
+int64_t AllegroRatings::getPage() const
 {
     return m_Page;
 }
 
-void AllegroRatings::setPage(int32_t value)
+void AllegroRatings::setPage(int64_t value)
 {
     m_Page = value;
     m_PageIsSet = true;
@@ -331,12 +331,12 @@ void AllegroRatings::unsetPage()
 {
     m_PageIsSet = false;
 }
-int32_t AllegroRatings::getNextPage() const
+int64_t AllegroRatings::getNextPage() const
 {
     return m_Next_page;
 }
 
-void AllegroRatings::setNextPage(int32_t value)
+void AllegroRatings::setNextPage(int64_t value)
 {
     m_Next_page = value;
     m_Next_pageIsSet = true;

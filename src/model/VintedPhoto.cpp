@@ -22,7 +22,7 @@ namespace model {
 
 VintedPhoto::VintedPhoto()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Url = utility::conversions::to_string_t("");
     m_UrlIsSet = false;
@@ -30,9 +30,9 @@ VintedPhoto::VintedPhoto()
     m_Dominant_colorIsSet = false;
     m_Is_main = false;
     m_Is_mainIsSet = false;
-    m_Width = 0;
+    m_Width = 0L;
     m_WidthIsSet = false;
-    m_Height = 0;
+    m_Height = 0L;
     m_HeightIsSet = false;
     m_Full_size_url = utility::conversions::to_string_t("");
     m_Full_size_urlIsSet = false;
@@ -93,7 +93,7 @@ bool VintedPhoto::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -133,7 +133,7 @@ bool VintedPhoto::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("width")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setWidth;
+            int64_t refVal_setWidth;
             ok &= ModelBase::fromJson(fieldValue, refVal_setWidth);
             setWidth(refVal_setWidth);
         }
@@ -143,7 +143,7 @@ bool VintedPhoto::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("height")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setHeight;
+            int64_t refVal_setHeight;
             ok &= ModelBase::fromJson(fieldValue, refVal_setHeight);
             setHeight(refVal_setHeight);
         }
@@ -209,7 +209,7 @@ bool VintedPhoto::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -233,13 +233,13 @@ bool VintedPhoto::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("width"))))
     {
-        int32_t refVal_setWidth;
+        int64_t refVal_setWidth;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("width"))), refVal_setWidth );
         setWidth(refVal_setWidth);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("height"))))
     {
-        int32_t refVal_setHeight;
+        int64_t refVal_setHeight;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("height"))), refVal_setHeight );
         setHeight(refVal_setHeight);
     }
@@ -252,12 +252,12 @@ bool VintedPhoto::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     return ok;
 }
 
-int32_t VintedPhoto::getId() const
+int64_t VintedPhoto::getId() const
 {
     return m_Id;
 }
 
-void VintedPhoto::setId(int32_t value)
+void VintedPhoto::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -332,12 +332,12 @@ void VintedPhoto::unsetIs_main()
 {
     m_Is_mainIsSet = false;
 }
-int32_t VintedPhoto::getWidth() const
+int64_t VintedPhoto::getWidth() const
 {
     return m_Width;
 }
 
-void VintedPhoto::setWidth(int32_t value)
+void VintedPhoto::setWidth(int64_t value)
 {
     m_Width = value;
     m_WidthIsSet = true;
@@ -352,12 +352,12 @@ void VintedPhoto::unsetWidth()
 {
     m_WidthIsSet = false;
 }
-int32_t VintedPhoto::getHeight() const
+int64_t VintedPhoto::getHeight() const
 {
     return m_Height;
 }
 
-void VintedPhoto::setHeight(int32_t value)
+void VintedPhoto::setHeight(int64_t value)
 {
     m_Height = value;
     m_HeightIsSet = true;

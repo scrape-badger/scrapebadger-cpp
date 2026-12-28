@@ -24,15 +24,15 @@ GitHubPagination::GitHubPagination()
 {
     m_Has_next = false;
     m_Has_nextIsSet = false;
-    m_Page = 0;
+    m_Page = 0L;
     m_PageIsSet = false;
-    m_Next_page = 0;
+    m_Next_page = 0L;
     m_Next_pageIsSet = false;
     m_Next_page_token = utility::conversions::to_string_t("");
     m_Next_page_tokenIsSet = false;
-    m_Total = 0;
+    m_Total = 0L;
     m_TotalIsSet = false;
-    m_Page_count = 0;
+    m_Page_count = 0L;
     m_Page_countIsSet = false;
 }
 
@@ -97,7 +97,7 @@ bool GitHubPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPage;
+            int64_t refVal_setPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPage);
             setPage(refVal_setPage);
         }
@@ -107,7 +107,7 @@ bool GitHubPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("next_page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNextPage;
+            int64_t refVal_setNextPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNextPage);
             setNextPage(refVal_setNextPage);
         }
@@ -127,7 +127,7 @@ bool GitHubPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotal;
+            int64_t refVal_setTotal;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotal);
             setTotal(refVal_setTotal);
         }
@@ -137,7 +137,7 @@ bool GitHubPagination::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPageCount;
+            int64_t refVal_setPageCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPageCount);
             setPageCount(refVal_setPageCount);
         }
@@ -195,13 +195,13 @@ bool GitHubPagination::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page"))))
     {
-        int32_t refVal_setPage;
+        int64_t refVal_setPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page"))), refVal_setPage );
         setPage(refVal_setPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("next_page"))))
     {
-        int32_t refVal_setNextPage;
+        int64_t refVal_setNextPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("next_page"))), refVal_setNextPage );
         setNextPage(refVal_setNextPage);
     }
@@ -213,13 +213,13 @@ bool GitHubPagination::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total"))))
     {
-        int32_t refVal_setTotal;
+        int64_t refVal_setTotal;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total"))), refVal_setTotal );
         setTotal(refVal_setTotal);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page_count"))))
     {
-        int32_t refVal_setPageCount;
+        int64_t refVal_setPageCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page_count"))), refVal_setPageCount );
         setPageCount(refVal_setPageCount);
     }
@@ -246,12 +246,12 @@ void GitHubPagination::unsetHas_next()
 {
     m_Has_nextIsSet = false;
 }
-int32_t GitHubPagination::getPage() const
+int64_t GitHubPagination::getPage() const
 {
     return m_Page;
 }
 
-void GitHubPagination::setPage(int32_t value)
+void GitHubPagination::setPage(int64_t value)
 {
     m_Page = value;
     m_PageIsSet = true;
@@ -266,12 +266,12 @@ void GitHubPagination::unsetPage()
 {
     m_PageIsSet = false;
 }
-int32_t GitHubPagination::getNextPage() const
+int64_t GitHubPagination::getNextPage() const
 {
     return m_Next_page;
 }
 
-void GitHubPagination::setNextPage(int32_t value)
+void GitHubPagination::setNextPage(int64_t value)
 {
     m_Next_page = value;
     m_Next_pageIsSet = true;
@@ -306,12 +306,12 @@ void GitHubPagination::unsetNext_page_token()
 {
     m_Next_page_tokenIsSet = false;
 }
-int32_t GitHubPagination::getTotal() const
+int64_t GitHubPagination::getTotal() const
 {
     return m_Total;
 }
 
-void GitHubPagination::setTotal(int32_t value)
+void GitHubPagination::setTotal(int64_t value)
 {
     m_Total = value;
     m_TotalIsSet = true;
@@ -326,12 +326,12 @@ void GitHubPagination::unsetTotal()
 {
     m_TotalIsSet = false;
 }
-int32_t GitHubPagination::getPageCount() const
+int64_t GitHubPagination::getPageCount() const
 {
     return m_Page_count;
 }
 
-void GitHubPagination::setPageCount(int32_t value)
+void GitHubPagination::setPageCount(int64_t value)
 {
     m_Page_count = value;
     m_Page_countIsSet = true;

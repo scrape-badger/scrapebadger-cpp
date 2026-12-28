@@ -35,7 +35,7 @@ YahooApi::~YahooApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooImageSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooImageSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -204,7 +204,7 @@ pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooImageSearch(utility::string_
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -362,7 +362,7 @@ pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooListSupportedMarkets(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooNewsSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooNewsSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -527,7 +527,7 @@ pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooNewsSearch(utility::string_t
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -692,7 +692,7 @@ pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooSearchSuggestions(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooVideoSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooVideoSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -861,7 +861,7 @@ pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooVideoSearch(utility::string_
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooWebSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> offset, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YahooApi::yahooWebSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> offset, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

@@ -24,14 +24,17 @@ Portal_api__routers__v1_asos__SearchResponse::Portal_api__routers__v1_asos__Sear
 {
     m_Market = utility::conversions::to_string_t("");
     m_MarketIsSet = false;
+    m_SearchTerm = utility::conversions::to_string_t("");
     m_SearchTermIsSet = false;
+    m_CategoryName = utility::conversions::to_string_t("");
     m_CategoryNameIsSet = false;
-    m_Total_results = 0;
+    m_Total_results = 0L;
     m_Total_resultsIsSet = false;
-    m_Offset = 0;
+    m_Offset = 0L;
     m_OffsetIsSet = false;
-    m_Limit = 0;
+    m_Limit = 0L;
     m_LimitIsSet = false;
+    m_Next_offset = 0L;
     m_Next_offsetIsSet = false;
     m_ProductsIsSet = false;
     m_FacetsIsSet = false;
@@ -110,7 +113,7 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromJson(const web::json::val
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("searchTerm")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Searchterm> refVal_setSearchTerm;
+            utility::string_t refVal_setSearchTerm;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSearchTerm);
             setSearchTerm(refVal_setSearchTerm);
         }
@@ -120,7 +123,7 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromJson(const web::json::val
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("categoryName")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Categoryname> refVal_setCategoryName;
+            utility::string_t refVal_setCategoryName;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCategoryName);
             setCategoryName(refVal_setCategoryName);
         }
@@ -130,7 +133,7 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromJson(const web::json::val
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_results")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalResults;
+            int64_t refVal_setTotalResults;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalResults);
             setTotalResults(refVal_setTotalResults);
         }
@@ -140,7 +143,7 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromJson(const web::json::val
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("offset")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOffset;
+            int64_t refVal_setOffset;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOffset);
             setOffset(refVal_setOffset);
         }
@@ -150,7 +153,7 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromJson(const web::json::val
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("limit")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLimit;
+            int64_t refVal_setLimit;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLimit);
             setLimit(refVal_setLimit);
         }
@@ -160,7 +163,7 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromJson(const web::json::val
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("next_offset")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Next_Offset> refVal_setNextOffset;
+            int64_t refVal_setNextOffset;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNextOffset);
             setNextOffset(refVal_setNextOffset);
         }
@@ -250,37 +253,37 @@ bool Portal_api__routers__v1_asos__SearchResponse::fromMultiPart(std::shared_ptr
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("searchTerm"))))
     {
-        std::shared_ptr<Searchterm> refVal_setSearchTerm;
+        utility::string_t refVal_setSearchTerm;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("searchTerm"))), refVal_setSearchTerm );
         setSearchTerm(refVal_setSearchTerm);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("categoryName"))))
     {
-        std::shared_ptr<Categoryname> refVal_setCategoryName;
+        utility::string_t refVal_setCategoryName;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("categoryName"))), refVal_setCategoryName );
         setCategoryName(refVal_setCategoryName);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_results"))))
     {
-        int32_t refVal_setTotalResults;
+        int64_t refVal_setTotalResults;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_results"))), refVal_setTotalResults );
         setTotalResults(refVal_setTotalResults);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("offset"))))
     {
-        int32_t refVal_setOffset;
+        int64_t refVal_setOffset;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("offset"))), refVal_setOffset );
         setOffset(refVal_setOffset);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("limit"))))
     {
-        int32_t refVal_setLimit;
+        int64_t refVal_setLimit;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("limit"))), refVal_setLimit );
         setLimit(refVal_setLimit);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("next_offset"))))
     {
-        std::shared_ptr<Next_Offset> refVal_setNextOffset;
+        int64_t refVal_setNextOffset;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("next_offset"))), refVal_setNextOffset );
         setNextOffset(refVal_setNextOffset);
     }
@@ -319,12 +322,12 @@ void Portal_api__routers__v1_asos__SearchResponse::unsetMarket()
 {
     m_MarketIsSet = false;
 }
-std::shared_ptr<Searchterm> Portal_api__routers__v1_asos__SearchResponse::getSearchTerm() const
+utility::string_t Portal_api__routers__v1_asos__SearchResponse::getSearchTerm() const
 {
     return m_SearchTerm;
 }
 
-void Portal_api__routers__v1_asos__SearchResponse::setSearchTerm(const std::shared_ptr<Searchterm>& value)
+void Portal_api__routers__v1_asos__SearchResponse::setSearchTerm(const utility::string_t& value)
 {
     m_SearchTerm = value;
     m_SearchTermIsSet = true;
@@ -339,12 +342,12 @@ void Portal_api__routers__v1_asos__SearchResponse::unsetSearchTerm()
 {
     m_SearchTermIsSet = false;
 }
-std::shared_ptr<Categoryname> Portal_api__routers__v1_asos__SearchResponse::getCategoryName() const
+utility::string_t Portal_api__routers__v1_asos__SearchResponse::getCategoryName() const
 {
     return m_CategoryName;
 }
 
-void Portal_api__routers__v1_asos__SearchResponse::setCategoryName(const std::shared_ptr<Categoryname>& value)
+void Portal_api__routers__v1_asos__SearchResponse::setCategoryName(const utility::string_t& value)
 {
     m_CategoryName = value;
     m_CategoryNameIsSet = true;
@@ -359,12 +362,12 @@ void Portal_api__routers__v1_asos__SearchResponse::unsetCategoryName()
 {
     m_CategoryNameIsSet = false;
 }
-int32_t Portal_api__routers__v1_asos__SearchResponse::getTotalResults() const
+int64_t Portal_api__routers__v1_asos__SearchResponse::getTotalResults() const
 {
     return m_Total_results;
 }
 
-void Portal_api__routers__v1_asos__SearchResponse::setTotalResults(int32_t value)
+void Portal_api__routers__v1_asos__SearchResponse::setTotalResults(int64_t value)
 {
     m_Total_results = value;
     m_Total_resultsIsSet = true;
@@ -379,12 +382,12 @@ void Portal_api__routers__v1_asos__SearchResponse::unsetTotal_results()
 {
     m_Total_resultsIsSet = false;
 }
-int32_t Portal_api__routers__v1_asos__SearchResponse::getOffset() const
+int64_t Portal_api__routers__v1_asos__SearchResponse::getOffset() const
 {
     return m_Offset;
 }
 
-void Portal_api__routers__v1_asos__SearchResponse::setOffset(int32_t value)
+void Portal_api__routers__v1_asos__SearchResponse::setOffset(int64_t value)
 {
     m_Offset = value;
     m_OffsetIsSet = true;
@@ -399,12 +402,12 @@ void Portal_api__routers__v1_asos__SearchResponse::unsetOffset()
 {
     m_OffsetIsSet = false;
 }
-int32_t Portal_api__routers__v1_asos__SearchResponse::getLimit() const
+int64_t Portal_api__routers__v1_asos__SearchResponse::getLimit() const
 {
     return m_Limit;
 }
 
-void Portal_api__routers__v1_asos__SearchResponse::setLimit(int32_t value)
+void Portal_api__routers__v1_asos__SearchResponse::setLimit(int64_t value)
 {
     m_Limit = value;
     m_LimitIsSet = true;
@@ -419,12 +422,12 @@ void Portal_api__routers__v1_asos__SearchResponse::unsetLimit()
 {
     m_LimitIsSet = false;
 }
-std::shared_ptr<Next_Offset> Portal_api__routers__v1_asos__SearchResponse::getNextOffset() const
+int64_t Portal_api__routers__v1_asos__SearchResponse::getNextOffset() const
 {
     return m_Next_offset;
 }
 
-void Portal_api__routers__v1_asos__SearchResponse::setNextOffset(const std::shared_ptr<Next_Offset>& value)
+void Portal_api__routers__v1_asos__SearchResponse::setNextOffset(int64_t value)
 {
     m_Next_offset = value;
     m_Next_offsetIsSet = true;

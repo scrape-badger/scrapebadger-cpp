@@ -86,11 +86,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBytes() const;
+    int64_t getBytes() const;
     bool bytesIsSet() const;
     void unsetBytes();
 
-    void setBytes(int32_t value);
+    void setBytes(int64_t value);
 
 
 protected:
@@ -100,7 +100,7 @@ protected:
     bool m_PercentageIsSet;
     utility::string_t m_Color;
     bool m_ColorIsSet;
-    int32_t m_Bytes;
+    int64_t m_Bytes;
     bool m_BytesIsSet;
 };
 

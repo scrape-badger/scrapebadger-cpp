@@ -28,7 +28,7 @@ GitHubRepositoryReference::GitHubRepositoryReference()
     m_Full_nameIsSet = false;
     m_Link = utility::conversions::to_string_t("");
     m_LinkIsSet = false;
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_OwnerIsSet = false;
     m_Description = utility::conversions::to_string_t("");
@@ -128,7 +128,7 @@ bool GitHubRepositoryReference::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -246,7 +246,7 @@ bool GitHubRepositoryReference::fromMultiPart(std::shared_ptr<MultipartFormData>
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -337,12 +337,12 @@ void GitHubRepositoryReference::unsetLink()
 {
     m_LinkIsSet = false;
 }
-int32_t GitHubRepositoryReference::getId() const
+int64_t GitHubRepositoryReference::getId() const
 {
     return m_Id;
 }
 
-void GitHubRepositoryReference::setId(int32_t value)
+void GitHubRepositoryReference::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;

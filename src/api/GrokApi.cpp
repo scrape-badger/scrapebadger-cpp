@@ -35,7 +35,7 @@ GrokApi::~GrokApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestion(utility::string_t prompt, boost::optional<utility::string_t> conversationId, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> webSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestion(utility::string_t prompt, boost::optional<utility::string_t> conversationId, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> webSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -208,7 +208,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestion(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -366,7 +366,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokAskGrokAQuestionPost(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokGetAGrokConversation(utility::string_t conversationId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokGetAGrokConversation(utility::string_t conversationId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -785,7 +785,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokGrokScraperHealthCheckHead() c
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokListGrokAssistantModes(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokListGrokAssistantModes(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -943,7 +943,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokListGrokAssistantModes(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrok(utility::string_t prompt, utility::string_t brand, boost::optional<std::vector<utility::string_t>> competitors, boost::optional<utility::string_t> brandDomain, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> webSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrok(utility::string_t prompt, utility::string_t brand, boost::optional<std::vector<utility::string_t>> competitors, boost::optional<utility::string_t> brandDomain, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> webSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1123,7 +1123,7 @@ pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrok(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrokPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GrokApi::grokMeasureBrandVisibilityInGrokPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

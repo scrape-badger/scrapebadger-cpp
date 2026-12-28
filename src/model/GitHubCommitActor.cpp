@@ -32,7 +32,7 @@ GitHubCommitActor::GitHubCommitActor()
     m_LinkIsSet = false;
     m_Avatar_url = utility::conversions::to_string_t("");
     m_Avatar_urlIsSet = false;
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Is_github = false;
     m_Is_githubIsSet = false;
@@ -143,7 +143,7 @@ bool GitHubCommitActor::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -239,7 +239,7 @@ bool GitHubCommitActor::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -352,12 +352,12 @@ void GitHubCommitActor::unsetAvatar_url()
 {
     m_Avatar_urlIsSet = false;
 }
-int32_t GitHubCommitActor::getId() const
+int64_t GitHubCommitActor::getId() const
 {
     return m_Id;
 }
 
-void GitHubCommitActor::setId(int32_t value)
+void GitHubCommitActor::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;

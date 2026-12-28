@@ -28,13 +28,13 @@ AllegroFeature::AllegroFeature()
     m_LabelIsSet = false;
     m_Sentiment = utility::conversions::to_string_t("");
     m_SentimentIsSet = false;
-    m_Mentions = 0;
+    m_Mentions = 0L;
     m_MentionsIsSet = false;
-    m_Positive = 0;
+    m_Positive = 0L;
     m_PositiveIsSet = false;
-    m_Negative = 0;
+    m_Negative = 0L;
     m_NegativeIsSet = false;
-    m_Neutral = 0;
+    m_Neutral = 0L;
     m_NeutralIsSet = false;
 }
 
@@ -123,7 +123,7 @@ bool AllegroFeature::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("mentions")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setMentions;
+            int64_t refVal_setMentions;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMentions);
             setMentions(refVal_setMentions);
         }
@@ -133,7 +133,7 @@ bool AllegroFeature::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("positive")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPositive;
+            int64_t refVal_setPositive;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPositive);
             setPositive(refVal_setPositive);
         }
@@ -143,7 +143,7 @@ bool AllegroFeature::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("negative")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNegative;
+            int64_t refVal_setNegative;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNegative);
             setNegative(refVal_setNegative);
         }
@@ -153,7 +153,7 @@ bool AllegroFeature::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("neutral")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNeutral;
+            int64_t refVal_setNeutral;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNeutral);
             setNeutral(refVal_setNeutral);
         }
@@ -227,25 +227,25 @@ bool AllegroFeature::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("mentions"))))
     {
-        int32_t refVal_setMentions;
+        int64_t refVal_setMentions;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("mentions"))), refVal_setMentions );
         setMentions(refVal_setMentions);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("positive"))))
     {
-        int32_t refVal_setPositive;
+        int64_t refVal_setPositive;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("positive"))), refVal_setPositive );
         setPositive(refVal_setPositive);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("negative"))))
     {
-        int32_t refVal_setNegative;
+        int64_t refVal_setNegative;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("negative"))), refVal_setNegative );
         setNegative(refVal_setNegative);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("neutral"))))
     {
-        int32_t refVal_setNeutral;
+        int64_t refVal_setNeutral;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("neutral"))), refVal_setNeutral );
         setNeutral(refVal_setNeutral);
     }
@@ -312,12 +312,12 @@ void AllegroFeature::unsetSentiment()
 {
     m_SentimentIsSet = false;
 }
-int32_t AllegroFeature::getMentions() const
+int64_t AllegroFeature::getMentions() const
 {
     return m_Mentions;
 }
 
-void AllegroFeature::setMentions(int32_t value)
+void AllegroFeature::setMentions(int64_t value)
 {
     m_Mentions = value;
     m_MentionsIsSet = true;
@@ -332,12 +332,12 @@ void AllegroFeature::unsetMentions()
 {
     m_MentionsIsSet = false;
 }
-int32_t AllegroFeature::getPositive() const
+int64_t AllegroFeature::getPositive() const
 {
     return m_Positive;
 }
 
-void AllegroFeature::setPositive(int32_t value)
+void AllegroFeature::setPositive(int64_t value)
 {
     m_Positive = value;
     m_PositiveIsSet = true;
@@ -352,12 +352,12 @@ void AllegroFeature::unsetPositive()
 {
     m_PositiveIsSet = false;
 }
-int32_t AllegroFeature::getNegative() const
+int64_t AllegroFeature::getNegative() const
 {
     return m_Negative;
 }
 
-void AllegroFeature::setNegative(int32_t value)
+void AllegroFeature::setNegative(int64_t value)
 {
     m_Negative = value;
     m_NegativeIsSet = true;
@@ -372,12 +372,12 @@ void AllegroFeature::unsetNegative()
 {
     m_NegativeIsSet = false;
 }
-int32_t AllegroFeature::getNeutral() const
+int64_t AllegroFeature::getNeutral() const
 {
     return m_Neutral;
 }
 
-void AllegroFeature::setNeutral(int32_t value)
+void AllegroFeature::setNeutral(int64_t value)
 {
     m_Neutral = value;
     m_NeutralIsSet = true;

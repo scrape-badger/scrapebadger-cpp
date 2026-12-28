@@ -86,11 +86,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLatencyMs() const;
+    int64_t getLatencyMs() const;
     bool latencyMsIsSet() const;
     void unsetLatency_ms();
 
-    void setLatencyMs(int32_t value);
+    void setLatencyMs(int64_t value);
 
 
 protected:
@@ -100,7 +100,7 @@ protected:
     bool m_Source_urlIsSet;
     std::map<utility::string_t, std::shared_ptr<AnyType>> m_Filters;
     bool m_FiltersIsSet;
-    int32_t m_Latency_ms;
+    int64_t m_Latency_ms;
     bool m_Latency_msIsSet;
 };
 

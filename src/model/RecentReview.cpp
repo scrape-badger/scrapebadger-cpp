@@ -24,7 +24,7 @@ RecentReview::RecentReview()
 {
     m_Id = utility::conversions::to_string_t("");
     m_IdIsSet = false;
-    m_Rating = 0;
+    m_Rating = 0L;
     m_RatingIsSet = false;
     m_Text = utility::conversions::to_string_t("");
     m_TextIsSet = false;
@@ -91,7 +91,7 @@ bool RecentReview::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRating;
+            int64_t refVal_setRating;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRating);
             setRating(refVal_setRating);
         }
@@ -175,7 +175,7 @@ bool RecentReview::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating"))))
     {
-        int32_t refVal_setRating;
+        int64_t refVal_setRating;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating"))), refVal_setRating );
         setRating(refVal_setRating);
     }
@@ -220,12 +220,12 @@ void RecentReview::unsetId()
 {
     m_IdIsSet = false;
 }
-int32_t RecentReview::getRating() const
+int64_t RecentReview::getRating() const
 {
     return m_Rating;
 }
 
-void RecentReview::setRating(int32_t value)
+void RecentReview::setRating(int64_t value)
 {
     m_Rating = value;
     m_RatingIsSet = true;

@@ -22,7 +22,7 @@ namespace model {
 
 GitHubRepository::GitHubRepository()
 {
-    m_Position = 0;
+    m_Position = 0L;
     m_PositionIsSet = false;
     m_Name = utility::conversions::to_string_t("");
     m_NameIsSet = false;
@@ -31,7 +31,7 @@ GitHubRepository::GitHubRepository()
     m_OwnerIsSet = false;
     m_Link = utility::conversions::to_string_t("");
     m_LinkIsSet = false;
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Description = utility::conversions::to_string_t("");
     m_DescriptionIsSet = false;
@@ -39,13 +39,13 @@ GitHubRepository::GitHubRepository()
     m_LanguageIsSet = false;
     m_Language_color = utility::conversions::to_string_t("");
     m_Language_colorIsSet = false;
-    m_Stars = 0;
+    m_Stars = 0L;
     m_StarsIsSet = false;
-    m_Forks = 0;
+    m_Forks = 0L;
     m_ForksIsSet = false;
-    m_Issues = 0;
+    m_Issues = 0L;
     m_IssuesIsSet = false;
-    m_Pull_requests = 0;
+    m_Pull_requests = 0L;
     m_Pull_requestsIsSet = false;
     m_Stars_approximate = false;
     m_Stars_approximateIsSet = false;
@@ -63,7 +63,7 @@ GitHubRepository::GitHubRepository()
     m_LicenseIsSet = false;
     m_TopicsIsSet = false;
     m_ParticipationIsSet = false;
-    m_Updated_at = utility::conversions::to_string_t("");
+    m_Updated_at = utility::datetime();
     m_Updated_atIsSet = false;
     m_Updated_utc = 0.0;
     m_Updated_utcIsSet = false;
@@ -192,7 +192,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("position")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPosition;
+            int64_t refVal_setPosition;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPosition);
             setPosition(refVal_setPosition);
         }
@@ -242,7 +242,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -282,7 +282,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("stars")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStars;
+            int64_t refVal_setStars;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStars);
             setStars(refVal_setStars);
         }
@@ -292,7 +292,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("forks")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setForks;
+            int64_t refVal_setForks;
             ok &= ModelBase::fromJson(fieldValue, refVal_setForks);
             setForks(refVal_setForks);
         }
@@ -302,7 +302,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("issues")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setIssues;
+            int64_t refVal_setIssues;
             ok &= ModelBase::fromJson(fieldValue, refVal_setIssues);
             setIssues(refVal_setIssues);
         }
@@ -312,7 +312,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("pull_requests")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPullRequests;
+            int64_t refVal_setPullRequests;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPullRequests);
             setPullRequests(refVal_setPullRequests);
         }
@@ -402,7 +402,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("participation")));
         if(!fieldValue.is_null())
         {
-            std::vector<int32_t> refVal_setParticipation;
+            std::vector<int64_t> refVal_setParticipation;
             ok &= ModelBase::fromJson(fieldValue, refVal_setParticipation);
             setParticipation(refVal_setParticipation);
         }
@@ -412,7 +412,7 @@ bool GitHubRepository::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("updated_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setUpdatedAt;
+            utility::datetime refVal_setUpdatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUpdatedAt);
             setUpdatedAt(refVal_setUpdatedAt);
         }
@@ -546,7 +546,7 @@ bool GitHubRepository::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("position"))))
     {
-        int32_t refVal_setPosition;
+        int64_t refVal_setPosition;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("position"))), refVal_setPosition );
         setPosition(refVal_setPosition);
     }
@@ -576,7 +576,7 @@ bool GitHubRepository::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -600,25 +600,25 @@ bool GitHubRepository::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("stars"))))
     {
-        int32_t refVal_setStars;
+        int64_t refVal_setStars;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("stars"))), refVal_setStars );
         setStars(refVal_setStars);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("forks"))))
     {
-        int32_t refVal_setForks;
+        int64_t refVal_setForks;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("forks"))), refVal_setForks );
         setForks(refVal_setForks);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("issues"))))
     {
-        int32_t refVal_setIssues;
+        int64_t refVal_setIssues;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("issues"))), refVal_setIssues );
         setIssues(refVal_setIssues);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("pull_requests"))))
     {
-        int32_t refVal_setPullRequests;
+        int64_t refVal_setPullRequests;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("pull_requests"))), refVal_setPullRequests );
         setPullRequests(refVal_setPullRequests);
     }
@@ -672,13 +672,13 @@ bool GitHubRepository::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("participation"))))
     {
-        std::vector<int32_t> refVal_setParticipation;
+        std::vector<int64_t> refVal_setParticipation;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("participation"))), refVal_setParticipation );
         setParticipation(refVal_setParticipation);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("updated_at"))))
     {
-        utility::string_t refVal_setUpdatedAt;
+        utility::datetime refVal_setUpdatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("updated_at"))), refVal_setUpdatedAt );
         setUpdatedAt(refVal_setUpdatedAt);
     }
@@ -691,12 +691,12 @@ bool GitHubRepository::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     return ok;
 }
 
-int32_t GitHubRepository::getPosition() const
+int64_t GitHubRepository::getPosition() const
 {
     return m_Position;
 }
 
-void GitHubRepository::setPosition(int32_t value)
+void GitHubRepository::setPosition(int64_t value)
 {
     m_Position = value;
     m_PositionIsSet = true;
@@ -791,12 +791,12 @@ void GitHubRepository::unsetLink()
 {
     m_LinkIsSet = false;
 }
-int32_t GitHubRepository::getId() const
+int64_t GitHubRepository::getId() const
 {
     return m_Id;
 }
 
-void GitHubRepository::setId(int32_t value)
+void GitHubRepository::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -871,12 +871,12 @@ void GitHubRepository::unsetLanguage_color()
 {
     m_Language_colorIsSet = false;
 }
-int32_t GitHubRepository::getStars() const
+int64_t GitHubRepository::getStars() const
 {
     return m_Stars;
 }
 
-void GitHubRepository::setStars(int32_t value)
+void GitHubRepository::setStars(int64_t value)
 {
     m_Stars = value;
     m_StarsIsSet = true;
@@ -891,12 +891,12 @@ void GitHubRepository::unsetStars()
 {
     m_StarsIsSet = false;
 }
-int32_t GitHubRepository::getForks() const
+int64_t GitHubRepository::getForks() const
 {
     return m_Forks;
 }
 
-void GitHubRepository::setForks(int32_t value)
+void GitHubRepository::setForks(int64_t value)
 {
     m_Forks = value;
     m_ForksIsSet = true;
@@ -911,12 +911,12 @@ void GitHubRepository::unsetForks()
 {
     m_ForksIsSet = false;
 }
-int32_t GitHubRepository::getIssues() const
+int64_t GitHubRepository::getIssues() const
 {
     return m_Issues;
 }
 
-void GitHubRepository::setIssues(int32_t value)
+void GitHubRepository::setIssues(int64_t value)
 {
     m_Issues = value;
     m_IssuesIsSet = true;
@@ -931,12 +931,12 @@ void GitHubRepository::unsetIssues()
 {
     m_IssuesIsSet = false;
 }
-int32_t GitHubRepository::getPullRequests() const
+int64_t GitHubRepository::getPullRequests() const
 {
     return m_Pull_requests;
 }
 
-void GitHubRepository::setPullRequests(int32_t value)
+void GitHubRepository::setPullRequests(int64_t value)
 {
     m_Pull_requests = value;
     m_Pull_requestsIsSet = true;
@@ -1111,12 +1111,12 @@ void GitHubRepository::unsetTopics()
 {
     m_TopicsIsSet = false;
 }
-std::vector<int32_t>& GitHubRepository::getParticipation()
+std::vector<int64_t>& GitHubRepository::getParticipation()
 {
     return m_Participation;
 }
 
-void GitHubRepository::setParticipation(std::vector<int32_t> value)
+void GitHubRepository::setParticipation(std::vector<int64_t> value)
 {
     m_Participation = value;
     m_ParticipationIsSet = true;
@@ -1131,12 +1131,12 @@ void GitHubRepository::unsetParticipation()
 {
     m_ParticipationIsSet = false;
 }
-utility::string_t GitHubRepository::getUpdatedAt() const
+utility::datetime GitHubRepository::getUpdatedAt() const
 {
     return m_Updated_at;
 }
 
-void GitHubRepository::setUpdatedAt(const utility::string_t& value)
+void GitHubRepository::setUpdatedAt(const utility::datetime& value)
 {
     m_Updated_at = value;
     m_Updated_atIsSet = true;

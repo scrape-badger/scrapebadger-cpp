@@ -35,7 +35,7 @@ WalmartApi::~WalmartApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartBrowseACategory(utility::string_t path, boost::optional<int32_t> page, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> facet, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartBrowseACategory(utility::string_t path, boost::optional<int64_t> page, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> facet, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -212,7 +212,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartBrowseACategory(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartDealsRollbacksAndClearance(boost::optional<int32_t> page, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartDealsRollbacksAndClearance(boost::optional<int64_t> page, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -382,7 +382,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartDealsRollbacksAndClearan
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetASellerSCatalogue(utility::string_t sellerId, utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetASellerSCatalogue(utility::string_t sellerId, utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -552,7 +552,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetASellerSCatalogue(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetProductDetail(utility::string_t itemId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetProductDetail(utility::string_t itemId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -711,7 +711,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetProductDetail(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetProductReviews(utility::string_t itemId, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetProductReviews(utility::string_t itemId, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -878,7 +878,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetProductReviews(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetSellerProfile(utility::string_t sellerId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetSellerProfile(utility::string_t sellerId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1037,7 +1037,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetSellerProfile(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetStoreNearbyStores(utility::string_t storeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetStoreNearbyStores(utility::string_t storeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1196,7 +1196,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartGetStoreNearbyStores(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1354,7 +1354,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartListSupportedMarkets(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartSearchProducts(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> facet, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartSearchProducts(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> facet, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1535,7 +1535,7 @@ pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartSearchProducts(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WalmartApi::walmartSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

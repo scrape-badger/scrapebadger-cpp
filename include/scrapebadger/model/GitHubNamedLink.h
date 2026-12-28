@@ -75,13 +75,13 @@ public:
     void setLink(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Star lists only: how many repositories the list holds.
     /// </summary>
-    int32_t getRepositoryCount() const;
+    int64_t getRepositoryCount() const;
     bool repositoryCountIsSet() const;
     void unsetRepository_count();
 
-    void setRepositoryCount(int32_t value);
+    void setRepositoryCount(int64_t value);
 
 
 protected:
@@ -89,7 +89,7 @@ protected:
     bool m_NameIsSet;
     utility::string_t m_Link;
     bool m_LinkIsSet;
-    int32_t m_Repository_count;
+    int64_t m_Repository_count;
     bool m_Repository_countIsSet;
 };
 

@@ -59,11 +59,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLevel() const;
+    int64_t getLevel() const;
     bool levelIsSet() const;
     void unsetLevel();
 
-    void setLevel(int32_t value);
+    void setLevel(int64_t value);
 
     /// <summary>
     /// 
@@ -85,7 +85,7 @@ public:
 
 
 protected:
-    int32_t m_Level;
+    int64_t m_Level;
     bool m_LevelIsSet;
     utility::string_t m_Text;
     bool m_TextIsSet;

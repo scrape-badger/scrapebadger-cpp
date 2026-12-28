@@ -78,11 +78,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRetryAfterSeconds() const;
+    int64_t getRetryAfterSeconds() const;
     bool retryAfterSecondsIsSet() const;
     void unsetRetry_after_seconds();
 
-    void setRetryAfterSeconds(int32_t value);
+    void setRetryAfterSeconds(int64_t value);
 
     /// <summary>
     /// 
@@ -117,7 +117,7 @@ protected:
     bool m_Request_idIsSet;
     utility::string_t m_Status;
     bool m_StatusIsSet;
-    int32_t m_Retry_after_seconds;
+    int64_t m_Retry_after_seconds;
     bool m_Retry_after_secondsIsSet;
     std::shared_ptr<AsyncAccepted_next_action> m_Next_action;
     bool m_Next_actionIsSet;

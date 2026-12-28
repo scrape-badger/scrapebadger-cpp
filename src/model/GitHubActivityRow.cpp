@@ -24,7 +24,7 @@ GitHubActivityRow::GitHubActivityRow()
 {
     m_Text = utility::conversions::to_string_t("");
     m_TextIsSet = false;
-    m_Count = 0;
+    m_Count = 0L;
     m_CountIsSet = false;
     m_Title = utility::conversions::to_string_t("");
     m_TitleIsSet = false;
@@ -35,7 +35,7 @@ GitHubActivityRow::GitHubActivityRow()
     m_Repository_link = utility::conversions::to_string_t("");
     m_Repository_linkIsSet = false;
     m_LinksIsSet = false;
-    m_Created_at = utility::conversions::to_string_t("");
+    m_Created_at = utility::datetime();
     m_Created_atIsSet = false;
     m_Created_utc = 0.0;
     m_Created_utcIsSet = false;
@@ -114,7 +114,7 @@ bool GitHubActivityRow::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCount;
+            int64_t refVal_setCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCount);
             setCount(refVal_setCount);
         }
@@ -174,7 +174,7 @@ bool GitHubActivityRow::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("created_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setCreatedAt;
+            utility::datetime refVal_setCreatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCreatedAt);
             setCreatedAt(refVal_setCreatedAt);
         }
@@ -254,7 +254,7 @@ bool GitHubActivityRow::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("count"))))
     {
-        int32_t refVal_setCount;
+        int64_t refVal_setCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("count"))), refVal_setCount );
         setCount(refVal_setCount);
     }
@@ -290,7 +290,7 @@ bool GitHubActivityRow::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("created_at"))))
     {
-        utility::string_t refVal_setCreatedAt;
+        utility::datetime refVal_setCreatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("created_at"))), refVal_setCreatedAt );
         setCreatedAt(refVal_setCreatedAt);
     }
@@ -323,12 +323,12 @@ void GitHubActivityRow::unsetText()
 {
     m_TextIsSet = false;
 }
-int32_t GitHubActivityRow::getCount() const
+int64_t GitHubActivityRow::getCount() const
 {
     return m_Count;
 }
 
-void GitHubActivityRow::setCount(int32_t value)
+void GitHubActivityRow::setCount(int64_t value)
 {
     m_Count = value;
     m_CountIsSet = true;
@@ -443,12 +443,12 @@ void GitHubActivityRow::unsetLinks()
 {
     m_LinksIsSet = false;
 }
-utility::string_t GitHubActivityRow::getCreatedAt() const
+utility::datetime GitHubActivityRow::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void GitHubActivityRow::setCreatedAt(const utility::string_t& value)
+void GitHubActivityRow::setCreatedAt(const utility::datetime& value)
 {
     m_Created_at = value;
     m_Created_atIsSet = true;

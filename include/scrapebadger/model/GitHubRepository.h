@@ -61,11 +61,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPosition() const;
+    int64_t getPosition() const;
     bool positionIsSet() const;
     void unsetPosition();
 
-    void setPosition(int32_t value);
+    void setPosition(int64_t value);
 
     /// <summary>
     /// 
@@ -106,11 +106,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -142,38 +142,38 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getStars() const;
+    int64_t getStars() const;
     bool starsIsSet() const;
     void unsetStars();
 
-    void setStars(int32_t value);
+    void setStars(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getForks() const;
+    int64_t getForks() const;
     bool forksIsSet() const;
     void unsetForks();
 
-    void setForks(int32_t value);
+    void setForks(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getIssues() const;
+    int64_t getIssues() const;
     bool issuesIsSet() const;
     void unsetIssues();
 
-    void setIssues(int32_t value);
+    void setIssues(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPullRequests() const;
+    int64_t getPullRequests() const;
     bool pullRequestsIsSet() const;
     void unsetPull_requests();
 
-    void setPullRequests(int32_t value);
+    void setPullRequests(int64_t value);
 
     /// <summary>
     /// 
@@ -250,20 +250,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<int32_t>& getParticipation();
+    std::vector<int64_t>& getParticipation();
     bool participationIsSet() const;
     void unsetParticipation();
 
-    void setParticipation(std::vector<int32_t> value);
+    void setParticipation(std::vector<int64_t> value);
 
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getUpdatedAt() const;
+    utility::datetime getUpdatedAt() const;
     bool updatedAtIsSet() const;
     void unsetUpdated_at();
 
-    void setUpdatedAt(const utility::string_t& value);
+    void setUpdatedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -276,7 +276,7 @@ public:
 
 
 protected:
-    int32_t m_Position;
+    int64_t m_Position;
     bool m_PositionIsSet;
     utility::string_t m_Name;
     bool m_NameIsSet;
@@ -286,7 +286,7 @@ protected:
     bool m_OwnerIsSet;
     utility::string_t m_Link;
     bool m_LinkIsSet;
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Description;
     bool m_DescriptionIsSet;
@@ -294,13 +294,13 @@ protected:
     bool m_LanguageIsSet;
     utility::string_t m_Language_color;
     bool m_Language_colorIsSet;
-    int32_t m_Stars;
+    int64_t m_Stars;
     bool m_StarsIsSet;
-    int32_t m_Forks;
+    int64_t m_Forks;
     bool m_ForksIsSet;
-    int32_t m_Issues;
+    int64_t m_Issues;
     bool m_IssuesIsSet;
-    int32_t m_Pull_requests;
+    int64_t m_Pull_requests;
     bool m_Pull_requestsIsSet;
     bool m_Stars_approximate;
     bool m_Stars_approximateIsSet;
@@ -318,9 +318,9 @@ protected:
     bool m_LicenseIsSet;
     std::vector<utility::string_t> m_Topics;
     bool m_TopicsIsSet;
-    std::vector<int32_t> m_Participation;
+    std::vector<int64_t> m_Participation;
     bool m_ParticipationIsSet;
-    utility::string_t m_Updated_at;
+    utility::datetime m_Updated_at;
     bool m_Updated_atIsSet;
     double m_Updated_utc;
     bool m_Updated_utcIsSet;

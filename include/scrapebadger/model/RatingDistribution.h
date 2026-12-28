@@ -58,59 +58,59 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getOne() const;
+    int64_t getOne() const;
     bool oneIsSet() const;
     void unsetOne();
 
-    void setOne(int32_t value);
+    void setOne(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTwo() const;
+    int64_t getTwo() const;
     bool twoIsSet() const;
     void unsetTwo();
 
-    void setTwo(int32_t value);
+    void setTwo(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getThree() const;
+    int64_t getThree() const;
     bool threeIsSet() const;
     void unsetThree();
 
-    void setThree(int32_t value);
+    void setThree(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFour() const;
+    int64_t getFour() const;
     bool fourIsSet() const;
     void unsetFour();
 
-    void setFour(int32_t value);
+    void setFour(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFive() const;
+    int64_t getFive() const;
     bool fiveIsSet() const;
     void unsetFive();
 
-    void setFive(int32_t value);
+    void setFive(int64_t value);
 
 
 protected:
-    int32_t m_One;
+    int64_t m_One;
     bool m_OneIsSet;
-    int32_t m_Two;
+    int64_t m_Two;
     bool m_TwoIsSet;
-    int32_t m_Three;
+    int64_t m_Three;
     bool m_ThreeIsSet;
-    int32_t m_Four;
+    int64_t m_Four;
     bool m_FourIsSet;
-    int32_t m_Five;
+    int64_t m_Five;
     bool m_FiveIsSet;
 };
 

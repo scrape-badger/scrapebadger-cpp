@@ -21,7 +21,6 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/model/ExtractRequest_extract_rules_value.h"
 #include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
 #include <map>
@@ -31,7 +30,6 @@ namespace openapitools {
 namespace client {
 namespace model {
 
-class ExtractRequest_extract_rules_value;
 
 
 /// <summary>
@@ -68,7 +66,7 @@ public:
     void setUrl(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// CSS selector to wait for before capturing (browser render).
     /// </summary>
     utility::string_t getWaitFor() const;
     bool waitForIsSet() const;
@@ -77,7 +75,7 @@ public:
     void setWaitFor(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Proxy exit country (ISO code).
     /// </summary>
     utility::string_t getCountry() const;
     bool countryIsSet() const;
@@ -95,16 +93,16 @@ public:
     void setProxyTier(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Field -&gt; CSS/XPath selector, e.g. {\&quot;title\&quot;: \&quot;h1\&quot;, \&quot;links\&quot;: {\&quot;selector\&quot;: \&quot;a::attr(href)\&quot;, \&quot;all\&quot;: true}}. A selector starting with \&quot;/\&quot; or \&quot;(\&quot; is XPath.
     /// </summary>
-    std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>>& getExtractRules();
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getExtractRules();
     bool extractRulesIsSet() const;
     void unsetExtract_rules();
 
-    void setExtractRules(const std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>>& value);
+    void setExtractRules(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
-    /// 
+    /// Field -&gt; description for the AI, e.g. {\&quot;price\&quot;: \&quot;product price\&quot;}.
     /// </summary>
     std::map<utility::string_t, utility::string_t>& getAiExtractRules();
     bool aiExtractRulesIsSet() const;
@@ -113,7 +111,7 @@ public:
     void setAiExtractRules(const std::map<utility::string_t, utility::string_t>& value);
 
     /// <summary>
-    /// 
+    /// Freeform question about the page.
     /// </summary>
     utility::string_t getAiQuery() const;
     bool aiQueryIsSet() const;
@@ -140,7 +138,7 @@ protected:
     bool m_CountryIsSet;
     utility::string_t m_Proxy_tier;
     bool m_Proxy_tierIsSet;
-    std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>> m_Extract_rules;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Extract_rules;
     bool m_Extract_rulesIsSet;
     std::map<utility::string_t, utility::string_t> m_Ai_extract_rules;
     bool m_Ai_extract_rulesIsSet;

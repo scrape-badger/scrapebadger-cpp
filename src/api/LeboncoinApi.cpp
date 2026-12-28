@@ -35,7 +35,7 @@ LeboncoinApi::~LeboncoinApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetASellerSAds(utility::string_t userId, boost::optional<int32_t> page, boost::optional<int32_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetASellerSAds(utility::string_t userId, boost::optional<int64_t> page, boost::optional<int64_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -202,7 +202,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetASellerSAds(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetAdDetail(int32_t listId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetAdDetail(int64_t listId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -361,7 +361,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetAdDetail(int32_t 
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetSellerProfile(utility::string_t userId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetSellerProfile(utility::string_t userId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -520,7 +520,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetSellerProfile(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetSimilarAds(int32_t listId, boost::optional<int32_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinGetSimilarAds(int64_t listId, boost::optional<int64_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -943,7 +943,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinLeboncoinScraperHeal
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListCategories(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListCategories(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1101,7 +1101,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListCategories(boost
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListDepartments(boost::optional<utility::string_t> regionId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListDepartments(boost::optional<utility::string_t> regionId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1263,7 +1263,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListDepartments(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1421,7 +1421,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListMarkets(boost::o
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1579,7 +1579,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinListRegions(boost::o
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinLocationAutocomplete(utility::string_t q, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinLocationAutocomplete(utility::string_t q, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1740,7 +1740,7 @@ pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinLocationAutocomplete
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinSearchLeboncoinAds(boost::optional<utility::string_t> text, boost::optional<utility::string_t> category, boost::optional<utility::string_t> regionId, boost::optional<utility::string_t> departmentId, boost::optional<utility::string_t> city, boost::optional<utility::string_t> zipcode, boost::optional<int32_t> priceMin, boost::optional<int32_t> priceMax, boost::optional<utility::string_t> ownerType, boost::optional<utility::string_t> adType, boost::optional<utility::string_t> sort, boost::optional<int32_t> page, boost::optional<int32_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LeboncoinApi::leboncoinSearchLeboncoinAds(boost::optional<utility::string_t> text, boost::optional<utility::string_t> category, boost::optional<utility::string_t> regionId, boost::optional<utility::string_t> departmentId, boost::optional<utility::string_t> city, boost::optional<utility::string_t> zipcode, boost::optional<int64_t> priceMin, boost::optional<int64_t> priceMax, boost::optional<utility::string_t> ownerType, boost::optional<utility::string_t> adType, boost::optional<utility::string_t> sort, boost::optional<int64_t> page, boost::optional<int64_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

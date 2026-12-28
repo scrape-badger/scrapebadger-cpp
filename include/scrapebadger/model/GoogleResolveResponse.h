@@ -65,19 +65,19 @@ public:
     void setResults(const std::vector<std::shared_ptr<GoogleResolveRow>>& value);
 
     /// <summary>
-    /// 
+    /// The smallest &#x60;retry_after_seconds&#x60; among the rows that are not ready. Null when every row is resolved or failed.
     /// </summary>
-    int32_t getRetryAfterSeconds() const;
+    int64_t getRetryAfterSeconds() const;
     bool retryAfterSecondsIsSet() const;
     void unsetRetry_after_seconds();
 
-    void setRetryAfterSeconds(int32_t value);
+    void setRetryAfterSeconds(int64_t value);
 
 
 protected:
     std::vector<std::shared_ptr<GoogleResolveRow>> m_Results;
     bool m_ResultsIsSet;
-    int32_t m_Retry_after_seconds;
+    int64_t m_Retry_after_seconds;
     bool m_Retry_after_secondsIsSet;
 };
 

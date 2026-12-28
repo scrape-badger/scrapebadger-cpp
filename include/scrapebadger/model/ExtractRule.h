@@ -21,9 +21,7 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
-#include <map>
 
 namespace org {
 namespace openapitools {
@@ -66,7 +64,7 @@ public:
     void setSelector(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Selector language; inferred from the selector when unset.
     /// </summary>
     utility::string_t getType() const;
     bool typeIsSet() const;

@@ -88,7 +88,7 @@ bool BatchItem::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("query")));
         if(!fieldValue.is_null())
         {
-            std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>> refVal_setQuery;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setQuery;
             ok &= ModelBase::fromJson(fieldValue, refVal_setQuery);
             setQuery(refVal_setQuery);
         }
@@ -140,7 +140,7 @@ bool BatchItem::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, cons
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("query"))))
     {
-        std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>> refVal_setQuery;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setQuery;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("query"))), refVal_setQuery );
         setQuery(refVal_setQuery);
     }
@@ -187,12 +187,12 @@ void BatchItem::unsetPath()
 {
     m_PathIsSet = false;
 }
-std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>>& BatchItem::getQuery()
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BatchItem::getQuery()
 {
     return m_Query;
 }
 
-void BatchItem::setQuery(const std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>>& value)
+void BatchItem::setQuery(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Query = value;
     m_QueryIsSet = true;

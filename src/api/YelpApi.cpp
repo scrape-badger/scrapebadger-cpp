@@ -35,7 +35,7 @@ YelpApi::~YelpApi()
 {
 }
 
-pplx::task<std::shared_ptr<YelpMarketsResponse>> YelpApi::yelpListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<YelpMarketsResponse>> YelpApi::yelpListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -193,7 +193,7 @@ pplx::task<std::shared_ptr<YelpMarketsResponse>> YelpApi::yelpListMarkets(boost:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<YelpSearchResponse>> YelpApi::yelpSearchBusinesses(utility::string_t location, boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> category, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> price, boost::optional<utility::string_t> features, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<YelpSearchResponse>> YelpApi::yelpSearchBusinesses(utility::string_t location, boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> category, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> price, boost::optional<utility::string_t> features, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

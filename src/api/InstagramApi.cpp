@@ -35,7 +35,7 @@ InstagramApi::~InstagramApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramAboutThisAccount(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramAboutThisAccount(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -194,7 +194,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramAboutThisAccount(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramBlendedTopSearch(utility::string_t query, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramBlendedTopSearch(utility::string_t query, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -359,7 +359,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramBlendedTopSearch(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetActiveStories(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetActiveStories(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -518,7 +518,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetActiveStories(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetAudioTrack(utility::string_t audioId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetAudioTrack(utility::string_t audioId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -677,7 +677,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetAudioTrack(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetComments(utility::string_t code, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetComments(utility::string_t code, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -844,7 +844,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetComments(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetFollowers(utility::string_t username, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> order, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetFollowers(utility::string_t username, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> order, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1015,7 +1015,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetFollowers(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetFollowing(utility::string_t username, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetFollowing(utility::string_t username, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1182,7 +1182,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetFollowing(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetHashtagInfo(utility::string_t tag, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetHashtagInfo(utility::string_t tag, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1341,7 +1341,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetHashtagInfo(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetHighlights(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetHighlights(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1500,7 +1500,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetHighlights(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetLikers(utility::string_t code, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetLikers(utility::string_t code, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1659,7 +1659,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetLikers(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetLocation(int32_t locationPk, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetLocation(int64_t locationPk, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1818,7 +1818,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetLocation(int32_t 
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetPostReelDetail(utility::string_t code, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetPostReelDetail(utility::string_t code, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1977,7 +1977,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetPostReelDetail(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetProfile(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetProfile(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2136,7 +2136,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetProfile(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetTaggedPosts(utility::string_t username, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetTaggedPosts(utility::string_t username, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2303,7 +2303,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetTaggedPosts(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetUserPosts(utility::string_t username, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetUserPosts(utility::string_t username, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2470,7 +2470,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetUserPosts(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetUserReels(utility::string_t username, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramGetUserReels(utility::string_t username, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2897,7 +2897,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramHealthHead() const
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramRecentHashtagPosts(utility::string_t tag, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramRecentHashtagPosts(utility::string_t tag, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3064,7 +3064,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramRecentHashtagPosts(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramRelatedProfiles(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramRelatedProfiles(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3223,7 +3223,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramRelatedProfiles(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchHashtags(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchHashtags(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3384,7 +3384,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchHashtags(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchUsers(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchUsers(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3545,7 +3545,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchUsers(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramTopHashtagPosts(utility::string_t tag, boost::optional<int32_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramTopHashtagPosts(utility::string_t tag, boost::optional<int64_t> amount, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

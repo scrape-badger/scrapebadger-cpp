@@ -84,38 +84,38 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getMentions() const;
+    int64_t getMentions() const;
     bool mentionsIsSet() const;
     void unsetMentions();
 
-    void setMentions(int32_t value);
+    void setMentions(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPositive() const;
+    int64_t getPositive() const;
     bool positiveIsSet() const;
     void unsetPositive();
 
-    void setPositive(int32_t value);
+    void setPositive(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNegative() const;
+    int64_t getNegative() const;
     bool negativeIsSet() const;
     void unsetNegative();
 
-    void setNegative(int32_t value);
+    void setNegative(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNeutral() const;
+    int64_t getNeutral() const;
     bool neutralIsSet() const;
     void unsetNeutral();
 
-    void setNeutral(int32_t value);
+    void setNeutral(int64_t value);
 
 
 protected:
@@ -125,13 +125,13 @@ protected:
     bool m_LabelIsSet;
     utility::string_t m_Sentiment;
     bool m_SentimentIsSet;
-    int32_t m_Mentions;
+    int64_t m_Mentions;
     bool m_MentionsIsSet;
-    int32_t m_Positive;
+    int64_t m_Positive;
     bool m_PositiveIsSet;
-    int32_t m_Negative;
+    int64_t m_Negative;
     bool m_NegativeIsSet;
-    int32_t m_Neutral;
+    int64_t m_Neutral;
     bool m_NeutralIsSet;
 };
 

@@ -21,48 +21,10 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/model/Profile.h"
 #include "scrapebadger/AnyType.h"
-#include "scrapebadger/model/Type.h"
-#include "scrapebadger/model/Subtype.h"
-#include "scrapebadger/model/Cluster.h"
-#include "scrapebadger/model/Meta_Url.h"
-#include "scrapebadger/model/Article.h"
-#include "scrapebadger/model/Qa.h"
-#include "scrapebadger/model/Video.h"
-#include "scrapebadger/model/Book.h"
-#include "scrapebadger/model/Is_Live.h"
-#include "scrapebadger/model/Language_1.h"
-#include "scrapebadger/model/Recipe.h"
 #include <cpprest/details/basic_types.h>
 #include <map>
-#include "scrapebadger/model/Description.h"
-#include "scrapebadger/model/Family_Friendly.h"
-#include "scrapebadger/model/Organization.h"
-#include "scrapebadger/model/Page_Fetched.h"
-#include "scrapebadger/model/Age.h"
-#include "scrapebadger/model/Review_1.h"
-#include "scrapebadger/model/Source.h"
-#include "scrapebadger/model/Display_Url.h"
-#include "scrapebadger/model/Published_At.h"
-#include "scrapebadger/model/Rating.h"
-#include "scrapebadger/model/Thumbnail.h"
-#include "scrapebadger/model/Location_1.h"
-#include "scrapebadger/model/Faq.h"
-#include "scrapebadger/model/Product_Cluster.h"
-#include "scrapebadger/model/Published_Utc.h"
 #include <vector>
-#include "scrapebadger/model/Site_Name.h"
-#include "scrapebadger/model/Confidence.h"
-#include "scrapebadger/model/Page_Fetched_At.h"
-#include "scrapebadger/model/Software.h"
-#include "scrapebadger/model/Data.h"
-#include "scrapebadger/model/Snippet.h"
-#include "scrapebadger/model/Deep_Results.h"
-#include "scrapebadger/model/Page_Age.h"
-#include "scrapebadger/model/Properties.h"
-#include "scrapebadger/model/Page_Fetched_Utc.h"
-#include "scrapebadger/model/Product_1.h"
 
 namespace org {
 namespace openapitools {
@@ -98,11 +60,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPosition() const;
+    int64_t getPosition() const;
     bool positionIsSet() const;
     void unsetPosition();
 
-    void setPosition(int32_t value);
+    void setPosition(int64_t value);
 
     /// <summary>
     /// 
@@ -125,164 +87,164 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Snippet> getSnippet() const;
+    utility::string_t getSnippet() const;
     bool snippetIsSet() const;
     void unsetSnippet();
 
-    void setSnippet(const std::shared_ptr<Snippet>& value);
+    void setSnippet(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Description> getDescription() const;
+    utility::string_t getDescription() const;
     bool descriptionIsSet() const;
     void unsetDescription();
 
-    void setDescription(const std::shared_ptr<Description>& value);
+    void setDescription(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Display_Url> getDisplayUrl() const;
+    utility::string_t getDisplayUrl() const;
     bool displayUrlIsSet() const;
     void unsetDisplay_url();
 
-    void setDisplayUrl(const std::shared_ptr<Display_Url>& value);
+    void setDisplayUrl(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Site_Name> getSiteName() const;
+    utility::string_t getSiteName() const;
     bool siteNameIsSet() const;
     void unsetSite_name();
 
-    void setSiteName(const std::shared_ptr<Site_Name>& value);
+    void setSiteName(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Language_1> getLanguage() const;
+    utility::string_t getLanguage() const;
     bool languageIsSet() const;
     void unsetLanguage();
 
-    void setLanguage(const std::shared_ptr<Language_1>& value);
+    void setLanguage(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Type> getType() const;
+    utility::string_t getType() const;
     bool typeIsSet() const;
     void unsetType();
 
-    void setType(const std::shared_ptr<Type>& value);
+    void setType(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Subtype> getSubtype() const;
+    utility::string_t getSubtype() const;
     bool subtypeIsSet() const;
     void unsetSubtype();
 
-    void setSubtype(const std::shared_ptr<Subtype>& value);
+    void setSubtype(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Is_Live> getIsLive() const;
+    bool isIsLive() const;
     bool isLiveIsSet() const;
     void unsetIs_live();
 
-    void setIsLive(const std::shared_ptr<Is_Live>& value);
+    void setIsLive(bool value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Profile> getProfile() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getProfile();
     bool profileIsSet() const;
     void unsetProfile();
 
-    void setProfile(const std::shared_ptr<Profile>& value);
+    void setProfile(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Meta_Url> getMetaUrl() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getMetaUrl();
     bool metaUrlIsSet() const;
     void unsetMeta_url();
 
-    void setMetaUrl(const std::shared_ptr<Meta_Url>& value);
+    void setMetaUrl(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Thumbnail> getThumbnail() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getThumbnail();
     bool thumbnailIsSet() const;
     void unsetThumbnail();
 
-    void setThumbnail(const std::shared_ptr<Thumbnail>& value);
+    void setThumbnail(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Age> getAge() const;
+    utility::string_t getAge() const;
     bool ageIsSet() const;
     void unsetAge();
 
-    void setAge(const std::shared_ptr<Age>& value);
+    void setAge(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Page_Age> getPageAge() const;
+    utility::string_t getPageAge() const;
     bool pageAgeIsSet() const;
     void unsetPage_age();
 
-    void setPageAge(const std::shared_ptr<Page_Age>& value);
+    void setPageAge(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Published_At> getPublishedAt() const;
+    utility::string_t getPublishedAt() const;
     bool publishedAtIsSet() const;
     void unsetPublished_at();
 
-    void setPublishedAt(const std::shared_ptr<Published_At>& value);
+    void setPublishedAt(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Published_Utc> getPublishedUtc() const;
+    double getPublishedUtc() const;
     bool publishedUtcIsSet() const;
     void unsetPublished_utc();
 
-    void setPublishedUtc(const std::shared_ptr<Published_Utc>& value);
+    void setPublishedUtc(double value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Page_Fetched> getPageFetched() const;
+    utility::string_t getPageFetched() const;
     bool pageFetchedIsSet() const;
     void unsetPage_fetched();
 
-    void setPageFetched(const std::shared_ptr<Page_Fetched>& value);
+    void setPageFetched(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Page_Fetched_At> getPageFetchedAt() const;
+    utility::string_t getPageFetchedAt() const;
     bool pageFetchedAtIsSet() const;
     void unsetPage_fetched_at();
 
-    void setPageFetchedAt(const std::shared_ptr<Page_Fetched_At>& value);
+    void setPageFetchedAt(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Page_Fetched_Utc> getPageFetchedUtc() const;
+    double getPageFetchedUtc() const;
     bool pageFetchedUtcIsSet() const;
     void unsetPage_fetched_utc();
 
-    void setPageFetchedUtc(const std::shared_ptr<Page_Fetched_Utc>& value);
+    void setPageFetchedUtc(double value);
 
     /// <summary>
     /// 
@@ -296,268 +258,268 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Article> getArticle() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getArticle();
     bool articleIsSet() const;
     void unsetArticle();
 
-    void setArticle(const std::shared_ptr<Article>& value);
+    void setArticle(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Book> getBook() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getBook();
     bool bookIsSet() const;
     void unsetBook();
 
-    void setBook(const std::shared_ptr<Book>& value);
+    void setBook(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Organization> getOrganization() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getOrganization();
     bool organizationIsSet() const;
     void unsetOrganization();
 
-    void setOrganization(const std::shared_ptr<Organization>& value);
+    void setOrganization(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Location_1> getLocation() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getLocation();
     bool locationIsSet() const;
     void unsetLocation();
 
-    void setLocation(const std::shared_ptr<Location_1>& value);
+    void setLocation(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Product_1> getProduct() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getProduct();
     bool productIsSet() const;
     void unsetProduct();
 
-    void setProduct(const std::shared_ptr<Product_1>& value);
+    void setProduct(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Product_Cluster> getProductCluster() const;
+    std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& getProductCluster();
     bool productClusterIsSet() const;
     void unsetProduct_cluster();
 
-    void setProductCluster(const std::shared_ptr<Product_Cluster>& value);
+    void setProductCluster(const std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Rating> getRating() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getRating();
     bool ratingIsSet() const;
     void unsetRating();
 
-    void setRating(const std::shared_ptr<Rating>& value);
+    void setRating(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Recipe> getRecipe() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getRecipe();
     bool recipeIsSet() const;
     void unsetRecipe();
 
-    void setRecipe(const std::shared_ptr<Recipe>& value);
+    void setRecipe(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Review_1> getReview() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getReview();
     bool reviewIsSet() const;
     void unsetReview();
 
-    void setReview(const std::shared_ptr<Review_1>& value);
+    void setReview(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Software> getSoftware() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getSoftware();
     bool softwareIsSet() const;
     void unsetSoftware();
 
-    void setSoftware(const std::shared_ptr<Software>& value);
+    void setSoftware(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Faq> getFaq() const;
+    std::shared_ptr<AnyType> getFaq() const;
     bool faqIsSet() const;
     void unsetFaq();
 
-    void setFaq(const std::shared_ptr<Faq>& value);
+    void setFaq(const std::shared_ptr<AnyType>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Qa> getQa() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getQa();
     bool qaIsSet() const;
     void unsetQa();
 
-    void setQa(const std::shared_ptr<Qa>& value);
+    void setQa(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Deep_Results> getDeepResults() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getDeepResults();
     bool deepResultsIsSet() const;
     void unsetDeep_results();
 
-    void setDeepResults(const std::shared_ptr<Deep_Results>& value);
+    void setDeepResults(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Cluster> getCluster() const;
+    std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& getCluster();
     bool clusterIsSet() const;
     void unsetCluster();
 
-    void setCluster(const std::shared_ptr<Cluster>& value);
+    void setCluster(const std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Video> getVideo() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getVideo();
     bool videoIsSet() const;
     void unsetVideo();
 
-    void setVideo(const std::shared_ptr<Video>& value);
+    void setVideo(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Properties> getProperties() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getProperties();
     bool propertiesIsSet() const;
     void unsetProperties();
 
-    void setProperties(const std::shared_ptr<Properties>& value);
+    void setProperties(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Data> getData() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getData();
     bool dataIsSet() const;
     void unsetData();
 
-    void setData(const std::shared_ptr<Data>& value);
+    void setData(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Family_Friendly> getFamilyFriendly() const;
+    bool isFamilyFriendly() const;
     bool familyFriendlyIsSet() const;
     void unsetFamily_friendly();
 
-    void setFamilyFriendly(const std::shared_ptr<Family_Friendly>& value);
+    void setFamilyFriendly(bool value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Confidence> getConfidence() const;
+    utility::string_t getConfidence() const;
     bool confidenceIsSet() const;
     void unsetConfidence();
 
-    void setConfidence(const std::shared_ptr<Confidence>& value);
+    void setConfidence(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Source> getSource() const;
+    utility::string_t getSource() const;
     bool sourceIsSet() const;
     void unsetSource();
 
-    void setSource(const std::shared_ptr<Source>& value);
+    void setSource(const utility::string_t& value);
 
 
 protected:
-    int32_t m_Position;
+    int64_t m_Position;
     bool m_PositionIsSet;
     utility::string_t m_Title;
     bool m_TitleIsSet;
     utility::string_t m_Url;
     bool m_UrlIsSet;
-    std::shared_ptr<Snippet> m_Snippet;
+    utility::string_t m_Snippet;
     bool m_SnippetIsSet;
-    std::shared_ptr<Description> m_Description;
+    utility::string_t m_Description;
     bool m_DescriptionIsSet;
-    std::shared_ptr<Display_Url> m_Display_url;
+    utility::string_t m_Display_url;
     bool m_Display_urlIsSet;
-    std::shared_ptr<Site_Name> m_Site_name;
+    utility::string_t m_Site_name;
     bool m_Site_nameIsSet;
-    std::shared_ptr<Language_1> m_Language;
+    utility::string_t m_Language;
     bool m_LanguageIsSet;
-    std::shared_ptr<Type> m_Type;
+    utility::string_t m_Type;
     bool m_TypeIsSet;
-    std::shared_ptr<Subtype> m_Subtype;
+    utility::string_t m_Subtype;
     bool m_SubtypeIsSet;
-    std::shared_ptr<Is_Live> m_Is_live;
+    bool m_Is_live;
     bool m_Is_liveIsSet;
-    std::shared_ptr<Profile> m_Profile;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Profile;
     bool m_ProfileIsSet;
-    std::shared_ptr<Meta_Url> m_Meta_url;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Meta_url;
     bool m_Meta_urlIsSet;
-    std::shared_ptr<Thumbnail> m_Thumbnail;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Thumbnail;
     bool m_ThumbnailIsSet;
-    std::shared_ptr<Age> m_Age;
+    utility::string_t m_Age;
     bool m_AgeIsSet;
-    std::shared_ptr<Page_Age> m_Page_age;
+    utility::string_t m_Page_age;
     bool m_Page_ageIsSet;
-    std::shared_ptr<Published_At> m_Published_at;
+    utility::string_t m_Published_at;
     bool m_Published_atIsSet;
-    std::shared_ptr<Published_Utc> m_Published_utc;
+    double m_Published_utc;
     bool m_Published_utcIsSet;
-    std::shared_ptr<Page_Fetched> m_Page_fetched;
+    utility::string_t m_Page_fetched;
     bool m_Page_fetchedIsSet;
-    std::shared_ptr<Page_Fetched_At> m_Page_fetched_at;
+    utility::string_t m_Page_fetched_at;
     bool m_Page_fetched_atIsSet;
-    std::shared_ptr<Page_Fetched_Utc> m_Page_fetched_utc;
+    double m_Page_fetched_utc;
     bool m_Page_fetched_utcIsSet;
     std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> m_Sitelinks;
     bool m_SitelinksIsSet;
-    std::shared_ptr<Article> m_Article;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Article;
     bool m_ArticleIsSet;
-    std::shared_ptr<Book> m_Book;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Book;
     bool m_BookIsSet;
-    std::shared_ptr<Organization> m_Organization;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Organization;
     bool m_OrganizationIsSet;
-    std::shared_ptr<Location_1> m_Location;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Location;
     bool m_LocationIsSet;
-    std::shared_ptr<Product_1> m_Product;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Product;
     bool m_ProductIsSet;
-    std::shared_ptr<Product_Cluster> m_Product_cluster;
+    std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> m_Product_cluster;
     bool m_Product_clusterIsSet;
-    std::shared_ptr<Rating> m_Rating;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Rating;
     bool m_RatingIsSet;
-    std::shared_ptr<Recipe> m_Recipe;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Recipe;
     bool m_RecipeIsSet;
-    std::shared_ptr<Review_1> m_Review;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Review;
     bool m_ReviewIsSet;
-    std::shared_ptr<Software> m_Software;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Software;
     bool m_SoftwareIsSet;
-    std::shared_ptr<Faq> m_Faq;
+    std::shared_ptr<AnyType> m_Faq;
     bool m_FaqIsSet;
-    std::shared_ptr<Qa> m_Qa;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Qa;
     bool m_QaIsSet;
-    std::shared_ptr<Deep_Results> m_Deep_results;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Deep_results;
     bool m_Deep_resultsIsSet;
-    std::shared_ptr<Cluster> m_Cluster;
+    std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> m_Cluster;
     bool m_ClusterIsSet;
-    std::shared_ptr<Video> m_Video;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Video;
     bool m_VideoIsSet;
-    std::shared_ptr<Properties> m_Properties;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Properties;
     bool m_PropertiesIsSet;
-    std::shared_ptr<Data> m_Data;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Data;
     bool m_DataIsSet;
-    std::shared_ptr<Family_Friendly> m_Family_friendly;
+    bool m_Family_friendly;
     bool m_Family_friendlyIsSet;
-    std::shared_ptr<Confidence> m_Confidence;
+    utility::string_t m_Confidence;
     bool m_ConfidenceIsSet;
-    std::shared_ptr<Source> m_Source;
+    utility::string_t m_Source;
     bool m_SourceIsSet;
 };
 

@@ -54,7 +54,7 @@ AutoScout24ListingDetail::AutoScout24ListingDetail()
     m_Is_final_priceIsSet = false;
     m_Median_price = 0.0;
     m_Median_priceIsSet = false;
-    m_Price_evaluation = 0;
+    m_Price_evaluation = 0L;
     m_Price_evaluationIsSet = false;
     m_Price_detailsIsSet = false;
     m_PricesIsSet = false;
@@ -67,19 +67,19 @@ AutoScout24ListingDetail::AutoScout24ListingDetail()
     m_VariantIsSet = false;
     m_Version = utility::conversions::to_string_t("");
     m_VersionIsSet = false;
-    m_Mileage_km = 0;
+    m_Mileage_km = 0L;
     m_Mileage_kmIsSet = false;
     m_First_registration = utility::conversions::to_string_t("");
     m_First_registrationIsSet = false;
-    m_Registration_year = 0;
+    m_Registration_year = 0L;
     m_Registration_yearIsSet = false;
-    m_Registration_month = 0;
+    m_Registration_month = 0L;
     m_Registration_monthIsSet = false;
     m_Power_kw = 0.0;
     m_Power_kwIsSet = false;
     m_Power_hp = 0.0;
     m_Power_hpIsSet = false;
-    m_Displacement_cc = 0;
+    m_Displacement_cc = 0L;
     m_Displacement_ccIsSet = false;
     m_Transmission = utility::conversions::to_string_t("");
     m_TransmissionIsSet = false;
@@ -89,9 +89,9 @@ AutoScout24ListingDetail::AutoScout24ListingDetail()
     m_FuelIsSet = false;
     m_Fuel_type = utility::conversions::to_string_t("");
     m_Fuel_typeIsSet = false;
-    m_Seats = 0;
+    m_Seats = 0L;
     m_SeatsIsSet = false;
-    m_Doors = 0;
+    m_Doors = 0L;
     m_DoorsIsSet = false;
     m_VehicleIsSet = false;
     m_EquipmentIsSet = false;
@@ -118,7 +118,7 @@ AutoScout24ListingDetail::AutoScout24ListingDetail()
     m_RatingsIsSet = false;
     m_Rating = 0.0;
     m_RatingIsSet = false;
-    m_Rating_count = 0;
+    m_Rating_count = 0L;
     m_Rating_countIsSet = false;
     m_Recommend_percentage = 0.0;
     m_Recommend_percentageIsSet = false;
@@ -686,7 +686,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("price_evaluation")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPriceEvaluation;
+            int64_t refVal_setPriceEvaluation;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPriceEvaluation);
             setPriceEvaluation(refVal_setPriceEvaluation);
         }
@@ -766,7 +766,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("mileage_km")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setMileageKm;
+            int64_t refVal_setMileageKm;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMileageKm);
             setMileageKm(refVal_setMileageKm);
         }
@@ -786,7 +786,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("registration_year")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRegistrationYear;
+            int64_t refVal_setRegistrationYear;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRegistrationYear);
             setRegistrationYear(refVal_setRegistrationYear);
         }
@@ -796,7 +796,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("registration_month")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRegistrationMonth;
+            int64_t refVal_setRegistrationMonth;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRegistrationMonth);
             setRegistrationMonth(refVal_setRegistrationMonth);
         }
@@ -826,7 +826,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("displacement_cc")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setDisplacementCc;
+            int64_t refVal_setDisplacementCc;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDisplacementCc);
             setDisplacementCc(refVal_setDisplacementCc);
         }
@@ -876,7 +876,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seats")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSeats;
+            int64_t refVal_setSeats;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSeats);
             setSeats(refVal_setSeats);
         }
@@ -886,7 +886,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("doors")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setDoors;
+            int64_t refVal_setDoors;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDoors);
             setDoors(refVal_setDoors);
         }
@@ -1066,7 +1066,7 @@ bool AutoScout24ListingDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRatingCount;
+            int64_t refVal_setRatingCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRatingCount);
             setRatingCount(refVal_setRatingCount);
         }
@@ -1802,7 +1802,7 @@ bool AutoScout24ListingDetail::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("price_evaluation"))))
     {
-        int32_t refVal_setPriceEvaluation;
+        int64_t refVal_setPriceEvaluation;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("price_evaluation"))), refVal_setPriceEvaluation );
         setPriceEvaluation(refVal_setPriceEvaluation);
     }
@@ -1850,7 +1850,7 @@ bool AutoScout24ListingDetail::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("mileage_km"))))
     {
-        int32_t refVal_setMileageKm;
+        int64_t refVal_setMileageKm;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("mileage_km"))), refVal_setMileageKm );
         setMileageKm(refVal_setMileageKm);
     }
@@ -1862,13 +1862,13 @@ bool AutoScout24ListingDetail::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("registration_year"))))
     {
-        int32_t refVal_setRegistrationYear;
+        int64_t refVal_setRegistrationYear;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("registration_year"))), refVal_setRegistrationYear );
         setRegistrationYear(refVal_setRegistrationYear);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("registration_month"))))
     {
-        int32_t refVal_setRegistrationMonth;
+        int64_t refVal_setRegistrationMonth;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("registration_month"))), refVal_setRegistrationMonth );
         setRegistrationMonth(refVal_setRegistrationMonth);
     }
@@ -1886,7 +1886,7 @@ bool AutoScout24ListingDetail::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("displacement_cc"))))
     {
-        int32_t refVal_setDisplacementCc;
+        int64_t refVal_setDisplacementCc;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("displacement_cc"))), refVal_setDisplacementCc );
         setDisplacementCc(refVal_setDisplacementCc);
     }
@@ -1916,13 +1916,13 @@ bool AutoScout24ListingDetail::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("seats"))))
     {
-        int32_t refVal_setSeats;
+        int64_t refVal_setSeats;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seats"))), refVal_setSeats );
         setSeats(refVal_setSeats);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("doors"))))
     {
-        int32_t refVal_setDoors;
+        int64_t refVal_setDoors;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("doors"))), refVal_setDoors );
         setDoors(refVal_setDoors);
     }
@@ -2030,7 +2030,7 @@ bool AutoScout24ListingDetail::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating_count"))))
     {
-        int32_t refVal_setRatingCount;
+        int64_t refVal_setRatingCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating_count"))), refVal_setRatingCount );
         setRatingCount(refVal_setRatingCount);
     }
@@ -2525,12 +2525,12 @@ void AutoScout24ListingDetail::unsetMedian_price()
 {
     m_Median_priceIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getPriceEvaluation() const
+int64_t AutoScout24ListingDetail::getPriceEvaluation() const
 {
     return m_Price_evaluation;
 }
 
-void AutoScout24ListingDetail::setPriceEvaluation(int32_t value)
+void AutoScout24ListingDetail::setPriceEvaluation(int64_t value)
 {
     m_Price_evaluation = value;
     m_Price_evaluationIsSet = true;
@@ -2685,12 +2685,12 @@ void AutoScout24ListingDetail::unsetVersion()
 {
     m_VersionIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getMileageKm() const
+int64_t AutoScout24ListingDetail::getMileageKm() const
 {
     return m_Mileage_km;
 }
 
-void AutoScout24ListingDetail::setMileageKm(int32_t value)
+void AutoScout24ListingDetail::setMileageKm(int64_t value)
 {
     m_Mileage_km = value;
     m_Mileage_kmIsSet = true;
@@ -2725,12 +2725,12 @@ void AutoScout24ListingDetail::unsetFirst_registration()
 {
     m_First_registrationIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getRegistrationYear() const
+int64_t AutoScout24ListingDetail::getRegistrationYear() const
 {
     return m_Registration_year;
 }
 
-void AutoScout24ListingDetail::setRegistrationYear(int32_t value)
+void AutoScout24ListingDetail::setRegistrationYear(int64_t value)
 {
     m_Registration_year = value;
     m_Registration_yearIsSet = true;
@@ -2745,12 +2745,12 @@ void AutoScout24ListingDetail::unsetRegistration_year()
 {
     m_Registration_yearIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getRegistrationMonth() const
+int64_t AutoScout24ListingDetail::getRegistrationMonth() const
 {
     return m_Registration_month;
 }
 
-void AutoScout24ListingDetail::setRegistrationMonth(int32_t value)
+void AutoScout24ListingDetail::setRegistrationMonth(int64_t value)
 {
     m_Registration_month = value;
     m_Registration_monthIsSet = true;
@@ -2805,12 +2805,12 @@ void AutoScout24ListingDetail::unsetPower_hp()
 {
     m_Power_hpIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getDisplacementCc() const
+int64_t AutoScout24ListingDetail::getDisplacementCc() const
 {
     return m_Displacement_cc;
 }
 
-void AutoScout24ListingDetail::setDisplacementCc(int32_t value)
+void AutoScout24ListingDetail::setDisplacementCc(int64_t value)
 {
     m_Displacement_cc = value;
     m_Displacement_ccIsSet = true;
@@ -2905,12 +2905,12 @@ void AutoScout24ListingDetail::unsetFuel_type()
 {
     m_Fuel_typeIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getSeats() const
+int64_t AutoScout24ListingDetail::getSeats() const
 {
     return m_Seats;
 }
 
-void AutoScout24ListingDetail::setSeats(int32_t value)
+void AutoScout24ListingDetail::setSeats(int64_t value)
 {
     m_Seats = value;
     m_SeatsIsSet = true;
@@ -2925,12 +2925,12 @@ void AutoScout24ListingDetail::unsetSeats()
 {
     m_SeatsIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getDoors() const
+int64_t AutoScout24ListingDetail::getDoors() const
 {
     return m_Doors;
 }
 
-void AutoScout24ListingDetail::setDoors(int32_t value)
+void AutoScout24ListingDetail::setDoors(int64_t value)
 {
     m_Doors = value;
     m_DoorsIsSet = true;
@@ -3285,12 +3285,12 @@ void AutoScout24ListingDetail::unsetRating()
 {
     m_RatingIsSet = false;
 }
-int32_t AutoScout24ListingDetail::getRatingCount() const
+int64_t AutoScout24ListingDetail::getRatingCount() const
 {
     return m_Rating_count;
 }
 
-void AutoScout24ListingDetail::setRatingCount(int32_t value)
+void AutoScout24ListingDetail::setRatingCount(int64_t value)
 {
     m_Rating_count = value;
     m_Rating_countIsSet = true;

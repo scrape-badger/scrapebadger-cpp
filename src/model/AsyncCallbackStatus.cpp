@@ -26,15 +26,15 @@ AsyncCallbackStatus::AsyncCallbackStatus()
     m_Request_idIsSet = false;
     m_State = utility::conversions::to_string_t("");
     m_StateIsSet = false;
-    m_Attempts = 0;
+    m_Attempts = 0L;
     m_AttemptsIsSet = false;
-    m_Last_status = 0;
+    m_Last_status = 0L;
     m_Last_statusIsSet = false;
     m_Last_error = utility::conversions::to_string_t("");
     m_Last_errorIsSet = false;
-    m_Next_attempt_at = 0;
+    m_Next_attempt_at = 0L;
     m_Next_attempt_atIsSet = false;
-    m_Delivered_at = 0;
+    m_Delivered_at = 0L;
     m_Delivered_atIsSet = false;
     m_Callback_host = utility::conversions::to_string_t("");
     m_Callback_hostIsSet = false;
@@ -119,7 +119,7 @@ bool AsyncCallbackStatus::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("attempts")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setAttempts;
+            int64_t refVal_setAttempts;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAttempts);
             setAttempts(refVal_setAttempts);
         }
@@ -129,7 +129,7 @@ bool AsyncCallbackStatus::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("last_status")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLastStatus;
+            int64_t refVal_setLastStatus;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLastStatus);
             setLastStatus(refVal_setLastStatus);
         }
@@ -149,7 +149,7 @@ bool AsyncCallbackStatus::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("next_attempt_at")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNextAttemptAt;
+            int64_t refVal_setNextAttemptAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNextAttemptAt);
             setNextAttemptAt(refVal_setNextAttemptAt);
         }
@@ -159,7 +159,7 @@ bool AsyncCallbackStatus::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("delivered_at")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setDeliveredAt;
+            int64_t refVal_setDeliveredAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDeliveredAt);
             setDeliveredAt(refVal_setDeliveredAt);
         }
@@ -241,13 +241,13 @@ bool AsyncCallbackStatus::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("attempts"))))
     {
-        int32_t refVal_setAttempts;
+        int64_t refVal_setAttempts;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("attempts"))), refVal_setAttempts );
         setAttempts(refVal_setAttempts);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("last_status"))))
     {
-        int32_t refVal_setLastStatus;
+        int64_t refVal_setLastStatus;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("last_status"))), refVal_setLastStatus );
         setLastStatus(refVal_setLastStatus);
     }
@@ -259,13 +259,13 @@ bool AsyncCallbackStatus::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("next_attempt_at"))))
     {
-        int32_t refVal_setNextAttemptAt;
+        int64_t refVal_setNextAttemptAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("next_attempt_at"))), refVal_setNextAttemptAt );
         setNextAttemptAt(refVal_setNextAttemptAt);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("delivered_at"))))
     {
-        int32_t refVal_setDeliveredAt;
+        int64_t refVal_setDeliveredAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("delivered_at"))), refVal_setDeliveredAt );
         setDeliveredAt(refVal_setDeliveredAt);
     }
@@ -318,12 +318,12 @@ void AsyncCallbackStatus::unsetState()
 {
     m_StateIsSet = false;
 }
-int32_t AsyncCallbackStatus::getAttempts() const
+int64_t AsyncCallbackStatus::getAttempts() const
 {
     return m_Attempts;
 }
 
-void AsyncCallbackStatus::setAttempts(int32_t value)
+void AsyncCallbackStatus::setAttempts(int64_t value)
 {
     m_Attempts = value;
     m_AttemptsIsSet = true;
@@ -338,12 +338,12 @@ void AsyncCallbackStatus::unsetAttempts()
 {
     m_AttemptsIsSet = false;
 }
-int32_t AsyncCallbackStatus::getLastStatus() const
+int64_t AsyncCallbackStatus::getLastStatus() const
 {
     return m_Last_status;
 }
 
-void AsyncCallbackStatus::setLastStatus(int32_t value)
+void AsyncCallbackStatus::setLastStatus(int64_t value)
 {
     m_Last_status = value;
     m_Last_statusIsSet = true;
@@ -378,12 +378,12 @@ void AsyncCallbackStatus::unsetLast_error()
 {
     m_Last_errorIsSet = false;
 }
-int32_t AsyncCallbackStatus::getNextAttemptAt() const
+int64_t AsyncCallbackStatus::getNextAttemptAt() const
 {
     return m_Next_attempt_at;
 }
 
-void AsyncCallbackStatus::setNextAttemptAt(int32_t value)
+void AsyncCallbackStatus::setNextAttemptAt(int64_t value)
 {
     m_Next_attempt_at = value;
     m_Next_attempt_atIsSet = true;
@@ -398,12 +398,12 @@ void AsyncCallbackStatus::unsetNext_attempt_at()
 {
     m_Next_attempt_atIsSet = false;
 }
-int32_t AsyncCallbackStatus::getDeliveredAt() const
+int64_t AsyncCallbackStatus::getDeliveredAt() const
 {
     return m_Delivered_at;
 }
 
-void AsyncCallbackStatus::setDeliveredAt(int32_t value)
+void AsyncCallbackStatus::setDeliveredAt(int64_t value)
 {
     m_Delivered_at = value;
     m_Delivered_atIsSet = true;

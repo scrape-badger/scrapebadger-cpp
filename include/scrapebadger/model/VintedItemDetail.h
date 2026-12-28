@@ -66,11 +66,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -174,20 +174,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFavouriteCount() const;
+    int64_t getFavouriteCount() const;
     bool favouriteCountIsSet() const;
     void unsetFavourite_count();
 
-    void setFavouriteCount(int32_t value);
+    void setFavouriteCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getViewCount() const;
+    int64_t getViewCount() const;
     bool viewCountIsSet() const;
     void unsetView_count();
 
-    void setViewCount(int32_t value);
+    void setViewCount(int64_t value);
 
     /// <summary>
     /// 
@@ -217,7 +217,7 @@ public:
     void setContentSource(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
     /// </summary>
     utility::string_t getSellerCountryCode() const;
     bool sellerCountryCodeIsSet() const;
@@ -226,7 +226,7 @@ public:
     void setSellerCountryCode(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Visual similarity to the query image, on Vinted&#39;s own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
     /// </summary>
     double getSimilarityScore() const;
     bool similarityScoreIsSet() const;
@@ -273,11 +273,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCatalogId() const;
+    int64_t getCatalogId() const;
     bool catalogIdIsSet() const;
     void unsetCatalog_id();
 
-    void setCatalogId(int32_t value);
+    void setCatalogId(int64_t value);
 
     /// <summary>
     /// 
@@ -300,11 +300,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPackageSizeId() const;
+    int64_t getPackageSizeId() const;
     bool packageSizeIdIsSet() const;
     void unsetPackage_size_id();
 
-    void setPackageSizeId(int32_t value);
+    void setPackageSizeId(int64_t value);
 
     /// <summary>
     /// 
@@ -390,29 +390,29 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSizeId() const;
+    int64_t getSizeId() const;
     bool sizeIdIsSet() const;
     void unsetSize_id();
 
-    void setSizeId(int32_t value);
+    void setSizeId(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getStatusId() const;
+    int64_t getStatusId() const;
     bool statusIdIsSet() const;
     void unsetStatus_id();
 
-    void setStatusId(int32_t value);
+    void setStatusId(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBrandId() const;
+    int64_t getBrandId() const;
     bool brandIdIsSet() const;
     void unsetBrand_id();
 
-    void setBrandId(int32_t value);
+    void setBrandId(int64_t value);
 
     /// <summary>
     /// 
@@ -424,7 +424,7 @@ public:
     void setCategory(const std::vector<utility::string_t>& value);
 
     /// <summary>
-    /// 
+    /// Vinted&#39;s own &#39;listed&#39; wording, localised and relative (&#39;9 uur geleden&#39;, &#39;Il y a 2 heures&#39;). Some markets render it with no number at all (&#39;godziny&#39;), so it cannot be parsed into a date -- use uploaded_at.
     /// </summary>
     utility::string_t getUploadDate() const;
     bool uploadDateIsSet() const;
@@ -433,7 +433,7 @@ public:
     void setUploadDate(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Approximate absolute upload time, ISO 8601 UTC (e.g. &#39;2026-09-23T11:28:44Z&#39;), derived from the earliest photo Vinted timestamps, since the listing itself carries no creation time. It is approximate in both directions: replacing a photo after listing moves it later, and a photo uploaded before publishing can predate the listing by about 30 minutes. Null when Vinted stamps no photo. Item detail only -- search and image search responses carry no photo timestamps.
     /// </summary>
     utility::string_t getUploadedAt() const;
     bool uploadedAtIsSet() const;
@@ -443,7 +443,7 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Title;
     bool m_TitleIsSet;
@@ -467,9 +467,9 @@ protected:
     bool m_Is_visibleIsSet;
     bool m_Promoted;
     bool m_PromotedIsSet;
-    int32_t m_Favourite_count;
+    int64_t m_Favourite_count;
     bool m_Favourite_countIsSet;
-    int32_t m_View_count;
+    int64_t m_View_count;
     bool m_View_countIsSet;
     utility::string_t m_Service_fee;
     bool m_Service_feeIsSet;
@@ -489,13 +489,13 @@ protected:
     bool m_PhotosIsSet;
     utility::string_t m_Description;
     bool m_DescriptionIsSet;
-    int32_t m_Catalog_id;
+    int64_t m_Catalog_id;
     bool m_Catalog_idIsSet;
     utility::string_t m_Color1;
     bool m_Color1IsSet;
     utility::string_t m_Color2;
     bool m_Color2IsSet;
-    int32_t m_Package_size_id;
+    int64_t m_Package_size_id;
     bool m_Package_size_idIsSet;
     bool m_Is_favourite;
     bool m_Is_favouriteIsSet;
@@ -515,11 +515,11 @@ protected:
     bool m_Is_closedIsSet;
     std::shared_ptr<VintedSellerSummary> m_Seller;
     bool m_SellerIsSet;
-    int32_t m_Size_id;
+    int64_t m_Size_id;
     bool m_Size_idIsSet;
-    int32_t m_Status_id;
+    int64_t m_Status_id;
     bool m_Status_idIsSet;
-    int32_t m_Brand_id;
+    int64_t m_Brand_id;
     bool m_Brand_idIsSet;
     std::vector<utility::string_t> m_Category;
     bool m_CategoryIsSet;

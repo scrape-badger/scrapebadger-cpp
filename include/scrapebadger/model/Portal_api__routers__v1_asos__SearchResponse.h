@@ -21,12 +21,9 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/model/Categoryname.h"
-#include "scrapebadger/model/Searchterm.h"
 #include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
 #include "scrapebadger/model/Product.h"
-#include "scrapebadger/model/Next_Offset.h"
 #include <map>
 #include <vector>
 
@@ -73,56 +70,56 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Searchterm> getSearchTerm() const;
+    utility::string_t getSearchTerm() const;
     bool searchTermIsSet() const;
     void unsetSearchTerm();
 
-    void setSearchTerm(const std::shared_ptr<Searchterm>& value);
+    void setSearchTerm(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Categoryname> getCategoryName() const;
+    utility::string_t getCategoryName() const;
     bool categoryNameIsSet() const;
     void unsetCategoryName();
 
-    void setCategoryName(const std::shared_ptr<Categoryname>& value);
+    void setCategoryName(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalResults() const;
+    int64_t getTotalResults() const;
     bool totalResultsIsSet() const;
     void unsetTotal_results();
 
-    void setTotalResults(int32_t value);
+    void setTotalResults(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getOffset() const;
+    int64_t getOffset() const;
     bool offsetIsSet() const;
     void unsetOffset();
 
-    void setOffset(int32_t value);
+    void setOffset(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLimit() const;
+    int64_t getLimit() const;
     bool limitIsSet() const;
     void unsetLimit();
 
-    void setLimit(int32_t value);
+    void setLimit(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Next_Offset> getNextOffset() const;
+    int64_t getNextOffset() const;
     bool nextOffsetIsSet() const;
     void unsetNext_offset();
 
-    void setNextOffset(const std::shared_ptr<Next_Offset>& value);
+    void setNextOffset(int64_t value);
 
     /// <summary>
     /// 
@@ -146,17 +143,17 @@ public:
 protected:
     utility::string_t m_Market;
     bool m_MarketIsSet;
-    std::shared_ptr<Searchterm> m_SearchTerm;
+    utility::string_t m_SearchTerm;
     bool m_SearchTermIsSet;
-    std::shared_ptr<Categoryname> m_CategoryName;
+    utility::string_t m_CategoryName;
     bool m_CategoryNameIsSet;
-    int32_t m_Total_results;
+    int64_t m_Total_results;
     bool m_Total_resultsIsSet;
-    int32_t m_Offset;
+    int64_t m_Offset;
     bool m_OffsetIsSet;
-    int32_t m_Limit;
+    int64_t m_Limit;
     bool m_LimitIsSet;
-    std::shared_ptr<Next_Offset> m_Next_offset;
+    int64_t m_Next_offset;
     bool m_Next_offsetIsSet;
     std::vector<std::shared_ptr<Product>> m_Products;
     bool m_ProductsIsSet;

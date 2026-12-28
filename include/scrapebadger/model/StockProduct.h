@@ -61,11 +61,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getProductId() const;
+    int64_t getProductId() const;
     bool productIdIsSet() const;
     void unsetProductId();
 
-    void setProductId(int32_t value);
+    void setProductId(int64_t value);
 
     /// <summary>
     /// 
@@ -96,7 +96,7 @@ public:
 
 
 protected:
-    int32_t m_ProductId;
+    int64_t m_ProductId;
     bool m_ProductIdIsSet;
     std::shared_ptr<Price> m_ProductPrice;
     bool m_ProductPriceIsSet;

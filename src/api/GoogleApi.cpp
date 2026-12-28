@@ -35,7 +35,7 @@ GoogleApi::~GoogleApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAuthorCitationsPerYearChart(utility::string_t authorId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAuthorCitationsPerYearChart(utility::string_t authorId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -200,7 +200,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAuthorCitationsPerYearC
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetBusinessPosts(utility::string_t dataId, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetBusinessPosts(utility::string_t dataId, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -365,7 +365,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetBusinessPosts(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetCitationFormatsForAScholarPaper(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetCitationFormatsForAScholarPaper(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -530,7 +530,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetCitationFormatsForAScho
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceDetails(boost::optional<utility::string_t> placeId, boost::optional<utility::string_t> dataId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceDetails(boost::optional<utility::string_t> placeId, boost::optional<utility::string_t> dataId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -704,7 +704,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceDetails(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::string_t dataId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::string_t dataId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -873,7 +873,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceReviews(utility::string_t dataId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<int32_t> results, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceReviews(utility::string_t dataId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<int64_t> results, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1050,7 +1050,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceReviews(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetScholarAuthorProfile(utility::string_t authorId, boost::optional<utility::string_t> hl, boost::optional<int32_t> cstart, boost::optional<int32_t> pagesize, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetScholarAuthorProfile(utility::string_t authorId, boost::optional<utility::string_t> hl, boost::optional<int64_t> cstart, boost::optional<int64_t> pagesize, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1223,7 +1223,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetScholarAuthorProfile(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetStockIndexQuote(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetStockIndexQuote(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1388,7 +1388,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetStockIndexQuote(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleAiModeSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<bool> includeHtml, boost::optional<utility::string_t> location, boost::optional<utility::string_t> uule, boost::optional<double> lat, boost::optional<double> lon, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleAiModeSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<bool> includeHtml, boost::optional<utility::string_t> location, boost::optional<utility::string_t> uule, boost::optional<double> lat, boost::optional<double> lon, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1577,7 +1577,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleAiModeSearch(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleAiOverviewInlineSerpBlock(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleAiOverviewInlineSerpBlock(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1746,7 +1746,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleAiOverviewInlineSerp
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsCalendarCheapestFarePerDate(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDateFrom, utility::string_t outboundDateTo, boost::optional<utility::string_t> tripType, boost::optional<int32_t> tripLengthDays, boost::optional<utility::string_t> returnDateFrom, boost::optional<utility::string_t> returnDateTo, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<int32_t> infantsInSeat, boost::optional<int32_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsCalendarCheapestFarePerDate(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDateFrom, utility::string_t outboundDateTo, boost::optional<utility::string_t> tripType, boost::optional<int64_t> tripLengthDays, boost::optional<utility::string_t> returnDateFrom, boost::optional<utility::string_t> returnDateTo, boost::optional<int64_t> adults, boost::optional<int64_t> children, boost::optional<int64_t> infantsInSeat, boost::optional<int64_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1964,7 +1964,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsCalendarCheap
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDate, boost::optional<utility::string_t> returnDate, boost::optional<utility::string_t> tripType, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<int32_t> infantsInSeat, boost::optional<int32_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> stops, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> departureToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDate, boost::optional<utility::string_t> returnDate, boost::optional<utility::string_t> tripType, boost::optional<int64_t> adults, boost::optional<int64_t> children, boost::optional<int64_t> infantsInSeat, boost::optional<int64_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> stops, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> departureToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2187,7 +2187,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLensVisualSearch(utility::string_t url, boost::optional<utility::string_t> query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> language, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<bool> product, boost::optional<bool> visualMatches, boost::optional<bool> exactMatches, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLensVisualSearch(utility::string_t url, boost::optional<utility::string_t> query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> language, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<bool> product, boost::optional<bool> visualMatches, boost::optional<bool> exactMatches, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2380,7 +2380,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLensVisualSearch(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLightWebSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int32_t> num, boost::optional<int32_t> start, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> location, boost::optional<utility::string_t> uule, boost::optional<utility::string_t> lr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<int32_t> filter, boost::optional<int32_t> nfpr, boost::optional<bool> requireResolvedLinks, boost::optional<utility::string_t> output, boost::optional<utility::string_t> oq, boost::optional<utility::string_t> sourceid, boost::optional<utility::string_t> ie, boost::optional<utility::string_t> googleDomain, boost::optional<double> lat, boost::optional<double> lon, boost::optional<double> radius, boost::optional<utility::string_t> colorScheme, boost::optional<utility::string_t> tbm, boost::optional<utility::string_t> udm, boost::optional<bool> noCache, boost::optional<utility::string_t> asDt, boost::optional<utility::string_t> asEpq, boost::optional<utility::string_t> asEq, boost::optional<utility::string_t> asLq, boost::optional<utility::string_t> asNlo, boost::optional<utility::string_t> asNhi, boost::optional<utility::string_t> asOq, boost::optional<utility::string_t> asQ, boost::optional<utility::string_t> asQdr, boost::optional<utility::string_t> asRq, boost::optional<utility::string_t> asSitesearch, boost::optional<utility::string_t> device, boost::optional<utility::string_t> userAgent, boost::optional<utility::string_t> cr, boost::optional<utility::string_t> ludocid, boost::optional<utility::string_t> lsig, boost::optional<utility::string_t> kgmid, boost::optional<utility::string_t> si, boost::optional<utility::string_t> ibp, boost::optional<utility::string_t> uds, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLightWebSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> location, boost::optional<utility::string_t> uule, boost::optional<utility::string_t> lr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<int64_t> filter, boost::optional<int64_t> nfpr, boost::optional<bool> requireResolvedLinks, boost::optional<utility::string_t> output, boost::optional<utility::string_t> oq, boost::optional<utility::string_t> sourceid, boost::optional<utility::string_t> ie, boost::optional<utility::string_t> googleDomain, boost::optional<double> lat, boost::optional<double> lon, boost::optional<double> radius, boost::optional<utility::string_t> colorScheme, boost::optional<utility::string_t> tbm, boost::optional<utility::string_t> udm, boost::optional<bool> noCache, boost::optional<utility::string_t> asDt, boost::optional<utility::string_t> asEpq, boost::optional<utility::string_t> asEq, boost::optional<utility::string_t> asLq, boost::optional<utility::string_t> asNlo, boost::optional<utility::string_t> asNhi, boost::optional<utility::string_t> asOq, boost::optional<utility::string_t> asQ, boost::optional<utility::string_t> asQdr, boost::optional<utility::string_t> asRq, boost::optional<utility::string_t> asSitesearch, boost::optional<utility::string_t> device, boost::optional<utility::string_t> userAgent, boost::optional<utility::string_t> cr, boost::optional<utility::string_t> ludocid, boost::optional<utility::string_t> lsig, boost::optional<utility::string_t> kgmid, boost::optional<utility::string_t> si, boost::optional<utility::string_t> ibp, boost::optional<utility::string_t> uds, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2981,7 +2981,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleScraperHealthCheckHe
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleSearchSuggestions(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleSearchSuggestions(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3150,7 +3150,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleSearchSuggestions(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<int32_t> num, boost::optional<int32_t> start, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3331,7 +3331,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int32_t> num, boost::optional<int32_t> start, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> device, boost::optional<utility::string_t> userAgent, boost::optional<bool> requireResolvedLinks, boost::optional<utility::string_t> output, boost::optional<utility::string_t> location, boost::optional<utility::string_t> lr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<utility::string_t> uule, boost::optional<int32_t> filter, boost::optional<int32_t> nfpr, boost::optional<utility::string_t> cr, boost::optional<utility::string_t> ludocid, boost::optional<utility::string_t> lsig, boost::optional<utility::string_t> kgmid, boost::optional<utility::string_t> si, boost::optional<utility::string_t> ibp, boost::optional<utility::string_t> uds, boost::optional<bool> aiOverview, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> expandRelatedQuestions, boost::optional<utility::string_t> oq, boost::optional<utility::string_t> sourceid, boost::optional<utility::string_t> ie, boost::optional<utility::string_t> googleDomain, boost::optional<double> lat, boost::optional<double> lon, boost::optional<double> radius, boost::optional<utility::string_t> colorScheme, boost::optional<utility::string_t> tbm, boost::optional<utility::string_t> udm, boost::optional<bool> noCache, boost::optional<utility::string_t> asDt, boost::optional<utility::string_t> asEpq, boost::optional<utility::string_t> asEq, boost::optional<utility::string_t> asLq, boost::optional<utility::string_t> asNlo, boost::optional<utility::string_t> asNhi, boost::optional<utility::string_t> asOq, boost::optional<utility::string_t> asQ, boost::optional<utility::string_t> asQdr, boost::optional<utility::string_t> asRq, boost::optional<utility::string_t> asSitesearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> device, boost::optional<utility::string_t> userAgent, boost::optional<bool> requireResolvedLinks, boost::optional<utility::string_t> output, boost::optional<utility::string_t> location, boost::optional<utility::string_t> lr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<utility::string_t> uule, boost::optional<int64_t> filter, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> cr, boost::optional<utility::string_t> ludocid, boost::optional<utility::string_t> lsig, boost::optional<utility::string_t> kgmid, boost::optional<utility::string_t> si, boost::optional<utility::string_t> ibp, boost::optional<utility::string_t> uds, boost::optional<bool> aiOverview, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> expandRelatedQuestions, boost::optional<utility::string_t> oq, boost::optional<utility::string_t> sourceid, boost::optional<utility::string_t> ie, boost::optional<utility::string_t> googleDomain, boost::optional<double> lat, boost::optional<double> lon, boost::optional<double> radius, boost::optional<utility::string_t> colorScheme, boost::optional<utility::string_t> tbm, boost::optional<utility::string_t> udm, boost::optional<bool> noCache, boost::optional<utility::string_t> asDt, boost::optional<utility::string_t> asEpq, boost::optional<utility::string_t> asEq, boost::optional<utility::string_t> asLq, boost::optional<utility::string_t> asNlo, boost::optional<utility::string_t> asNhi, boost::optional<utility::string_t> asOq, boost::optional<utility::string_t> asQ, boost::optional<utility::string_t> asQdr, boost::optional<utility::string_t> asRq, boost::optional<utility::string_t> asSitesearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3684,7 +3684,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::string_t propertyToken, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::string_t propertyToken, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int64_t> adults, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3867,7 +3867,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> productId, boost::optional<utility::string_t> q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> imageDocid, boost::optional<utility::string_t> headlineOfferDocid, boost::optional<utility::string_t> mid, boost::optional<bool> includeOffers, boost::optional<bool> includeVariants, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> productId, boost::optional<utility::string_t> q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> imageDocid, boost::optional<utility::string_t> headlineOfferDocid, boost::optional<utility::string_t> mid, boost::optional<bool> includeOffers, boost::optional<bool> includeVariants, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4069,7 +4069,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4234,7 +4234,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestOverTime(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestOverTime(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4403,7 +4403,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestOverTime(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleMultiSellerOffersByBarcode(boost::optional<utility::string_t> barcode, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleMultiSellerOffersByBarcode(boost::optional<utility::string_t> barcode, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4581,7 +4581,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleMultiSellerOffersByBarcode
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleNewsByTopic(utility::string_t topic, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<int32_t> maxResults, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleNewsByTopic(utility::string_t topic, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<int64_t> maxResults, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4754,7 +4754,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleNewsByTopic(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googlePatentDetails(utility::string_t patentId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googlePatentDetails(utility::string_t patentId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4915,7 +4915,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googlePatentDetails(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleRelatedTopicsQueries(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleRelatedTopicsQueries(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5233,7 +5233,7 @@ pplx::task<std::shared_ptr<GoogleResolveResponse>> GoogleApi::googleResolve(std:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> imgsz, boost::optional<utility::string_t> imgcolor, boost::optional<utility::string_t> imgtype, boost::optional<utility::string_t> safe, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> imgsz, boost::optional<utility::string_t> imgcolor, boost::optional<utility::string_t> imgtype, boost::optional<utility::string_t> safe, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5426,7 +5426,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::string_t q, boost::optional<utility::string_t> location, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> language, boost::optional<utility::string_t> country, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> jobType, boost::optional<utility::string_t> datePosted, boost::optional<utility::string_t> ltype, boost::optional<utility::string_t> chips, boost::optional<utility::string_t> uds, boost::optional<utility::string_t> uule, boost::optional<utility::string_t> lrad, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::string_t q, boost::optional<utility::string_t> location, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> language, boost::optional<utility::string_t> country, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> jobType, boost::optional<utility::string_t> datePosted, boost::optional<utility::string_t> ltype, boost::optional<utility::string_t> chips, boost::optional<utility::string_t> uds, boost::optional<utility::string_t> uule, boost::optional<utility::string_t> lrad, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5647,7 +5647,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleJobs(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleMapsPlaces(utility::string_t q, boost::optional<utility::string_t> ll, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int32_t> start, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleMapsPlaces(utility::string_t q, boost::optional<utility::string_t> ll, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int64_t> start, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5828,7 +5828,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleMapsPlaces(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleNews(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<int32_t> maxResults, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleNews(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<int64_t> maxResults, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6001,7 +6001,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleNews(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleScholar(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<int32_t> asYlo, boost::optional<int32_t> asYhi, boost::optional<utility::string_t> asSdt, boost::optional<int32_t> page, boost::optional<int32_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleScholar(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<int64_t> asYlo, boost::optional<int64_t> asYhi, boost::optional<utility::string_t> asSdt, boost::optional<int64_t> page, boost::optional<int64_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6186,7 +6186,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleScholar(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6367,7 +6367,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::string_t q, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int32_t> adults, boost::optional<int32_t> children, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> sortBy, boost::optional<int32_t> minPrice, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> hotelClass, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::string_t q, utility::string_t checkIn, utility::string_t checkOut, boost::optional<int64_t> adults, boost::optional<int64_t> children, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> sortBy, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> hotelClass, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6570,7 +6570,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchHotels(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchPatents(utility::string_t q, boost::optional<int32_t> page, boost::optional<int32_t> num, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> inventor, boost::optional<utility::string_t> assignee, boost::optional<utility::string_t> country, boost::optional<utility::string_t> language, boost::optional<utility::string_t> status, boost::optional<utility::string_t> patentType, boost::optional<utility::string_t> before, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchPatents(utility::string_t q, boost::optional<int64_t> page, boost::optional<int64_t> num, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> inventor, boost::optional<utility::string_t> assignee, boost::optional<utility::string_t> country, boost::optional<utility::string_t> language, boost::optional<utility::string_t> status, boost::optional<utility::string_t> patentType, boost::optional<utility::string_t> before, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6775,7 +6775,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchPatents(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<int32_t> minPrice, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6952,7 +6952,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchScholarAuthorProfiles(utility::string_t mauthors, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> afterAuthor, boost::optional<utility::string_t> beforeAuthor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchScholarAuthorProfiles(utility::string_t mauthors, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> afterAuthor, boost::optional<utility::string_t> beforeAuthor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7125,7 +7125,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchScholarAuthorProfile
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingNews(boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<int32_t> maxResults, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingNews(boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<int64_t> maxResults, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7295,7 +7295,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingNews(boost::option
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingSearches(boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingSearches(boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7457,7 +7457,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingSearches(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendsTopicAutocomplete(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tz, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendsTopicAutocomplete(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tz, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

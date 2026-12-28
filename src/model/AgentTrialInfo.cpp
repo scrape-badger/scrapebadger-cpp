@@ -22,7 +22,7 @@ namespace model {
 
 AgentTrialInfo::AgentTrialInfo()
 {
-    m_Credits_remaining = 0;
+    m_Credits_remaining = 0L;
     m_Credits_remainingIsSet = false;
     m_Expires_at = utility::datetime();
     m_Expires_atIsSet = false;
@@ -69,7 +69,7 @@ bool AgentTrialInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("credits_remaining")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCreditsRemaining;
+            int64_t refVal_setCreditsRemaining;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCreditsRemaining);
             setCreditsRemaining(refVal_setCreditsRemaining);
         }
@@ -129,7 +129,7 @@ bool AgentTrialInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("credits_remaining"))))
     {
-        int32_t refVal_setCreditsRemaining;
+        int64_t refVal_setCreditsRemaining;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("credits_remaining"))), refVal_setCreditsRemaining );
         setCreditsRemaining(refVal_setCreditsRemaining);
     }
@@ -148,12 +148,12 @@ bool AgentTrialInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     return ok;
 }
 
-int32_t AgentTrialInfo::getCreditsRemaining() const
+int64_t AgentTrialInfo::getCreditsRemaining() const
 {
     return m_Credits_remaining;
 }
 
-void AgentTrialInfo::setCreditsRemaining(int32_t value)
+void AgentTrialInfo::setCreditsRemaining(int64_t value)
 {
     m_Credits_remaining = value;
     m_Credits_remainingIsSet = true;

@@ -93,11 +93,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNumAccounts() const;
+    int64_t getNumAccounts() const;
     bool numAccountsIsSet() const;
     void unsetNum_accounts();
 
-    void setNumAccounts(int32_t value);
+    void setNumAccounts(int64_t value);
 
     /// <summary>
     /// 
@@ -136,7 +136,7 @@ protected:
     bool m_Monitor_nameIsSet;
     utility::datetime m_Billed_at;
     bool m_Billed_atIsSet;
-    int32_t m_Num_accounts;
+    int64_t m_Num_accounts;
     bool m_Num_accountsIsSet;
     double m_Credits_deducted;
     bool m_Credits_deductedIsSet;

@@ -28,7 +28,7 @@ GitHubAchievement::GitHubAchievement()
     m_ImageIsSet = false;
     m_Link = utility::conversions::to_string_t("");
     m_LinkIsSet = false;
-    m_Count = 0;
+    m_Count = 0L;
     m_CountIsSet = false;
 }
 
@@ -105,7 +105,7 @@ bool GitHubAchievement::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCount;
+            int64_t refVal_setCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCount);
             setCount(refVal_setCount);
         }
@@ -167,7 +167,7 @@ bool GitHubAchievement::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("count"))))
     {
-        int32_t refVal_setCount;
+        int64_t refVal_setCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("count"))), refVal_setCount );
         setCount(refVal_setCount);
     }
@@ -234,12 +234,12 @@ void GitHubAchievement::unsetLink()
 {
     m_LinkIsSet = false;
 }
-int32_t GitHubAchievement::getCount() const
+int64_t GitHubAchievement::getCount() const
 {
     return m_Count;
 }
 
-void GitHubAchievement::setCount(int32_t value)
+void GitHubAchievement::setCount(int64_t value)
 {
     m_Count = value;
     m_CountIsSet = true;

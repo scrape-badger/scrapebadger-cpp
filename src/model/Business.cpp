@@ -38,9 +38,9 @@ Business::Business()
     m_Trust_scoreIsSet = false;
     m_Stars = 0.0;
     m_StarsIsSet = false;
-    m_Review_count = 0;
+    m_Review_count = 0L;
     m_Review_countIsSet = false;
-    m_Review_count_last_12_months = 0;
+    m_Review_count_last_12_months = 0L;
     m_Review_count_last_12_monthsIsSet = false;
     m_Rating_distributionIsSet = false;
     m_CategoriesIsSet = false;
@@ -257,7 +257,7 @@ bool Business::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReviewCount;
+            int64_t refVal_setReviewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCount);
             setReviewCount(refVal_setReviewCount);
         }
@@ -267,7 +267,7 @@ bool Business::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count_last_12_months")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReviewCountLast12Months;
+            int64_t refVal_setReviewCountLast12Months;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCountLast12Months);
             setReviewCountLast12Months(refVal_setReviewCountLast12Months);
         }
@@ -551,13 +551,13 @@ bool Business::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review_count"))))
     {
-        int32_t refVal_setReviewCount;
+        int64_t refVal_setReviewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count"))), refVal_setReviewCount );
         setReviewCount(refVal_setReviewCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review_count_last_12_months"))))
     {
-        int32_t refVal_setReviewCountLast12Months;
+        int64_t refVal_setReviewCountLast12Months;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count_last_12_months"))), refVal_setReviewCountLast12Months );
         setReviewCountLast12Months(refVal_setReviewCountLast12Months);
     }
@@ -796,12 +796,12 @@ void Business::unsetStars()
 {
     m_StarsIsSet = false;
 }
-int32_t Business::getReviewCount() const
+int64_t Business::getReviewCount() const
 {
     return m_Review_count;
 }
 
-void Business::setReviewCount(int32_t value)
+void Business::setReviewCount(int64_t value)
 {
     m_Review_count = value;
     m_Review_countIsSet = true;
@@ -816,12 +816,12 @@ void Business::unsetReview_count()
 {
     m_Review_countIsSet = false;
 }
-int32_t Business::getReviewCountLast12Months() const
+int64_t Business::getReviewCountLast12Months() const
 {
     return m_Review_count_last_12_months;
 }
 
-void Business::setReviewCountLast12Months(int32_t value)
+void Business::setReviewCountLast12Months(int64_t value)
 {
     m_Review_count_last_12_months = value;
     m_Review_count_last_12_monthsIsSet = true;

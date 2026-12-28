@@ -97,11 +97,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getResultCount() const;
+    int64_t getResultCount() const;
     bool resultCountIsSet() const;
     void unsetResult_count();
 
-    void setResultCount(int32_t value);
+    void setResultCount(int64_t value);
 
     /// <summary>
     /// 
@@ -158,7 +158,7 @@ protected:
     bool m_Ui_languageIsSet;
     utility::string_t m_Safe_search;
     bool m_Safe_searchIsSet;
-    int32_t m_Result_count;
+    int64_t m_Result_count;
     bool m_Result_countIsSet;
     std::vector<std::shared_ptr<BraveResult>> m_Results;
     bool m_ResultsIsSet;

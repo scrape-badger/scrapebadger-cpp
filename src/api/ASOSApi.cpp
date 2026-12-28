@@ -35,7 +35,7 @@ ASOSApi::~ASOSApi()
 {
 }
 
-pplx::task<std::shared_ptr<ProductResponse>> ASOSApi::asosGetProductDetail(int32_t productId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<ProductResponse>> ASOSApi::asosGetProductDetail(int64_t productId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -214,7 +214,7 @@ pplx::task<std::shared_ptr<ProductResponse>> ASOSApi::asosGetProductDetail(int32
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<StockResponse>> ASOSApi::asosGetStockAndPrices(utility::string_t productIds, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<StockResponse>> ASOSApi::asosGetStockAndPrices(utility::string_t productIds, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -395,7 +395,7 @@ pplx::task<std::shared_ptr<StockResponse>> ASOSApi::asosGetStockAndPrices(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListCategories(boost::optional<utility::string_t> gender, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListCategories(boost::optional<utility::string_t> gender, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -577,7 +577,7 @@ pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListCategories(boost::optional
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -735,7 +735,7 @@ pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListMarkets(boost::optional<ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListSearchFilters(boost::optional<utility::string_t> query, boost::optional<int32_t> categoryId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListSearchFilters(boost::optional<utility::string_t> query, boost::optional<int64_t> categoryId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -921,7 +921,7 @@ pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosListSearchFilters(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<Portal_api__routers__v1_asos__SearchResponse>> ASOSApi::asosSearchProducts(boost::optional<utility::string_t> query, boost::optional<int32_t> categoryId, boost::optional<int32_t> offset, boost::optional<int32_t> limit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> brand, boost::optional<utility::string_t> colour, boost::optional<utility::string_t> size, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<Portal_api__routers__v1_asos__SearchResponse>> ASOSApi::asosSearchProducts(boost::optional<utility::string_t> query, boost::optional<int64_t> categoryId, boost::optional<int64_t> offset, boost::optional<int64_t> limit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> brand, boost::optional<utility::string_t> colour, boost::optional<utility::string_t> size, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1139,7 +1139,7 @@ pplx::task<std::shared_ptr<Portal_api__routers__v1_asos__SearchResponse>> ASOSAp
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ASOSApi::asosSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> store, boost::optional<utility::string_t> country, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

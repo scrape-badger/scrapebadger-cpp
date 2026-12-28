@@ -70,7 +70,7 @@ public:
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="async">Query form of &#x60;Prefer: respond-async&#x60;: &#x60;true&#x60; or &#x60;1&#x60; (also &#x60;yes&#x60;, &#x60;on&#x60;; &#x60;false&#x60;, &#x60;0&#x60;, &#x60;no&#x60;, &#x60;off&#x60; leave the call synchronous). Waits 25 s unless &#x60;async_wait&#x60; is given. Not sent to the scraper. (optional, default to false)</param>
-    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0)</param>
+    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0L)</param>
     /// <param name="callbackUrl">Query form of &#x60;X-Callback-URL&#x60; (URL-encode it). Implies async; on its own the answer is an immediate &#x60;202&#x60; (wait 0). Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey2">Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     pplx::task<std::shared_ptr<AutoScout24ListingResponse>> autoscout24GetListing(
@@ -81,7 +81,7 @@ public:
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
         boost::optional<bool> async,
-        boost::optional<int32_t> asyncWait,
+        boost::optional<int64_t> asyncWait,
         boost::optional<utility::string_t> callbackUrl,
         boost::optional<utility::string_t> idempotencyKey2
     ) const;
@@ -95,7 +95,7 @@ public:
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="async">Query form of &#x60;Prefer: respond-async&#x60;: &#x60;true&#x60; or &#x60;1&#x60; (also &#x60;yes&#x60;, &#x60;on&#x60;; &#x60;false&#x60;, &#x60;0&#x60;, &#x60;no&#x60;, &#x60;off&#x60; leave the call synchronous). Waits 25 s unless &#x60;async_wait&#x60; is given. Not sent to the scraper. (optional, default to false)</param>
-    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0)</param>
+    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0L)</param>
     /// <param name="callbackUrl">Query form of &#x60;X-Callback-URL&#x60; (URL-encode it). Implies async; on its own the answer is an immediate &#x60;202&#x60; (wait 0). Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey2">Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     pplx::task<std::shared_ptr<AutoScout24MarketsResponse>> autoscout24ListMarkets(
@@ -103,7 +103,7 @@ public:
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
         boost::optional<bool> async,
-        boost::optional<int32_t> asyncWait,
+        boost::optional<int64_t> asyncWait,
         boost::optional<utility::string_t> callbackUrl,
         boost::optional<utility::string_t> idempotencyKey2
     ) const;
@@ -119,7 +119,7 @@ public:
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="async">Query form of &#x60;Prefer: respond-async&#x60;: &#x60;true&#x60; or &#x60;1&#x60; (also &#x60;yes&#x60;, &#x60;on&#x60;; &#x60;false&#x60;, &#x60;0&#x60;, &#x60;no&#x60;, &#x60;off&#x60; leave the call synchronous). Waits 25 s unless &#x60;async_wait&#x60; is given. Not sent to the scraper. (optional, default to false)</param>
-    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0)</param>
+    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0L)</param>
     /// <param name="callbackUrl">Query form of &#x60;X-Callback-URL&#x60; (URL-encode it). Implies async; on its own the answer is an immediate &#x60;202&#x60; (wait 0). Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey2">Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     pplx::task<std::shared_ptr<AutoScout24FiltersResponse>> autoscout24ListSearchFilters(
@@ -129,7 +129,7 @@ public:
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
         boost::optional<bool> async,
-        boost::optional<int32_t> asyncWait,
+        boost::optional<int64_t> asyncWait,
         boost::optional<utility::string_t> callbackUrl,
         boost::optional<utility::string_t> idempotencyKey2
     ) const;
@@ -142,56 +142,56 @@ public:
     /// <param name="market"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="make">Native make slug, e.g. volkswagen or bmw. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="model">Native model slug, e.g. golf. Requires make. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="priceMin"> (optional, default to 0)</param>
-    /// <param name="priceMax"> (optional, default to 0)</param>
-    /// <param name="mileageMin">Kilometres. (optional, default to 0)</param>
-    /// <param name="mileageMax"> (optional, default to 0)</param>
-    /// <param name="yearMin"> (optional, default to 0)</param>
-    /// <param name="yearMax"> (optional, default to 0)</param>
-    /// <param name="powerMin">Engine power in kW. (optional, default to 0)</param>
-    /// <param name="powerMax"> (optional, default to 0)</param>
+    /// <param name="priceMin"> (optional, default to 0L)</param>
+    /// <param name="priceMax"> (optional, default to 0L)</param>
+    /// <param name="mileageMin">Kilometres. (optional, default to 0L)</param>
+    /// <param name="mileageMax"> (optional, default to 0L)</param>
+    /// <param name="yearMin"> (optional, default to 0L)</param>
+    /// <param name="yearMax"> (optional, default to 0L)</param>
+    /// <param name="powerMin">Engine power in kW. (optional, default to 0L)</param>
+    /// <param name="powerMax"> (optional, default to 0L)</param>
     /// <param name="fuelType"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="transmission"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="bodyType"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="sellerType"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="condition"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="zip">Postal code in the requested market. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="radius">Kilometres; requires zip. (optional, default to 0)</param>
+    /// <param name="radius">Kilometres; requires zip. (optional, default to 0L)</param>
     /// <param name="sortBy"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
-    /// <param name="page"> (optional, default to 0)</param>
+    /// <param name="page"> (optional, default to 0L)</param>
     /// <param name="prefer">&#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="xCallbackURL">An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey">1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="async">Query form of &#x60;Prefer: respond-async&#x60;: &#x60;true&#x60; or &#x60;1&#x60; (also &#x60;yes&#x60;, &#x60;on&#x60;; &#x60;false&#x60;, &#x60;0&#x60;, &#x60;no&#x60;, &#x60;off&#x60; leave the call synchronous). Waits 25 s unless &#x60;async_wait&#x60; is given. Not sent to the scraper. (optional, default to false)</param>
-    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0)</param>
+    /// <param name="asyncWait">Seconds (0-120; values outside are clamped) to wait for the result before answering &#x60;202&#x60;. Implies async. Not sent to the scraper. (optional, default to 0L)</param>
     /// <param name="callbackUrl">Query form of &#x60;X-Callback-URL&#x60; (URL-encode it). Implies async; on its own the answer is an immediate &#x60;202&#x60; (wait 0). Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="idempotencyKey2">Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     pplx::task<std::shared_ptr<AutoScout24SearchResponse>> autoscout24SearchVehicles(
         boost::optional<utility::string_t> market,
         boost::optional<utility::string_t> make,
         boost::optional<utility::string_t> model,
-        boost::optional<int32_t> priceMin,
-        boost::optional<int32_t> priceMax,
-        boost::optional<int32_t> mileageMin,
-        boost::optional<int32_t> mileageMax,
-        boost::optional<int32_t> yearMin,
-        boost::optional<int32_t> yearMax,
-        boost::optional<int32_t> powerMin,
-        boost::optional<int32_t> powerMax,
+        boost::optional<int64_t> priceMin,
+        boost::optional<int64_t> priceMax,
+        boost::optional<int64_t> mileageMin,
+        boost::optional<int64_t> mileageMax,
+        boost::optional<int64_t> yearMin,
+        boost::optional<int64_t> yearMax,
+        boost::optional<int64_t> powerMin,
+        boost::optional<int64_t> powerMax,
         boost::optional<utility::string_t> fuelType,
         boost::optional<utility::string_t> transmission,
         boost::optional<utility::string_t> bodyType,
         boost::optional<utility::string_t> sellerType,
         boost::optional<utility::string_t> condition,
         boost::optional<utility::string_t> zip,
-        boost::optional<int32_t> radius,
+        boost::optional<int64_t> radius,
         boost::optional<utility::string_t> sortBy,
-        boost::optional<int32_t> page,
+        boost::optional<int64_t> page,
         boost::optional<utility::string_t> prefer,
         boost::optional<utility::string_t> xCallbackURL,
         boost::optional<utility::string_t> idempotencyKey,
         boost::optional<bool> async,
-        boost::optional<int32_t> asyncWait,
+        boost::optional<int64_t> asyncWait,
         boost::optional<utility::string_t> callbackUrl,
         boost::optional<utility::string_t> idempotencyKey2
     ) const;

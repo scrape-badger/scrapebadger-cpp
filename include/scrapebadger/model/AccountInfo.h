@@ -60,47 +60,47 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCreditsBalance() const;
+    int64_t getCreditsBalance() const;
     bool creditsBalanceIsSet() const;
     void unsetCredits_balance();
 
-    void setCreditsBalance(int32_t value);
+    void setCreditsBalance(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSubscriptionCreditsBalance() const;
+    int64_t getSubscriptionCreditsBalance() const;
     bool subscriptionCreditsBalanceIsSet() const;
     void unsetSubscription_credits_balance();
 
-    void setSubscriptionCreditsBalance(int32_t value);
+    void setSubscriptionCreditsBalance(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalCreditsBalance() const;
+    int64_t getTotalCreditsBalance() const;
     bool totalCreditsBalanceIsSet() const;
     void unsetTotal_credits_balance();
 
-    void setTotalCreditsBalance(int32_t value);
+    void setTotalCreditsBalance(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getMaxConcurrency() const;
+    int64_t getMaxConcurrency() const;
     bool maxConcurrencyIsSet() const;
     void unsetMax_concurrency();
 
-    void setMaxConcurrency(int32_t value);
+    void setMaxConcurrency(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getConcurrentRequests() const;
+    int64_t getConcurrentRequests() const;
     bool concurrentRequestsIsSet() const;
     void unsetConcurrent_requests();
 
-    void setConcurrentRequests(int32_t value);
+    void setConcurrentRequests(int64_t value);
 
     /// <summary>
     /// 
@@ -122,15 +122,15 @@ public:
 
 
 protected:
-    int32_t m_Credits_balance;
+    int64_t m_Credits_balance;
     bool m_Credits_balanceIsSet;
-    int32_t m_Subscription_credits_balance;
+    int64_t m_Subscription_credits_balance;
     bool m_Subscription_credits_balanceIsSet;
-    int32_t m_Total_credits_balance;
+    int64_t m_Total_credits_balance;
     bool m_Total_credits_balanceIsSet;
-    int32_t m_Max_concurrency;
+    int64_t m_Max_concurrency;
     bool m_Max_concurrencyIsSet;
-    int32_t m_Concurrent_requests;
+    int64_t m_Concurrent_requests;
     bool m_Concurrent_requestsIsSet;
     std::shared_ptr<SubscriptionInfo> m_Subscription;
     bool m_SubscriptionIsSet;

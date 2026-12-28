@@ -30,7 +30,7 @@ BillingLogResponse::BillingLogResponse()
     m_Monitor_nameIsSet = false;
     m_Billed_at = utility::datetime();
     m_Billed_atIsSet = false;
-    m_Num_accounts = 0;
+    m_Num_accounts = 0L;
     m_Num_accountsIsSet = false;
     m_Credits_deducted = 0.0;
     m_Credits_deductedIsSet = false;
@@ -139,7 +139,7 @@ bool BillingLogResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("num_accounts")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNumAccounts;
+            int64_t refVal_setNumAccounts;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNumAccounts);
             setNumAccounts(refVal_setNumAccounts);
         }
@@ -253,7 +253,7 @@ bool BillingLogResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multip
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("num_accounts"))))
     {
-        int32_t refVal_setNumAccounts;
+        int64_t refVal_setNumAccounts;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("num_accounts"))), refVal_setNumAccounts );
         setNumAccounts(refVal_setNumAccounts);
     }
@@ -358,12 +358,12 @@ void BillingLogResponse::unsetBilled_at()
 {
     m_Billed_atIsSet = false;
 }
-int32_t BillingLogResponse::getNumAccounts() const
+int64_t BillingLogResponse::getNumAccounts() const
 {
     return m_Num_accounts;
 }
 
-void BillingLogResponse::setNumAccounts(int32_t value)
+void BillingLogResponse::setNumAccounts(int64_t value)
 {
     m_Num_accounts = value;
     m_Num_accountsIsSet = true;

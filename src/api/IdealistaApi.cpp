@@ -35,7 +35,7 @@ IdealistaApi::~IdealistaApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaAgencyByPhone(utility::string_t phone, boost::optional<utility::string_t> market, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<int32_t> page, boost::optional<int32_t> maxItems, boost::optional<bool> includeListings, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaAgencyByPhone(utility::string_t phone, boost::optional<utility::string_t> market, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<int64_t> page, boost::optional<int64_t> maxItems, boost::optional<bool> includeListings, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -218,7 +218,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaAgencyByPhone(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaAgencyProfileListings(utility::string_t shortName, boost::optional<utility::string_t> market, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<int32_t> page, boost::optional<int32_t> maxItems, boost::optional<bool> includeListings, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaAgencyProfileListings(utility::string_t shortName, boost::optional<utility::string_t> market, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<int64_t> page, boost::optional<int64_t> maxItems, boost::optional<bool> includeListings, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -401,7 +401,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaAgencyProfileListing
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaGetListingEngagementStats(utility::string_t propertyCode, boost::optional<utility::string_t> market, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaGetListingEngagementStats(utility::string_t propertyCode, boost::optional<utility::string_t> market, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -568,7 +568,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaGetListingEngagement
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaGetPropertyDetail(utility::string_t propertyCode, boost::optional<utility::string_t> market, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaGetPropertyDetail(utility::string_t propertyCode, boost::optional<utility::string_t> market, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -995,7 +995,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaIdealistaScraperHeal
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1153,7 +1153,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaListMarkets(boost::o
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaResolveLocations(utility::string_t query, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> market, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaResolveLocations(utility::string_t query, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> market, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1330,7 +1330,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaResolveLocations(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaSearchAllBeatsResultCap(utility::string_t location, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> market, boost::optional<int32_t> maxResults, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<double> minSize, boost::optional<double> maxSize, boost::optional<int32_t> minRooms, boost::optional<int32_t> maxRooms, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaSearchAllBeatsResultCap(utility::string_t location, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> market, boost::optional<int64_t> maxResults, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<double> minSize, boost::optional<double> maxSize, boost::optional<int64_t> minRooms, boost::optional<int64_t> maxRooms, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1535,7 +1535,7 @@ pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaSearchAllBeatsResult
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaSearchListings(utility::string_t location, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> market, boost::optional<int32_t> page, boost::optional<int32_t> maxItems, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> sortOrder, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<double> minSize, boost::optional<double> maxSize, boost::optional<int32_t> minRooms, boost::optional<int32_t> maxRooms, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> IdealistaApi::idealistaSearchListings(utility::string_t location, boost::optional<utility::string_t> operation, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> market, boost::optional<int64_t> page, boost::optional<int64_t> maxItems, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> sortOrder, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<double> minSize, boost::optional<double> maxSize, boost::optional<int64_t> minRooms, boost::optional<int64_t> maxRooms, boost::optional<utility::string_t> locale, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

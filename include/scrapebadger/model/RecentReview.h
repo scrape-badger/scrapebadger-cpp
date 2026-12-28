@@ -68,11 +68,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRating() const;
+    int64_t getRating() const;
     bool ratingIsSet() const;
     void unsetRating();
 
-    void setRating(int32_t value);
+    void setRating(int64_t value);
 
     /// <summary>
     /// 
@@ -105,7 +105,7 @@ public:
 protected:
     utility::string_t m_Id;
     bool m_IdIsSet;
-    int32_t m_Rating;
+    int64_t m_Rating;
     bool m_RatingIsSet;
     utility::string_t m_Text;
     bool m_TextIsSet;

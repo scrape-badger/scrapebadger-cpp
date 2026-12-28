@@ -157,11 +157,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getHelpful() const;
+    int64_t getHelpful() const;
     bool helpfulIsSet() const;
     void unsetHelpful();
 
-    void setHelpful(int32_t value);
+    void setHelpful(int64_t value);
 
 
 protected:
@@ -187,7 +187,7 @@ protected:
     bool m_ConsIsSet;
     std::vector<utility::string_t> m_Flags;
     bool m_FlagsIsSet;
-    int32_t m_Helpful;
+    int64_t m_Helpful;
     bool m_HelpfulIsSet;
 };
 

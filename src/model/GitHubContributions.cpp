@@ -22,14 +22,14 @@ namespace model {
 
 GitHubContributions::GitHubContributions()
 {
-    m_Total = 0;
+    m_Total = 0L;
     m_TotalIsSet = false;
     m_CalendarIsSet = false;
     m_FromIsSet = false;
     m_ToIsSet = false;
     m_Activity_overviewIsSet = false;
     m_ActivityIsSet = false;
-    m_Private_contributions = 0;
+    m_Private_contributions = 0L;
     m_Private_contributionsIsSet = false;
     m_Activity_from = utility::conversions::to_string_t("");
     m_Activity_fromIsSet = false;
@@ -111,7 +111,7 @@ bool GitHubContributions::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotal;
+            int64_t refVal_setTotal;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotal);
             setTotal(refVal_setTotal);
         }
@@ -171,7 +171,7 @@ bool GitHubContributions::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("private_contributions")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPrivateContributions;
+            int64_t refVal_setPrivateContributions;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPrivateContributions);
             setPrivateContributions(refVal_setPrivateContributions);
         }
@@ -211,7 +211,7 @@ bool GitHubContributions::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("years")));
         if(!fieldValue.is_null())
         {
-            std::vector<int32_t> refVal_setYears;
+            std::vector<int64_t> refVal_setYears;
             ok &= ModelBase::fromJson(fieldValue, refVal_setYears);
             setYears(refVal_setYears);
         }
@@ -283,7 +283,7 @@ bool GitHubContributions::fromMultiPart(std::shared_ptr<MultipartFormData> multi
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("total"))))
     {
-        int32_t refVal_setTotal;
+        int64_t refVal_setTotal;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total"))), refVal_setTotal );
         setTotal(refVal_setTotal);
     }
@@ -319,7 +319,7 @@ bool GitHubContributions::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("private_contributions"))))
     {
-        int32_t refVal_setPrivateContributions;
+        int64_t refVal_setPrivateContributions;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("private_contributions"))), refVal_setPrivateContributions );
         setPrivateContributions(refVal_setPrivateContributions);
     }
@@ -343,19 +343,19 @@ bool GitHubContributions::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("years"))))
     {
-        std::vector<int32_t> refVal_setYears;
+        std::vector<int64_t> refVal_setYears;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("years"))), refVal_setYears );
         setYears(refVal_setYears);
     }
     return ok;
 }
 
-int32_t GitHubContributions::getTotal() const
+int64_t GitHubContributions::getTotal() const
 {
     return m_Total;
 }
 
-void GitHubContributions::setTotal(int32_t value)
+void GitHubContributions::setTotal(int64_t value)
 {
     m_Total = value;
     m_TotalIsSet = true;
@@ -470,12 +470,12 @@ void GitHubContributions::unsetActivity()
 {
     m_ActivityIsSet = false;
 }
-int32_t GitHubContributions::getPrivateContributions() const
+int64_t GitHubContributions::getPrivateContributions() const
 {
     return m_Private_contributions;
 }
 
-void GitHubContributions::setPrivateContributions(int32_t value)
+void GitHubContributions::setPrivateContributions(int64_t value)
 {
     m_Private_contributions = value;
     m_Private_contributionsIsSet = true;
@@ -550,12 +550,12 @@ void GitHubContributions::unsetPrevious_activity_url()
 {
     m_Previous_activity_urlIsSet = false;
 }
-std::vector<int32_t>& GitHubContributions::getYears()
+std::vector<int64_t>& GitHubContributions::getYears()
 {
     return m_Years;
 }
 
-void GitHubContributions::setYears(std::vector<int32_t> value)
+void GitHubContributions::setYears(std::vector<int64_t> value)
 {
     m_Years = value;
     m_YearsIsSet = true;

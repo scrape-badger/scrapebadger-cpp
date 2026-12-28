@@ -22,7 +22,7 @@ namespace model {
 
 VintedSellerSummary::VintedSellerSummary()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Login = utility::conversions::to_string_t("");
     m_LoginIsSet = false;
@@ -30,11 +30,11 @@ VintedSellerSummary::VintedSellerSummary()
     m_Photo_urlIsSet = false;
     m_Business = false;
     m_BusinessIsSet = false;
-    m_Feedback_count = 0;
+    m_Feedback_count = 0L;
     m_Feedback_countIsSet = false;
     m_Feedback_reputation = 0.0;
     m_Feedback_reputationIsSet = false;
-    m_Item_count = 0;
+    m_Item_count = 0L;
     m_Item_countIsSet = false;
     m_Location = utility::conversions::to_string_t("");
     m_LocationIsSet = false;
@@ -110,7 +110,7 @@ bool VintedSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -150,7 +150,7 @@ bool VintedSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("feedback_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFeedbackCount;
+            int64_t refVal_setFeedbackCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFeedbackCount);
             setFeedbackCount(refVal_setFeedbackCount);
         }
@@ -170,7 +170,7 @@ bool VintedSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("item_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setItemCount;
+            int64_t refVal_setItemCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setItemCount);
             setItemCount(refVal_setItemCount);
         }
@@ -268,7 +268,7 @@ bool VintedSellerSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multi
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -292,7 +292,7 @@ bool VintedSellerSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("feedback_count"))))
     {
-        int32_t refVal_setFeedbackCount;
+        int64_t refVal_setFeedbackCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("feedback_count"))), refVal_setFeedbackCount );
         setFeedbackCount(refVal_setFeedbackCount);
     }
@@ -304,7 +304,7 @@ bool VintedSellerSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("item_count"))))
     {
-        int32_t refVal_setItemCount;
+        int64_t refVal_setItemCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("item_count"))), refVal_setItemCount );
         setItemCount(refVal_setItemCount);
     }
@@ -329,12 +329,12 @@ bool VintedSellerSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     return ok;
 }
 
-int32_t VintedSellerSummary::getId() const
+int64_t VintedSellerSummary::getId() const
 {
     return m_Id;
 }
 
-void VintedSellerSummary::setId(int32_t value)
+void VintedSellerSummary::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -409,12 +409,12 @@ void VintedSellerSummary::unsetBusiness()
 {
     m_BusinessIsSet = false;
 }
-int32_t VintedSellerSummary::getFeedbackCount() const
+int64_t VintedSellerSummary::getFeedbackCount() const
 {
     return m_Feedback_count;
 }
 
-void VintedSellerSummary::setFeedbackCount(int32_t value)
+void VintedSellerSummary::setFeedbackCount(int64_t value)
 {
     m_Feedback_count = value;
     m_Feedback_countIsSet = true;
@@ -449,12 +449,12 @@ void VintedSellerSummary::unsetFeedback_reputation()
 {
     m_Feedback_reputationIsSet = false;
 }
-int32_t VintedSellerSummary::getItemCount() const
+int64_t VintedSellerSummary::getItemCount() const
 {
     return m_Item_count;
 }
 
-void VintedSellerSummary::setItemCount(int32_t value)
+void VintedSellerSummary::setItemCount(int64_t value)
 {
     m_Item_count = value;
     m_Item_countIsSet = true;

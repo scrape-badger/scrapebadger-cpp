@@ -35,7 +35,7 @@ GooglePlayApi::~GooglePlayApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayBrowseACategory(utility::string_t categoryId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<int32_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayBrowseACategory(utility::string_t categoryId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<int64_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -206,7 +206,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayBrowseACategory(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppDetail(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppDetail(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -373,7 +373,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppDetail(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppPermissions(utility::string_t appId, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppPermissions(utility::string_t appId, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -536,7 +536,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppPermissions(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppReviews(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> sort, boost::optional<int32_t> count, boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppReviews(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> sort, boost::optional<int64_t> count, boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -715,7 +715,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppReviews(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetDeveloperApps(utility::string_t developer, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<int32_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetDeveloperApps(utility::string_t developer, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<int64_t> num, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -886,7 +886,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetDeveloperApps(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetSimilarApps(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetSimilarApps(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1053,7 +1053,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetSimilarApps(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayListCategories(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayListCategories(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1211,7 +1211,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayListCategories(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1369,7 +1369,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayListMarkets(boost:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlaySearchApps(utility::string_t query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> price, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlaySearchApps(utility::string_t query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> price, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1542,7 +1542,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlaySearchApps(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayTopCharts(utility::string_t collection, boost::optional<utility::string_t> category, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayTopCharts(utility::string_t collection, boost::optional<utility::string_t> category, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

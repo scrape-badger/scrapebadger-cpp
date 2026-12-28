@@ -68,7 +68,7 @@ bool ValidationError::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("loc")));
         if(!fieldValue.is_null())
         {
-            std::vector<std::shared_ptr<ValidationError_loc_inner>> refVal_setLoc;
+            std::vector<std::shared_ptr<AnyType>> refVal_setLoc;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLoc);
             setLoc(refVal_setLoc);
         }
@@ -128,7 +128,7 @@ bool ValidationError::fromMultiPart(std::shared_ptr<MultipartFormData> multipart
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("loc"))))
     {
-        std::vector<std::shared_ptr<ValidationError_loc_inner>> refVal_setLoc;
+        std::vector<std::shared_ptr<AnyType>> refVal_setLoc;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("loc"))), refVal_setLoc );
         setLoc(refVal_setLoc);
     }
@@ -147,12 +147,12 @@ bool ValidationError::fromMultiPart(std::shared_ptr<MultipartFormData> multipart
     return ok;
 }
 
-std::vector<std::shared_ptr<ValidationError_loc_inner>>& ValidationError::getLoc()
+std::vector<std::shared_ptr<AnyType>>& ValidationError::getLoc()
 {
     return m_Loc;
 }
 
-void ValidationError::setLoc(const std::vector<std::shared_ptr<ValidationError_loc_inner>>& value)
+void ValidationError::setLoc(const std::vector<std::shared_ptr<AnyType>>& value)
 {
     m_Loc = value;
     m_LocIsSet = true;

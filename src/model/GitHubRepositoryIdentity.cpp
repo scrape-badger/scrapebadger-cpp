@@ -31,7 +31,7 @@ GitHubRepositoryIdentity::GitHubRepositoryIdentity()
     m_OwnerIsSet = false;
     m_Is_empty = false;
     m_Is_emptyIsSet = false;
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Node_id = utility::conversions::to_string_t("");
     m_Node_idIsSet = false;
@@ -68,17 +68,17 @@ GitHubRepositoryIdentity::GitHubRepositoryIdentity()
     m_Language_colorIsSet = false;
     m_LicenseIsSet = false;
     m_TopicsIsSet = false;
-    m_Stars = 0;
+    m_Stars = 0L;
     m_StarsIsSet = false;
-    m_Watchers = 0;
+    m_Watchers = 0L;
     m_WatchersIsSet = false;
-    m_Forks = 0;
+    m_Forks = 0L;
     m_ForksIsSet = false;
-    m_Network_count = 0;
+    m_Network_count = 0L;
     m_Network_countIsSet = false;
-    m_Open_issues_count = 0;
+    m_Open_issues_count = 0L;
     m_Open_issues_countIsSet = false;
-    m_Open_pull_requests_count = 0;
+    m_Open_pull_requests_count = 0L;
     m_Open_pull_requests_countIsSet = false;
     m_Open_issues_count_approximate = false;
     m_Open_issues_count_approximateIsSet = false;
@@ -92,33 +92,33 @@ GitHubRepositoryIdentity::GitHubRepositoryIdentity()
     m_Is_open_issues_count_cappedIsSet = false;
     m_Is_open_pull_requests_count_capped = false;
     m_Is_open_pull_requests_count_cappedIsSet = false;
-    m_Open_issues_and_pull_requests_count = 0;
+    m_Open_issues_and_pull_requests_count = 0L;
     m_Open_issues_and_pull_requests_countIsSet = false;
-    m_Commits_count = 0;
+    m_Commits_count = 0L;
     m_Commits_countIsSet = false;
     m_Commits_display = utility::conversions::to_string_t("");
     m_Commits_displayIsSet = false;
     m_Commits_count_approximate = false;
     m_Commits_count_approximateIsSet = false;
-    m_Branches_count = 0;
+    m_Branches_count = 0L;
     m_Branches_countIsSet = false;
     m_Branches_count_approximate = false;
     m_Branches_count_approximateIsSet = false;
-    m_Tags_count = 0;
+    m_Tags_count = 0L;
     m_Tags_countIsSet = false;
-    m_Releases_count = 0;
+    m_Releases_count = 0L;
     m_Releases_countIsSet = false;
-    m_Contributors_count = 0;
+    m_Contributors_count = 0L;
     m_Contributors_countIsSet = false;
     m_Contributors_count_approximate = false;
     m_Contributors_count_approximateIsSet = false;
-    m_Used_by_count = 0;
+    m_Used_by_count = 0L;
     m_Used_by_countIsSet = false;
     m_Used_by_count_approximate = false;
     m_Used_by_count_approximateIsSet = false;
-    m_Security_advisories_count = 0;
+    m_Security_advisories_count = 0L;
     m_Security_advisories_countIsSet = false;
-    m_Files_count = 0;
+    m_Files_count = 0L;
     m_Files_countIsSet = false;
     m_Files_truncated = false;
     m_Files_truncatedIsSet = false;
@@ -150,7 +150,7 @@ GitHubRepositoryIdentity::GitHubRepositoryIdentity()
     m_Web_commit_signoff_requiredIsSet = false;
     m_Pull_request_creation_policy = utility::conversions::to_string_t("");
     m_Pull_request_creation_policyIsSet = false;
-    m_Size_kb = 0;
+    m_Size_kb = 0L;
     m_Size_kbIsSet = false;
     m_Clone_url = utility::conversions::to_string_t("");
     m_Clone_urlIsSet = false;
@@ -164,15 +164,15 @@ GitHubRepositoryIdentity::GitHubRepositoryIdentity()
     m_Archive_urlIsSet = false;
     m_Mirror_url = utility::conversions::to_string_t("");
     m_Mirror_urlIsSet = false;
-    m_Created_at = utility::conversions::to_string_t("");
+    m_Created_at = utility::datetime();
     m_Created_atIsSet = false;
     m_Created_utc = 0.0;
     m_Created_utcIsSet = false;
-    m_Updated_at = utility::conversions::to_string_t("");
+    m_Updated_at = utility::datetime();
     m_Updated_atIsSet = false;
     m_Updated_utc = 0.0;
     m_Updated_utcIsSet = false;
-    m_Pushed_at = utility::conversions::to_string_t("");
+    m_Pushed_at = utility::datetime();
     m_Pushed_atIsSet = false;
     m_Pushed_utc = 0.0;
     m_Pushed_utcIsSet = false;
@@ -575,7 +575,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -785,7 +785,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("stars")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStars;
+            int64_t refVal_setStars;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStars);
             setStars(refVal_setStars);
         }
@@ -795,7 +795,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("watchers")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setWatchers;
+            int64_t refVal_setWatchers;
             ok &= ModelBase::fromJson(fieldValue, refVal_setWatchers);
             setWatchers(refVal_setWatchers);
         }
@@ -805,7 +805,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("forks")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setForks;
+            int64_t refVal_setForks;
             ok &= ModelBase::fromJson(fieldValue, refVal_setForks);
             setForks(refVal_setForks);
         }
@@ -815,7 +815,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("network_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNetworkCount;
+            int64_t refVal_setNetworkCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNetworkCount);
             setNetworkCount(refVal_setNetworkCount);
         }
@@ -825,7 +825,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("open_issues_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOpenIssuesCount;
+            int64_t refVal_setOpenIssuesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOpenIssuesCount);
             setOpenIssuesCount(refVal_setOpenIssuesCount);
         }
@@ -835,7 +835,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("open_pull_requests_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOpenPullRequestsCount;
+            int64_t refVal_setOpenPullRequestsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOpenPullRequestsCount);
             setOpenPullRequestsCount(refVal_setOpenPullRequestsCount);
         }
@@ -905,7 +905,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("open_issues_and_pull_requests_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOpenIssuesAndPullRequestsCount;
+            int64_t refVal_setOpenIssuesAndPullRequestsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOpenIssuesAndPullRequestsCount);
             setOpenIssuesAndPullRequestsCount(refVal_setOpenIssuesAndPullRequestsCount);
         }
@@ -915,7 +915,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("commits_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCommitsCount;
+            int64_t refVal_setCommitsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCommitsCount);
             setCommitsCount(refVal_setCommitsCount);
         }
@@ -945,7 +945,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("branches_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBranchesCount;
+            int64_t refVal_setBranchesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBranchesCount);
             setBranchesCount(refVal_setBranchesCount);
         }
@@ -965,7 +965,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("tags_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTagsCount;
+            int64_t refVal_setTagsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTagsCount);
             setTagsCount(refVal_setTagsCount);
         }
@@ -975,7 +975,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("releases_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReleasesCount;
+            int64_t refVal_setReleasesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReleasesCount);
             setReleasesCount(refVal_setReleasesCount);
         }
@@ -985,7 +985,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("contributors_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setContributorsCount;
+            int64_t refVal_setContributorsCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setContributorsCount);
             setContributorsCount(refVal_setContributorsCount);
         }
@@ -1005,7 +1005,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("used_by_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setUsedByCount;
+            int64_t refVal_setUsedByCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUsedByCount);
             setUsedByCount(refVal_setUsedByCount);
         }
@@ -1025,7 +1025,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("security_advisories_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSecurityAdvisoriesCount;
+            int64_t refVal_setSecurityAdvisoriesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSecurityAdvisoriesCount);
             setSecurityAdvisoriesCount(refVal_setSecurityAdvisoriesCount);
         }
@@ -1035,7 +1035,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("files_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFilesCount;
+            int64_t refVal_setFilesCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFilesCount);
             setFilesCount(refVal_setFilesCount);
         }
@@ -1195,7 +1195,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("size_kb")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSizeKb;
+            int64_t refVal_setSizeKb;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSizeKb);
             setSizeKb(refVal_setSizeKb);
         }
@@ -1265,7 +1265,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("created_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setCreatedAt;
+            utility::datetime refVal_setCreatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCreatedAt);
             setCreatedAt(refVal_setCreatedAt);
         }
@@ -1285,7 +1285,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("updated_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setUpdatedAt;
+            utility::datetime refVal_setUpdatedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUpdatedAt);
             setUpdatedAt(refVal_setUpdatedAt);
         }
@@ -1305,7 +1305,7 @@ bool GitHubRepositoryIdentity::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("pushed_at")));
         if(!fieldValue.is_null())
         {
-            utility::string_t refVal_setPushedAt;
+            utility::datetime refVal_setPushedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPushedAt);
             setPushedAt(refVal_setPushedAt);
         }
@@ -1693,7 +1693,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -1819,37 +1819,37 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("stars"))))
     {
-        int32_t refVal_setStars;
+        int64_t refVal_setStars;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("stars"))), refVal_setStars );
         setStars(refVal_setStars);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("watchers"))))
     {
-        int32_t refVal_setWatchers;
+        int64_t refVal_setWatchers;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("watchers"))), refVal_setWatchers );
         setWatchers(refVal_setWatchers);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("forks"))))
     {
-        int32_t refVal_setForks;
+        int64_t refVal_setForks;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("forks"))), refVal_setForks );
         setForks(refVal_setForks);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("network_count"))))
     {
-        int32_t refVal_setNetworkCount;
+        int64_t refVal_setNetworkCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("network_count"))), refVal_setNetworkCount );
         setNetworkCount(refVal_setNetworkCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("open_issues_count"))))
     {
-        int32_t refVal_setOpenIssuesCount;
+        int64_t refVal_setOpenIssuesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("open_issues_count"))), refVal_setOpenIssuesCount );
         setOpenIssuesCount(refVal_setOpenIssuesCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("open_pull_requests_count"))))
     {
-        int32_t refVal_setOpenPullRequestsCount;
+        int64_t refVal_setOpenPullRequestsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("open_pull_requests_count"))), refVal_setOpenPullRequestsCount );
         setOpenPullRequestsCount(refVal_setOpenPullRequestsCount);
     }
@@ -1891,13 +1891,13 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("open_issues_and_pull_requests_count"))))
     {
-        int32_t refVal_setOpenIssuesAndPullRequestsCount;
+        int64_t refVal_setOpenIssuesAndPullRequestsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("open_issues_and_pull_requests_count"))), refVal_setOpenIssuesAndPullRequestsCount );
         setOpenIssuesAndPullRequestsCount(refVal_setOpenIssuesAndPullRequestsCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("commits_count"))))
     {
-        int32_t refVal_setCommitsCount;
+        int64_t refVal_setCommitsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("commits_count"))), refVal_setCommitsCount );
         setCommitsCount(refVal_setCommitsCount);
     }
@@ -1915,7 +1915,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("branches_count"))))
     {
-        int32_t refVal_setBranchesCount;
+        int64_t refVal_setBranchesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("branches_count"))), refVal_setBranchesCount );
         setBranchesCount(refVal_setBranchesCount);
     }
@@ -1927,19 +1927,19 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("tags_count"))))
     {
-        int32_t refVal_setTagsCount;
+        int64_t refVal_setTagsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("tags_count"))), refVal_setTagsCount );
         setTagsCount(refVal_setTagsCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("releases_count"))))
     {
-        int32_t refVal_setReleasesCount;
+        int64_t refVal_setReleasesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("releases_count"))), refVal_setReleasesCount );
         setReleasesCount(refVal_setReleasesCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("contributors_count"))))
     {
-        int32_t refVal_setContributorsCount;
+        int64_t refVal_setContributorsCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("contributors_count"))), refVal_setContributorsCount );
         setContributorsCount(refVal_setContributorsCount);
     }
@@ -1951,7 +1951,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("used_by_count"))))
     {
-        int32_t refVal_setUsedByCount;
+        int64_t refVal_setUsedByCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("used_by_count"))), refVal_setUsedByCount );
         setUsedByCount(refVal_setUsedByCount);
     }
@@ -1963,13 +1963,13 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("security_advisories_count"))))
     {
-        int32_t refVal_setSecurityAdvisoriesCount;
+        int64_t refVal_setSecurityAdvisoriesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("security_advisories_count"))), refVal_setSecurityAdvisoriesCount );
         setSecurityAdvisoriesCount(refVal_setSecurityAdvisoriesCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("files_count"))))
     {
-        int32_t refVal_setFilesCount;
+        int64_t refVal_setFilesCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("files_count"))), refVal_setFilesCount );
         setFilesCount(refVal_setFilesCount);
     }
@@ -2065,7 +2065,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("size_kb"))))
     {
-        int32_t refVal_setSizeKb;
+        int64_t refVal_setSizeKb;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("size_kb"))), refVal_setSizeKb );
         setSizeKb(refVal_setSizeKb);
     }
@@ -2107,7 +2107,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("created_at"))))
     {
-        utility::string_t refVal_setCreatedAt;
+        utility::datetime refVal_setCreatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("created_at"))), refVal_setCreatedAt );
         setCreatedAt(refVal_setCreatedAt);
     }
@@ -2119,7 +2119,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("updated_at"))))
     {
-        utility::string_t refVal_setUpdatedAt;
+        utility::datetime refVal_setUpdatedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("updated_at"))), refVal_setUpdatedAt );
         setUpdatedAt(refVal_setUpdatedAt);
     }
@@ -2131,7 +2131,7 @@ bool GitHubRepositoryIdentity::fromMultiPart(std::shared_ptr<MultipartFormData> 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("pushed_at"))))
     {
-        utility::string_t refVal_setPushedAt;
+        utility::datetime refVal_setPushedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("pushed_at"))), refVal_setPushedAt );
         setPushedAt(refVal_setPushedAt);
     }
@@ -2244,12 +2244,12 @@ void GitHubRepositoryIdentity::unsetIs_empty()
 {
     m_Is_emptyIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getId() const
+int64_t GitHubRepositoryIdentity::getId() const
 {
     return m_Id;
 }
 
-void GitHubRepositoryIdentity::setId(int32_t value)
+void GitHubRepositoryIdentity::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -2664,12 +2664,12 @@ void GitHubRepositoryIdentity::unsetTopics()
 {
     m_TopicsIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getStars() const
+int64_t GitHubRepositoryIdentity::getStars() const
 {
     return m_Stars;
 }
 
-void GitHubRepositoryIdentity::setStars(int32_t value)
+void GitHubRepositoryIdentity::setStars(int64_t value)
 {
     m_Stars = value;
     m_StarsIsSet = true;
@@ -2684,12 +2684,12 @@ void GitHubRepositoryIdentity::unsetStars()
 {
     m_StarsIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getWatchers() const
+int64_t GitHubRepositoryIdentity::getWatchers() const
 {
     return m_Watchers;
 }
 
-void GitHubRepositoryIdentity::setWatchers(int32_t value)
+void GitHubRepositoryIdentity::setWatchers(int64_t value)
 {
     m_Watchers = value;
     m_WatchersIsSet = true;
@@ -2704,12 +2704,12 @@ void GitHubRepositoryIdentity::unsetWatchers()
 {
     m_WatchersIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getForks() const
+int64_t GitHubRepositoryIdentity::getForks() const
 {
     return m_Forks;
 }
 
-void GitHubRepositoryIdentity::setForks(int32_t value)
+void GitHubRepositoryIdentity::setForks(int64_t value)
 {
     m_Forks = value;
     m_ForksIsSet = true;
@@ -2724,12 +2724,12 @@ void GitHubRepositoryIdentity::unsetForks()
 {
     m_ForksIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getNetworkCount() const
+int64_t GitHubRepositoryIdentity::getNetworkCount() const
 {
     return m_Network_count;
 }
 
-void GitHubRepositoryIdentity::setNetworkCount(int32_t value)
+void GitHubRepositoryIdentity::setNetworkCount(int64_t value)
 {
     m_Network_count = value;
     m_Network_countIsSet = true;
@@ -2744,12 +2744,12 @@ void GitHubRepositoryIdentity::unsetNetwork_count()
 {
     m_Network_countIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getOpenIssuesCount() const
+int64_t GitHubRepositoryIdentity::getOpenIssuesCount() const
 {
     return m_Open_issues_count;
 }
 
-void GitHubRepositoryIdentity::setOpenIssuesCount(int32_t value)
+void GitHubRepositoryIdentity::setOpenIssuesCount(int64_t value)
 {
     m_Open_issues_count = value;
     m_Open_issues_countIsSet = true;
@@ -2764,12 +2764,12 @@ void GitHubRepositoryIdentity::unsetOpen_issues_count()
 {
     m_Open_issues_countIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getOpenPullRequestsCount() const
+int64_t GitHubRepositoryIdentity::getOpenPullRequestsCount() const
 {
     return m_Open_pull_requests_count;
 }
 
-void GitHubRepositoryIdentity::setOpenPullRequestsCount(int32_t value)
+void GitHubRepositoryIdentity::setOpenPullRequestsCount(int64_t value)
 {
     m_Open_pull_requests_count = value;
     m_Open_pull_requests_countIsSet = true;
@@ -2904,12 +2904,12 @@ void GitHubRepositoryIdentity::unsetIs_open_pull_requests_count_capped()
 {
     m_Is_open_pull_requests_count_cappedIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getOpenIssuesAndPullRequestsCount() const
+int64_t GitHubRepositoryIdentity::getOpenIssuesAndPullRequestsCount() const
 {
     return m_Open_issues_and_pull_requests_count;
 }
 
-void GitHubRepositoryIdentity::setOpenIssuesAndPullRequestsCount(int32_t value)
+void GitHubRepositoryIdentity::setOpenIssuesAndPullRequestsCount(int64_t value)
 {
     m_Open_issues_and_pull_requests_count = value;
     m_Open_issues_and_pull_requests_countIsSet = true;
@@ -2924,12 +2924,12 @@ void GitHubRepositoryIdentity::unsetOpen_issues_and_pull_requests_count()
 {
     m_Open_issues_and_pull_requests_countIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getCommitsCount() const
+int64_t GitHubRepositoryIdentity::getCommitsCount() const
 {
     return m_Commits_count;
 }
 
-void GitHubRepositoryIdentity::setCommitsCount(int32_t value)
+void GitHubRepositoryIdentity::setCommitsCount(int64_t value)
 {
     m_Commits_count = value;
     m_Commits_countIsSet = true;
@@ -2984,12 +2984,12 @@ void GitHubRepositoryIdentity::unsetCommits_count_approximate()
 {
     m_Commits_count_approximateIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getBranchesCount() const
+int64_t GitHubRepositoryIdentity::getBranchesCount() const
 {
     return m_Branches_count;
 }
 
-void GitHubRepositoryIdentity::setBranchesCount(int32_t value)
+void GitHubRepositoryIdentity::setBranchesCount(int64_t value)
 {
     m_Branches_count = value;
     m_Branches_countIsSet = true;
@@ -3024,12 +3024,12 @@ void GitHubRepositoryIdentity::unsetBranches_count_approximate()
 {
     m_Branches_count_approximateIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getTagsCount() const
+int64_t GitHubRepositoryIdentity::getTagsCount() const
 {
     return m_Tags_count;
 }
 
-void GitHubRepositoryIdentity::setTagsCount(int32_t value)
+void GitHubRepositoryIdentity::setTagsCount(int64_t value)
 {
     m_Tags_count = value;
     m_Tags_countIsSet = true;
@@ -3044,12 +3044,12 @@ void GitHubRepositoryIdentity::unsetTags_count()
 {
     m_Tags_countIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getReleasesCount() const
+int64_t GitHubRepositoryIdentity::getReleasesCount() const
 {
     return m_Releases_count;
 }
 
-void GitHubRepositoryIdentity::setReleasesCount(int32_t value)
+void GitHubRepositoryIdentity::setReleasesCount(int64_t value)
 {
     m_Releases_count = value;
     m_Releases_countIsSet = true;
@@ -3064,12 +3064,12 @@ void GitHubRepositoryIdentity::unsetReleases_count()
 {
     m_Releases_countIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getContributorsCount() const
+int64_t GitHubRepositoryIdentity::getContributorsCount() const
 {
     return m_Contributors_count;
 }
 
-void GitHubRepositoryIdentity::setContributorsCount(int32_t value)
+void GitHubRepositoryIdentity::setContributorsCount(int64_t value)
 {
     m_Contributors_count = value;
     m_Contributors_countIsSet = true;
@@ -3104,12 +3104,12 @@ void GitHubRepositoryIdentity::unsetContributors_count_approximate()
 {
     m_Contributors_count_approximateIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getUsedByCount() const
+int64_t GitHubRepositoryIdentity::getUsedByCount() const
 {
     return m_Used_by_count;
 }
 
-void GitHubRepositoryIdentity::setUsedByCount(int32_t value)
+void GitHubRepositoryIdentity::setUsedByCount(int64_t value)
 {
     m_Used_by_count = value;
     m_Used_by_countIsSet = true;
@@ -3144,12 +3144,12 @@ void GitHubRepositoryIdentity::unsetUsed_by_count_approximate()
 {
     m_Used_by_count_approximateIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getSecurityAdvisoriesCount() const
+int64_t GitHubRepositoryIdentity::getSecurityAdvisoriesCount() const
 {
     return m_Security_advisories_count;
 }
 
-void GitHubRepositoryIdentity::setSecurityAdvisoriesCount(int32_t value)
+void GitHubRepositoryIdentity::setSecurityAdvisoriesCount(int64_t value)
 {
     m_Security_advisories_count = value;
     m_Security_advisories_countIsSet = true;
@@ -3164,12 +3164,12 @@ void GitHubRepositoryIdentity::unsetSecurity_advisories_count()
 {
     m_Security_advisories_countIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getFilesCount() const
+int64_t GitHubRepositoryIdentity::getFilesCount() const
 {
     return m_Files_count;
 }
 
-void GitHubRepositoryIdentity::setFilesCount(int32_t value)
+void GitHubRepositoryIdentity::setFilesCount(int64_t value)
 {
     m_Files_count = value;
     m_Files_countIsSet = true;
@@ -3484,12 +3484,12 @@ void GitHubRepositoryIdentity::unsetPull_request_creation_policy()
 {
     m_Pull_request_creation_policyIsSet = false;
 }
-int32_t GitHubRepositoryIdentity::getSizeKb() const
+int64_t GitHubRepositoryIdentity::getSizeKb() const
 {
     return m_Size_kb;
 }
 
-void GitHubRepositoryIdentity::setSizeKb(int32_t value)
+void GitHubRepositoryIdentity::setSizeKb(int64_t value)
 {
     m_Size_kb = value;
     m_Size_kbIsSet = true;
@@ -3624,12 +3624,12 @@ void GitHubRepositoryIdentity::unsetMirror_url()
 {
     m_Mirror_urlIsSet = false;
 }
-utility::string_t GitHubRepositoryIdentity::getCreatedAt() const
+utility::datetime GitHubRepositoryIdentity::getCreatedAt() const
 {
     return m_Created_at;
 }
 
-void GitHubRepositoryIdentity::setCreatedAt(const utility::string_t& value)
+void GitHubRepositoryIdentity::setCreatedAt(const utility::datetime& value)
 {
     m_Created_at = value;
     m_Created_atIsSet = true;
@@ -3664,12 +3664,12 @@ void GitHubRepositoryIdentity::unsetCreated_utc()
 {
     m_Created_utcIsSet = false;
 }
-utility::string_t GitHubRepositoryIdentity::getUpdatedAt() const
+utility::datetime GitHubRepositoryIdentity::getUpdatedAt() const
 {
     return m_Updated_at;
 }
 
-void GitHubRepositoryIdentity::setUpdatedAt(const utility::string_t& value)
+void GitHubRepositoryIdentity::setUpdatedAt(const utility::datetime& value)
 {
     m_Updated_at = value;
     m_Updated_atIsSet = true;
@@ -3704,12 +3704,12 @@ void GitHubRepositoryIdentity::unsetUpdated_utc()
 {
     m_Updated_utcIsSet = false;
 }
-utility::string_t GitHubRepositoryIdentity::getPushedAt() const
+utility::datetime GitHubRepositoryIdentity::getPushedAt() const
 {
     return m_Pushed_at;
 }
 
-void GitHubRepositoryIdentity::setPushedAt(const utility::string_t& value)
+void GitHubRepositoryIdentity::setPushedAt(const utility::datetime& value)
 {
     m_Pushed_at = value;
     m_Pushed_atIsSet = true;

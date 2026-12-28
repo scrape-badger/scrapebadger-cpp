@@ -43,7 +43,7 @@ AllegroReview::AllegroReview()
     m_Cons = utility::conversions::to_string_t("");
     m_ConsIsSet = false;
     m_FlagsIsSet = false;
-    m_Helpful = 0;
+    m_Helpful = 0L;
     m_HelpfulIsSet = false;
 }
 
@@ -232,7 +232,7 @@ bool AllegroReview::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("helpful")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setHelpful;
+            int64_t refVal_setHelpful;
             ok &= ModelBase::fromJson(fieldValue, refVal_setHelpful);
             setHelpful(refVal_setHelpful);
         }
@@ -374,7 +374,7 @@ bool AllegroReview::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("helpful"))))
     {
-        int32_t refVal_setHelpful;
+        int64_t refVal_setHelpful;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("helpful"))), refVal_setHelpful );
         setHelpful(refVal_setHelpful);
     }
@@ -601,12 +601,12 @@ void AllegroReview::unsetFlags()
 {
     m_FlagsIsSet = false;
 }
-int32_t AllegroReview::getHelpful() const
+int64_t AllegroReview::getHelpful() const
 {
     return m_Helpful;
 }
 
-void AllegroReview::setHelpful(int32_t value)
+void AllegroReview::setHelpful(int64_t value)
 {
     m_Helpful = value;
     m_HelpfulIsSet = true;

@@ -63,11 +63,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotal() const;
+    int64_t getTotal() const;
     bool totalIsSet() const;
     void unsetTotal();
 
-    void setTotal(int32_t value);
+    void setTotal(int64_t value);
 
     /// <summary>
     /// 
@@ -117,11 +117,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPrivateContributions() const;
+    int64_t getPrivateContributions() const;
     bool privateContributionsIsSet() const;
     void unsetPrivate_contributions();
 
-    void setPrivateContributions(int32_t value);
+    void setPrivateContributions(int64_t value);
 
     /// <summary>
     /// 
@@ -153,15 +153,15 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<int32_t>& getYears();
+    std::vector<int64_t>& getYears();
     bool yearsIsSet() const;
     void unsetYears();
 
-    void setYears(std::vector<int32_t> value);
+    void setYears(std::vector<int64_t> value);
 
 
 protected:
-    int32_t m_Total;
+    int64_t m_Total;
     bool m_TotalIsSet;
     std::vector<std::shared_ptr<GitHubCalendarDay>> m_Calendar;
     bool m_CalendarIsSet;
@@ -173,7 +173,7 @@ protected:
     bool m_Activity_overviewIsSet;
     std::vector<std::shared_ptr<GitHubActivityBlock>> m_Activity;
     bool m_ActivityIsSet;
-    int32_t m_Private_contributions;
+    int64_t m_Private_contributions;
     bool m_Private_contributionsIsSet;
     utility::string_t m_Activity_from;
     bool m_Activity_fromIsSet;
@@ -181,7 +181,7 @@ protected:
     bool m_Activity_toIsSet;
     utility::string_t m_Previous_activity_url;
     bool m_Previous_activity_urlIsSet;
-    std::vector<int32_t> m_Years;
+    std::vector<int64_t> m_Years;
     bool m_YearsIsSet;
 };
 

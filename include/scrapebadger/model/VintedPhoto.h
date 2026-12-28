@@ -57,11 +57,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -93,20 +93,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getWidth() const;
+    int64_t getWidth() const;
     bool widthIsSet() const;
     void unsetWidth();
 
-    void setWidth(int32_t value);
+    void setWidth(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getHeight() const;
+    int64_t getHeight() const;
     bool heightIsSet() const;
     void unsetHeight();
 
-    void setHeight(int32_t value);
+    void setHeight(int64_t value);
 
     /// <summary>
     /// 
@@ -119,7 +119,7 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Url;
     bool m_UrlIsSet;
@@ -127,9 +127,9 @@ protected:
     bool m_Dominant_colorIsSet;
     bool m_Is_main;
     bool m_Is_mainIsSet;
-    int32_t m_Width;
+    int64_t m_Width;
     bool m_WidthIsSet;
-    int32_t m_Height;
+    int64_t m_Height;
     bool m_HeightIsSet;
     utility::string_t m_Full_size_url;
     bool m_Full_size_urlIsSet;

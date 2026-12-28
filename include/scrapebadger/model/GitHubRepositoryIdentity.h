@@ -109,11 +109,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -298,56 +298,56 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getStars() const;
+    int64_t getStars() const;
     bool starsIsSet() const;
     void unsetStars();
 
-    void setStars(int32_t value);
+    void setStars(int64_t value);
 
     /// <summary>
-    /// 
+    /// Actual subscribers, not REST watchers_count&#39;s star alias.
     /// </summary>
-    int32_t getWatchers() const;
+    int64_t getWatchers() const;
     bool watchersIsSet() const;
     void unsetWatchers();
 
-    void setWatchers(int32_t value);
+    void setWatchers(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getForks() const;
+    int64_t getForks() const;
     bool forksIsSet() const;
     void unsetForks();
 
-    void setForks(int32_t value);
+    void setForks(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNetworkCount() const;
+    int64_t getNetworkCount() const;
     bool networkCountIsSet() const;
     void unsetNetwork_count();
 
-    void setNetworkCount(int32_t value);
+    void setNetworkCount(int64_t value);
 
     /// <summary>
-    /// 
+    /// Website issue badge, excluding pull requests.
     /// </summary>
-    int32_t getOpenIssuesCount() const;
+    int64_t getOpenIssuesCount() const;
     bool openIssuesCountIsSet() const;
     void unsetOpen_issues_count();
 
-    void setOpenIssuesCount(int32_t value);
+    void setOpenIssuesCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getOpenPullRequestsCount() const;
+    int64_t getOpenPullRequestsCount() const;
     bool openPullRequestsCountIsSet() const;
     void unsetOpen_pull_requests_count();
 
-    void setOpenPullRequestsCount(int32_t value);
+    void setOpenPullRequestsCount(int64_t value);
 
     /// <summary>
     /// 
@@ -404,22 +404,22 @@ public:
     void setIsOpenPullRequestsCountCapped(bool value);
 
     /// <summary>
-    /// 
+    /// Combined public REST count, when available.
     /// </summary>
-    int32_t getOpenIssuesAndPullRequestsCount() const;
+    int64_t getOpenIssuesAndPullRequestsCount() const;
     bool openIssuesAndPullRequestsCountIsSet() const;
     void unsetOpen_issues_and_pull_requests_count();
 
-    void setOpenIssuesAndPullRequestsCount(int32_t value);
+    void setOpenIssuesAndPullRequestsCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCommitsCount() const;
+    int64_t getCommitsCount() const;
     bool commitsCountIsSet() const;
     void unsetCommits_count();
 
-    void setCommitsCount(int32_t value);
+    void setCommitsCount(int64_t value);
 
     /// <summary>
     /// 
@@ -442,11 +442,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBranchesCount() const;
+    int64_t getBranchesCount() const;
     bool branchesCountIsSet() const;
     void unsetBranches_count();
 
-    void setBranchesCount(int32_t value);
+    void setBranchesCount(int64_t value);
 
     /// <summary>
     /// 
@@ -460,29 +460,29 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTagsCount() const;
+    int64_t getTagsCount() const;
     bool tagsCountIsSet() const;
     void unsetTags_count();
 
-    void setTagsCount(int32_t value);
+    void setTagsCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReleasesCount() const;
+    int64_t getReleasesCount() const;
     bool releasesCountIsSet() const;
     void unsetReleases_count();
 
-    void setReleasesCount(int32_t value);
+    void setReleasesCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getContributorsCount() const;
+    int64_t getContributorsCount() const;
     bool contributorsCountIsSet() const;
     void unsetContributors_count();
 
-    void setContributorsCount(int32_t value);
+    void setContributorsCount(int64_t value);
 
     /// <summary>
     /// 
@@ -496,11 +496,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getUsedByCount() const;
+    int64_t getUsedByCount() const;
     bool usedByCountIsSet() const;
     void unsetUsed_by_count();
 
-    void setUsedByCount(int32_t value);
+    void setUsedByCount(int64_t value);
 
     /// <summary>
     /// 
@@ -514,20 +514,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSecurityAdvisoriesCount() const;
+    int64_t getSecurityAdvisoriesCount() const;
     bool securityAdvisoriesCountIsSet() const;
     void unsetSecurity_advisories_count();
 
-    void setSecurityAdvisoriesCount(int32_t value);
+    void setSecurityAdvisoriesCount(int64_t value);
 
     /// <summary>
-    /// 
+    /// Root entries, including directories; not a recursive file count.
     /// </summary>
-    int32_t getFilesCount() const;
+    int64_t getFilesCount() const;
     bool filesCountIsSet() const;
     void unsetFiles_count();
 
-    void setFilesCount(int32_t value);
+    void setFilesCount(int64_t value);
 
     /// <summary>
     /// 
@@ -667,11 +667,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSizeKb() const;
+    int64_t getSizeKb() const;
     bool sizeKbIsSet() const;
     void unsetSize_kb();
 
-    void setSizeKb(int32_t value);
+    void setSizeKb(int64_t value);
 
     /// <summary>
     /// 
@@ -730,11 +730,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getCreatedAt() const;
+    utility::datetime getCreatedAt() const;
     bool createdAtIsSet() const;
     void unsetCreated_at();
 
-    void setCreatedAt(const utility::string_t& value);
+    void setCreatedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -748,11 +748,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getUpdatedAt() const;
+    utility::datetime getUpdatedAt() const;
     bool updatedAtIsSet() const;
     void unsetUpdated_at();
 
-    void setUpdatedAt(const utility::string_t& value);
+    void setUpdatedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -766,11 +766,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getPushedAt() const;
+    utility::datetime getPushedAt() const;
     bool pushedAtIsSet() const;
     void unsetPushed_at();
 
-    void setPushedAt(const utility::string_t& value);
+    void setPushedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -793,7 +793,7 @@ protected:
     bool m_OwnerIsSet;
     bool m_Is_empty;
     bool m_Is_emptyIsSet;
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Node_id;
     bool m_Node_idIsSet;
@@ -835,17 +835,17 @@ protected:
     bool m_LicenseIsSet;
     std::vector<utility::string_t> m_Topics;
     bool m_TopicsIsSet;
-    int32_t m_Stars;
+    int64_t m_Stars;
     bool m_StarsIsSet;
-    int32_t m_Watchers;
+    int64_t m_Watchers;
     bool m_WatchersIsSet;
-    int32_t m_Forks;
+    int64_t m_Forks;
     bool m_ForksIsSet;
-    int32_t m_Network_count;
+    int64_t m_Network_count;
     bool m_Network_countIsSet;
-    int32_t m_Open_issues_count;
+    int64_t m_Open_issues_count;
     bool m_Open_issues_countIsSet;
-    int32_t m_Open_pull_requests_count;
+    int64_t m_Open_pull_requests_count;
     bool m_Open_pull_requests_countIsSet;
     bool m_Open_issues_count_approximate;
     bool m_Open_issues_count_approximateIsSet;
@@ -859,33 +859,33 @@ protected:
     bool m_Is_open_issues_count_cappedIsSet;
     bool m_Is_open_pull_requests_count_capped;
     bool m_Is_open_pull_requests_count_cappedIsSet;
-    int32_t m_Open_issues_and_pull_requests_count;
+    int64_t m_Open_issues_and_pull_requests_count;
     bool m_Open_issues_and_pull_requests_countIsSet;
-    int32_t m_Commits_count;
+    int64_t m_Commits_count;
     bool m_Commits_countIsSet;
     utility::string_t m_Commits_display;
     bool m_Commits_displayIsSet;
     bool m_Commits_count_approximate;
     bool m_Commits_count_approximateIsSet;
-    int32_t m_Branches_count;
+    int64_t m_Branches_count;
     bool m_Branches_countIsSet;
     bool m_Branches_count_approximate;
     bool m_Branches_count_approximateIsSet;
-    int32_t m_Tags_count;
+    int64_t m_Tags_count;
     bool m_Tags_countIsSet;
-    int32_t m_Releases_count;
+    int64_t m_Releases_count;
     bool m_Releases_countIsSet;
-    int32_t m_Contributors_count;
+    int64_t m_Contributors_count;
     bool m_Contributors_countIsSet;
     bool m_Contributors_count_approximate;
     bool m_Contributors_count_approximateIsSet;
-    int32_t m_Used_by_count;
+    int64_t m_Used_by_count;
     bool m_Used_by_countIsSet;
     bool m_Used_by_count_approximate;
     bool m_Used_by_count_approximateIsSet;
-    int32_t m_Security_advisories_count;
+    int64_t m_Security_advisories_count;
     bool m_Security_advisories_countIsSet;
-    int32_t m_Files_count;
+    int64_t m_Files_count;
     bool m_Files_countIsSet;
     bool m_Files_truncated;
     bool m_Files_truncatedIsSet;
@@ -917,7 +917,7 @@ protected:
     bool m_Web_commit_signoff_requiredIsSet;
     utility::string_t m_Pull_request_creation_policy;
     bool m_Pull_request_creation_policyIsSet;
-    int32_t m_Size_kb;
+    int64_t m_Size_kb;
     bool m_Size_kbIsSet;
     utility::string_t m_Clone_url;
     bool m_Clone_urlIsSet;
@@ -931,15 +931,15 @@ protected:
     bool m_Archive_urlIsSet;
     utility::string_t m_Mirror_url;
     bool m_Mirror_urlIsSet;
-    utility::string_t m_Created_at;
+    utility::datetime m_Created_at;
     bool m_Created_atIsSet;
     double m_Created_utc;
     bool m_Created_utcIsSet;
-    utility::string_t m_Updated_at;
+    utility::datetime m_Updated_at;
     bool m_Updated_atIsSet;
     double m_Updated_utc;
     bool m_Updated_utcIsSet;
-    utility::string_t m_Pushed_at;
+    utility::datetime m_Pushed_at;
     bool m_Pushed_atIsSet;
     double m_Pushed_utc;
     bool m_Pushed_utcIsSet;

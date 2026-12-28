@@ -35,7 +35,7 @@ AppStoreApi::~AppStoreApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetAppDetail(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<bool> includeExtras, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetAppDetail(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> lang, boost::optional<bool> includeExtras, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -206,7 +206,7 @@ pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetAppDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetAppReviews(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetAppReviews(utility::string_t appId, boost::optional<utility::string_t> country, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -377,7 +377,7 @@ pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetAppReviews(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetDeveloperApps(utility::string_t artistId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetDeveloperApps(utility::string_t artistId, boost::optional<utility::string_t> country, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -540,7 +540,7 @@ pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreGetDeveloperApps(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreListGenres(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreListGenres(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -698,7 +698,7 @@ pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreListGenres(boost::opti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -856,7 +856,7 @@ pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreListMarkets(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreSearchApps(utility::string_t query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> entity, boost::optional<int32_t> limit, boost::optional<int32_t> offset, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreSearchApps(utility::string_t query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> entity, boost::optional<int64_t> limit, boost::optional<int64_t> offset, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1037,7 +1037,7 @@ pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreSearchApps(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreTopCharts(boost::optional<utility::string_t> country, boost::optional<utility::string_t> type, boost::optional<int32_t> genre, boost::optional<int32_t> limit, boost::optional<utility::string_t> entity, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AppStoreApi::appStoreTopCharts(boost::optional<utility::string_t> country, boost::optional<utility::string_t> type, boost::optional<int64_t> genre, boost::optional<int64_t> limit, boost::optional<utility::string_t> entity, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

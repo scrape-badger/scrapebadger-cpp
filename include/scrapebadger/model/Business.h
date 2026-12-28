@@ -118,7 +118,7 @@ public:
     void setLogoUrl(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// TrustScore, 1.0-5.0.
     /// </summary>
     double getTrustScore() const;
     bool trustScoreIsSet() const;
@@ -127,7 +127,7 @@ public:
     void setTrustScore(double value);
 
     /// <summary>
-    /// 
+    /// Star rating shown, in half stars.
     /// </summary>
     double getStars() const;
     bool starsIsSet() const;
@@ -138,20 +138,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReviewCount() const;
+    int64_t getReviewCount() const;
     bool reviewCountIsSet() const;
     void unsetReview_count();
 
-    void setReviewCount(int32_t value);
+    void setReviewCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReviewCountLast12Months() const;
+    int64_t getReviewCountLast12Months() const;
     bool reviewCountLast12MonthsIsSet() const;
     void unsetReview_count_last_12_months();
 
-    void setReviewCountLast12Months(int32_t value);
+    void setReviewCountLast12Months(int64_t value);
 
     /// <summary>
     /// 
@@ -279,9 +279,9 @@ protected:
     bool m_Trust_scoreIsSet;
     double m_Stars;
     bool m_StarsIsSet;
-    int32_t m_Review_count;
+    int64_t m_Review_count;
     bool m_Review_countIsSet;
-    int32_t m_Review_count_last_12_months;
+    int64_t m_Review_count_last_12_months;
     bool m_Review_count_last_12_monthsIsSet;
     std::shared_ptr<RatingDistribution> m_Rating_distribution;
     bool m_Rating_distributionIsSet;

@@ -57,11 +57,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -111,11 +111,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFeedbackCount() const;
+    int64_t getFeedbackCount() const;
     bool feedbackCountIsSet() const;
     void unsetFeedback_count();
 
-    void setFeedbackCount(int32_t value);
+    void setFeedbackCount(int64_t value);
 
     /// <summary>
     /// 
@@ -129,65 +129,65 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPositiveFeedbackCount() const;
+    int64_t getPositiveFeedbackCount() const;
     bool positiveFeedbackCountIsSet() const;
     void unsetPositive_feedback_count();
 
-    void setPositiveFeedbackCount(int32_t value);
+    void setPositiveFeedbackCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNeutralFeedbackCount() const;
+    int64_t getNeutralFeedbackCount() const;
     bool neutralFeedbackCountIsSet() const;
     void unsetNeutral_feedback_count();
 
-    void setNeutralFeedbackCount(int32_t value);
+    void setNeutralFeedbackCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNegativeFeedbackCount() const;
+    int64_t getNegativeFeedbackCount() const;
     bool negativeFeedbackCountIsSet() const;
     void unsetNegative_feedback_count();
 
-    void setNegativeFeedbackCount(int32_t value);
+    void setNegativeFeedbackCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getItemCount() const;
+    int64_t getItemCount() const;
     bool itemCountIsSet() const;
     void unsetItem_count();
 
-    void setItemCount(int32_t value);
+    void setItemCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalItemsCount() const;
+    int64_t getTotalItemsCount() const;
     bool totalItemsCountIsSet() const;
     void unsetTotal_items_count();
 
-    void setTotalItemsCount(int32_t value);
+    void setTotalItemsCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFollowersCount() const;
+    int64_t getFollowersCount() const;
     bool followersCountIsSet() const;
     void unsetFollowers_count();
 
-    void setFollowersCount(int32_t value);
+    void setFollowersCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFollowingCount() const;
+    int64_t getFollowingCount() const;
     bool followingCountIsSet() const;
     void unsetFollowing_count();
 
-    void setFollowingCount(int32_t value);
+    void setFollowingCount(int64_t value);
 
     /// <summary>
     /// 
@@ -236,7 +236,7 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Login;
     bool m_LoginIsSet;
@@ -248,23 +248,23 @@ protected:
     bool m_Country_codeIsSet;
     utility::string_t m_City;
     bool m_CityIsSet;
-    int32_t m_Feedback_count;
+    int64_t m_Feedback_count;
     bool m_Feedback_countIsSet;
     double m_Feedback_reputation;
     bool m_Feedback_reputationIsSet;
-    int32_t m_Positive_feedback_count;
+    int64_t m_Positive_feedback_count;
     bool m_Positive_feedback_countIsSet;
-    int32_t m_Neutral_feedback_count;
+    int64_t m_Neutral_feedback_count;
     bool m_Neutral_feedback_countIsSet;
-    int32_t m_Negative_feedback_count;
+    int64_t m_Negative_feedback_count;
     bool m_Negative_feedback_countIsSet;
-    int32_t m_Item_count;
+    int64_t m_Item_count;
     bool m_Item_countIsSet;
-    int32_t m_Total_items_count;
+    int64_t m_Total_items_count;
     bool m_Total_items_countIsSet;
-    int32_t m_Followers_count;
+    int64_t m_Followers_count;
     bool m_Followers_countIsSet;
-    int32_t m_Following_count;
+    int64_t m_Following_count;
     bool m_Following_countIsSet;
     bool m_Is_online;
     bool m_Is_onlineIsSet;

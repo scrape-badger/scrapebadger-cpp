@@ -21,9 +21,9 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
 #include <map>
-#include "scrapebadger/model/BatchItem_query_value.h"
 
 namespace org {
 namespace openapitools {
@@ -77,11 +77,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>>& getQuery();
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getQuery();
     bool queryIsSet() const;
     void unsetQuery();
 
-    void setQuery(const std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>>& value);
+    void setQuery(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
 
 protected:
@@ -89,7 +89,7 @@ protected:
     bool m_MethodIsSet;
     utility::string_t m_Path;
     bool m_PathIsSet;
-    std::map<utility::string_t, std::shared_ptr<BatchItem_query_value>> m_Query;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Query;
     bool m_QueryIsSet;
 };
 

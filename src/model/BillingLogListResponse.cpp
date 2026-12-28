@@ -23,11 +23,11 @@ namespace model {
 BillingLogListResponse::BillingLogListResponse()
 {
     m_LogsIsSet = false;
-    m_Total = 0;
+    m_Total = 0L;
     m_TotalIsSet = false;
-    m_Page = 0;
+    m_Page = 0L;
     m_PageIsSet = false;
-    m_Page_size = 0;
+    m_Page_size = 0L;
     m_Page_sizeIsSet = false;
 }
 
@@ -84,7 +84,7 @@ bool BillingLogListResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotal;
+            int64_t refVal_setTotal;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotal);
             setTotal(refVal_setTotal);
         }
@@ -94,7 +94,7 @@ bool BillingLogListResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPage;
+            int64_t refVal_setPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPage);
             setPage(refVal_setPage);
         }
@@ -104,7 +104,7 @@ bool BillingLogListResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page_size")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPageSize;
+            int64_t refVal_setPageSize;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPageSize);
             setPageSize(refVal_setPageSize);
         }
@@ -154,19 +154,19 @@ bool BillingLogListResponse::fromMultiPart(std::shared_ptr<MultipartFormData> mu
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total"))))
     {
-        int32_t refVal_setTotal;
+        int64_t refVal_setTotal;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total"))), refVal_setTotal );
         setTotal(refVal_setTotal);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page"))))
     {
-        int32_t refVal_setPage;
+        int64_t refVal_setPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page"))), refVal_setPage );
         setPage(refVal_setPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page_size"))))
     {
-        int32_t refVal_setPageSize;
+        int64_t refVal_setPageSize;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page_size"))), refVal_setPageSize );
         setPageSize(refVal_setPageSize);
     }
@@ -193,12 +193,12 @@ void BillingLogListResponse::unsetLogs()
 {
     m_LogsIsSet = false;
 }
-int32_t BillingLogListResponse::getTotal() const
+int64_t BillingLogListResponse::getTotal() const
 {
     return m_Total;
 }
 
-void BillingLogListResponse::setTotal(int32_t value)
+void BillingLogListResponse::setTotal(int64_t value)
 {
     m_Total = value;
     m_TotalIsSet = true;
@@ -213,12 +213,12 @@ void BillingLogListResponse::unsetTotal()
 {
     m_TotalIsSet = false;
 }
-int32_t BillingLogListResponse::getPage() const
+int64_t BillingLogListResponse::getPage() const
 {
     return m_Page;
 }
 
-void BillingLogListResponse::setPage(int32_t value)
+void BillingLogListResponse::setPage(int64_t value)
 {
     m_Page = value;
     m_PageIsSet = true;
@@ -233,12 +233,12 @@ void BillingLogListResponse::unsetPage()
 {
     m_PageIsSet = false;
 }
-int32_t BillingLogListResponse::getPageSize() const
+int64_t BillingLogListResponse::getPageSize() const
 {
     return m_Page_size;
 }
 
-void BillingLogListResponse::setPageSize(int32_t value)
+void BillingLogListResponse::setPageSize(int64_t value)
 {
     m_Page_size = value;
     m_Page_sizeIsSet = true;

@@ -21,32 +21,18 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/model/Brandname.h"
-#include "scrapebadger/model/Isrestockingsoon.h"
-#include "scrapebadger/model/Brandid.h"
-#include "scrapebadger/model/Colourwayid.h"
 #include "scrapebadger/AnyType.h"
-#include "scrapebadger/model/Product_price.h"
 #include "scrapebadger/model/Variant.h"
-#include "scrapebadger/model/Imageurl.h"
-#include "scrapebadger/model/Ratings.h"
-#include <vector>
-#include "scrapebadger/model/Gender.h"
-#include "scrapebadger/model/Isinstock.h"
-#include "scrapebadger/model/Url.h"
-#include "scrapebadger/model/Colour.h"
-#include "scrapebadger/model/Issellingfast.h"
-#include "scrapebadger/model/Description_1.h"
-#include "scrapebadger/model/Productcode.h"
+#include "scrapebadger/model/Price.h"
 #include <cpprest/details/basic_types.h>
 #include <map>
+#include <vector>
 
 namespace org {
 namespace openapitools {
 namespace client {
 namespace model {
 
-class Product_price;
 
 
 /// <summary>
@@ -76,11 +62,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -94,74 +80,74 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Productcode> getProductCode() const;
+    std::shared_ptr<AnyType> getProductCode() const;
     bool productCodeIsSet() const;
     void unsetProductCode();
 
-    void setProductCode(const std::shared_ptr<Productcode>& value);
+    void setProductCode(const std::shared_ptr<AnyType>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Brandname> getBrandName() const;
+    utility::string_t getBrandName() const;
     bool brandNameIsSet() const;
     void unsetBrandName();
 
-    void setBrandName(const std::shared_ptr<Brandname>& value);
+    void setBrandName(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Brandid> getBrandId() const;
+    int64_t getBrandId() const;
     bool brandIdIsSet() const;
     void unsetBrandId();
 
-    void setBrandId(const std::shared_ptr<Brandid>& value);
+    void setBrandId(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Colour> getColour() const;
+    utility::string_t getColour() const;
     bool colourIsSet() const;
     void unsetColour();
 
-    void setColour(const std::shared_ptr<Colour>& value);
+    void setColour(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Colourwayid> getColourWayId() const;
+    int64_t getColourWayId() const;
     bool colourWayIdIsSet() const;
     void unsetColourWayId();
 
-    void setColourWayId(const std::shared_ptr<Colourwayid>& value);
+    void setColourWayId(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Product_price> getPrice() const;
+    std::shared_ptr<Price> getPrice() const;
     bool priceIsSet() const;
     void unsetPrice();
 
-    void setPrice(const std::shared_ptr<Product_price>& value);
+    void setPrice(const std::shared_ptr<Price>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Url> getUrl() const;
+    utility::string_t getUrl() const;
     bool urlIsSet() const;
     void unsetUrl();
 
-    void setUrl(const std::shared_ptr<Url>& value);
+    void setUrl(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Imageurl> getImageUrl() const;
+    utility::string_t getImageUrl() const;
     bool imageUrlIsSet() const;
     void unsetImageUrl();
 
-    void setImageUrl(const std::shared_ptr<Imageurl>& value);
+    void setImageUrl(const utility::string_t& value);
 
     /// <summary>
     /// 
@@ -193,56 +179,56 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Issellingfast> getIsSellingFast() const;
+    bool isIsSellingFast() const;
     bool isSellingFastIsSet() const;
     void unsetIsSellingFast();
 
-    void setIsSellingFast(const std::shared_ptr<Issellingfast>& value);
+    void setIsSellingFast(bool value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Isrestockingsoon> getIsRestockingSoon() const;
+    bool isIsRestockingSoon() const;
     bool isRestockingSoonIsSet() const;
     void unsetIsRestockingSoon();
 
-    void setIsRestockingSoon(const std::shared_ptr<Isrestockingsoon>& value);
+    void setIsRestockingSoon(bool value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Isinstock> getIsInStock() const;
+    bool isIsInStock() const;
     bool isInStockIsSet() const;
     void unsetIsInStock();
 
-    void setIsInStock(const std::shared_ptr<Isinstock>& value);
+    void setIsInStock(bool value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Gender> getGender() const;
+    utility::string_t getGender() const;
     bool genderIsSet() const;
     void unsetGender();
 
-    void setGender(const std::shared_ptr<Gender>& value);
+    void setGender(const utility::string_t& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Description_1> getDescription() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getDescription();
     bool descriptionIsSet() const;
     void unsetDescription();
 
-    void setDescription(const std::shared_ptr<Description_1>& value);
+    void setDescription(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
     /// </summary>
-    std::shared_ptr<Ratings> getRatings() const;
+    std::map<utility::string_t, std::shared_ptr<AnyType>>& getRatings();
     bool ratingsIsSet() const;
     void unsetRatings();
 
-    void setRatings(const std::shared_ptr<Ratings>& value);
+    void setRatings(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
@@ -255,25 +241,25 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Name;
     bool m_NameIsSet;
-    std::shared_ptr<Productcode> m_ProductCode;
+    std::shared_ptr<AnyType> m_ProductCode;
     bool m_ProductCodeIsSet;
-    std::shared_ptr<Brandname> m_BrandName;
+    utility::string_t m_BrandName;
     bool m_BrandNameIsSet;
-    std::shared_ptr<Brandid> m_BrandId;
+    int64_t m_BrandId;
     bool m_BrandIdIsSet;
-    std::shared_ptr<Colour> m_Colour;
+    utility::string_t m_Colour;
     bool m_ColourIsSet;
-    std::shared_ptr<Colourwayid> m_ColourWayId;
+    int64_t m_ColourWayId;
     bool m_ColourWayIdIsSet;
-    std::shared_ptr<Product_price> m_Price;
+    std::shared_ptr<Price> m_Price;
     bool m_PriceIsSet;
-    std::shared_ptr<Url> m_Url;
+    utility::string_t m_Url;
     bool m_UrlIsSet;
-    std::shared_ptr<Imageurl> m_ImageUrl;
+    utility::string_t m_ImageUrl;
     bool m_ImageUrlIsSet;
     std::vector<utility::string_t> m_AdditionalImageUrls;
     bool m_AdditionalImageUrlsIsSet;
@@ -281,17 +267,17 @@ protected:
     bool m_ImagesIsSet;
     std::vector<std::shared_ptr<Variant>> m_Variants;
     bool m_VariantsIsSet;
-    std::shared_ptr<Issellingfast> m_IsSellingFast;
+    bool m_IsSellingFast;
     bool m_IsSellingFastIsSet;
-    std::shared_ptr<Isrestockingsoon> m_IsRestockingSoon;
+    bool m_IsRestockingSoon;
     bool m_IsRestockingSoonIsSet;
-    std::shared_ptr<Isinstock> m_IsInStock;
+    bool m_IsInStock;
     bool m_IsInStockIsSet;
-    std::shared_ptr<Gender> m_Gender;
+    utility::string_t m_Gender;
     bool m_GenderIsSet;
-    std::shared_ptr<Description_1> m_Description;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Description;
     bool m_DescriptionIsSet;
-    std::shared_ptr<Ratings> m_Ratings;
+    std::map<utility::string_t, std::shared_ptr<AnyType>> m_Ratings;
     bool m_RatingsIsSet;
     std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> m_Breadcrumbs;
     bool m_BreadcrumbsIsSet;

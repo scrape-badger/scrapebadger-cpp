@@ -35,7 +35,7 @@ YouTubeApi::~YouTubeApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeBatchVideoDetail(std::map<utility::string_t, std::shared_ptr<AnyType>> requestBody, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeBatchVideoDetail(std::map<utility::string_t, std::shared_ptr<AnyType>> requestBody, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -215,7 +215,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeBatchVideoDetail(std::ma
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -374,7 +374,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -533,7 +533,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -692,7 +692,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -851,7 +851,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1010,7 +1010,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::string_t videoId, utility::string_t commentId, utility::string_t continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::string_t videoId, utility::string_t commentId, utility::string_t continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1173,7 +1173,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1332,7 +1332,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPosts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPosts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1491,7 +1491,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPosts(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeContentRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeContentRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1649,7 +1649,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeContentRegions(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1808,7 +1808,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1967,7 +1967,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAShort(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAShort(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2126,7 +2126,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAShort(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetChannelDetail(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetChannelDetail(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2293,7 +2293,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetChannelDetail(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetPlaylistDetail(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetPlaylistDetail(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2452,7 +2452,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetPlaylistDetail(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetVideoDetail(utility::string_t videoId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetVideoDetail(utility::string_t videoId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2619,7 +2619,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetVideoDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGuestHomeFeed(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGuestHomeFeed(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2777,7 +2777,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGuestHomeFeed(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeKeywordSuggestions(utility::string_t query, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeKeywordSuggestions(utility::string_t query, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2946,7 +2946,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeKeywordSuggestions(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3105,7 +3105,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeLiveChatMessages(utility::string_t videoId, boost::optional<utility::string_t> continuation, boost::optional<bool> replay, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeLiveChatMessages(utility::string_t videoId, boost::optional<utility::string_t> continuation, boost::optional<bool> replay, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3272,7 +3272,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeLiveChatMessages(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeOembedMetadata(utility::string_t url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeOembedMetadata(utility::string_t url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3433,7 +3433,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeOembedMetadata(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3592,7 +3592,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3751,7 +3751,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boost::optional<utility::string_t> handle, boost::optional<utility::string_t> url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boost::optional<utility::string_t> handle, boost::optional<utility::string_t> url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3917,7 +3917,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchWithinAChannel(utility::string_t channelId, utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchWithinAChannel(utility::string_t channelId, utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4079,7 +4079,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchWithinAChannel(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutube(utility::string_t query, boost::optional<utility::string_t> type, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> uploadDate, boost::optional<utility::string_t> duration, boost::optional<utility::string_t> features, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutube(utility::string_t query, boost::optional<utility::string_t> type, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> uploadDate, boost::optional<utility::string_t> duration, boost::optional<utility::string_t> features, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4272,7 +4272,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutube(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4433,7 +4433,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::string_t soundId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::string_t soundId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4592,7 +4592,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::string_t videoId, boost::optional<utility::string_t> client, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::string_t videoId, boost::optional<utility::string_t> client, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4755,7 +4755,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSubscriberCountFast(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSubscriberCountFast(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4914,7 +4914,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSubscriberCountFast(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5072,7 +5072,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSupportedMarkets(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5230,7 +5230,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingVideos(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> type, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingVideos(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> type, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5396,7 +5396,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingVideos(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeUiLanguages(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeUiLanguages(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5554,7 +5554,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeUiLanguages(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoCategories(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoCategories(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5716,7 +5716,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoCategories(boost::o
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::string_t videoId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::string_t videoId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5883,7 +5883,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility::string_t videoId, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility::string_t videoId, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6046,7 +6046,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideosUnderAHashtag(utility::string_t tag, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideosUnderAHashtag(utility::string_t tag, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

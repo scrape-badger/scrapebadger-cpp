@@ -89,11 +89,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -186,7 +186,7 @@ public:
     void setLocalTime(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Public profile UTC offset in hours.
     /// </summary>
     double getUtcOffset() const;
     bool utcOffsetIsSet() const;
@@ -267,76 +267,76 @@ public:
     void setStatus(const std::shared_ptr<GitHubStatus>& value);
 
     /// <summary>
-    /// 
+    /// Exact when public metadata is available.
     /// </summary>
-    int32_t getFollowers() const;
+    int64_t getFollowers() const;
     bool followersIsSet() const;
     void unsetFollowers();
 
-    void setFollowers(int32_t value);
+    void setFollowers(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFollowing() const;
+    int64_t getFollowing() const;
     bool followingIsSet() const;
     void unsetFollowing();
 
-    void setFollowing(int32_t value);
+    void setFollowing(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRepos() const;
+    int64_t getRepos() const;
     bool reposIsSet() const;
     void unsetRepos();
 
-    void setRepos(int32_t value);
+    void setRepos(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPublicRepos() const;
+    int64_t getPublicRepos() const;
     bool publicReposIsSet() const;
     void unsetPublic_repos();
 
-    void setPublicRepos(int32_t value);
+    void setPublicRepos(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPublicGists() const;
+    int64_t getPublicGists() const;
     bool publicGistsIsSet() const;
     void unsetPublic_gists();
 
-    void setPublicGists(int32_t value);
+    void setPublicGists(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFollowersDisplayCount() const;
+    int64_t getFollowersDisplayCount() const;
     bool followersDisplayCountIsSet() const;
     void unsetFollowers_display_count();
 
-    void setFollowersDisplayCount(int32_t value);
+    void setFollowersDisplayCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFollowingDisplayCount() const;
+    int64_t getFollowingDisplayCount() const;
     bool followingDisplayCountIsSet() const;
     void unsetFollowing_display_count();
 
-    void setFollowingDisplayCount(int32_t value);
+    void setFollowingDisplayCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReposDisplayCount() const;
+    int64_t getReposDisplayCount() const;
     bool reposDisplayCountIsSet() const;
     void unsetRepos_display_count();
 
-    void setReposDisplayCount(int32_t value);
+    void setReposDisplayCount(int64_t value);
 
     /// <summary>
     /// 
@@ -368,11 +368,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getStarredCount() const;
+    int64_t getStarredCount() const;
     bool starredCountIsSet() const;
     void unsetStarred_count();
 
-    void setStarredCount(int32_t value);
+    void setStarredCount(int64_t value);
 
     /// <summary>
     /// 
@@ -386,11 +386,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getProjectsCount() const;
+    int64_t getProjectsCount() const;
     bool projectsCountIsSet() const;
     void unsetProjects_count();
 
-    void setProjectsCount(int32_t value);
+    void setProjectsCount(int64_t value);
 
     /// <summary>
     /// 
@@ -404,11 +404,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPackagesCount() const;
+    int64_t getPackagesCount() const;
     bool packagesCountIsSet() const;
     void unsetPackages_count();
 
-    void setPackagesCount(int32_t value);
+    void setPackagesCount(int64_t value);
 
     /// <summary>
     /// 
@@ -422,11 +422,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSponsoringCount() const;
+    int64_t getSponsoringCount() const;
     bool sponsoringCountIsSet() const;
     void unsetSponsoring_count();
 
-    void setSponsoringCount(int32_t value);
+    void setSponsoringCount(int64_t value);
 
     /// <summary>
     /// 
@@ -485,11 +485,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getCreatedAt() const;
+    utility::datetime getCreatedAt() const;
     bool createdAtIsSet() const;
     void unsetCreated_at();
 
-    void setCreatedAt(const utility::string_t& value);
+    void setCreatedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -503,11 +503,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getUpdatedAt() const;
+    utility::datetime getUpdatedAt() const;
     bool updatedAtIsSet() const;
     void unsetUpdated_at();
 
-    void setUpdatedAt(const utility::string_t& value);
+    void setUpdatedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -521,11 +521,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    utility::string_t getArchivedAt() const;
+    utility::datetime getArchivedAt() const;
     bool archivedAtIsSet() const;
     void unsetArchived_at();
 
-    void setArchivedAt(const utility::string_t& value);
+    void setArchivedAt(const utility::datetime& value);
 
     /// <summary>
     /// 
@@ -544,7 +544,7 @@ protected:
     bool m_LinkIsSet;
     bool m_Is_organization;
     bool m_Is_organizationIsSet;
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Node_id;
     bool m_Node_idIsSet;
@@ -584,21 +584,21 @@ protected:
     bool m_Social_accountsIsSet;
     std::shared_ptr<GitHubStatus> m_Status;
     bool m_StatusIsSet;
-    int32_t m_Followers;
+    int64_t m_Followers;
     bool m_FollowersIsSet;
-    int32_t m_Following;
+    int64_t m_Following;
     bool m_FollowingIsSet;
-    int32_t m_Repos;
+    int64_t m_Repos;
     bool m_ReposIsSet;
-    int32_t m_Public_repos;
+    int64_t m_Public_repos;
     bool m_Public_reposIsSet;
-    int32_t m_Public_gists;
+    int64_t m_Public_gists;
     bool m_Public_gistsIsSet;
-    int32_t m_Followers_display_count;
+    int64_t m_Followers_display_count;
     bool m_Followers_display_countIsSet;
-    int32_t m_Following_display_count;
+    int64_t m_Following_display_count;
     bool m_Following_display_countIsSet;
-    int32_t m_Repos_display_count;
+    int64_t m_Repos_display_count;
     bool m_Repos_display_countIsSet;
     bool m_Followers_approximate;
     bool m_Followers_approximateIsSet;
@@ -606,19 +606,19 @@ protected:
     bool m_Following_approximateIsSet;
     bool m_Repos_approximate;
     bool m_Repos_approximateIsSet;
-    int32_t m_Starred_count;
+    int64_t m_Starred_count;
     bool m_Starred_countIsSet;
     bool m_Starred_count_approximate;
     bool m_Starred_count_approximateIsSet;
-    int32_t m_Projects_count;
+    int64_t m_Projects_count;
     bool m_Projects_countIsSet;
     bool m_Projects_count_approximate;
     bool m_Projects_count_approximateIsSet;
-    int32_t m_Packages_count;
+    int64_t m_Packages_count;
     bool m_Packages_countIsSet;
     bool m_Packages_count_approximate;
     bool m_Packages_count_approximateIsSet;
-    int32_t m_Sponsoring_count;
+    int64_t m_Sponsoring_count;
     bool m_Sponsoring_countIsSet;
     bool m_Sponsoring_count_approximate;
     bool m_Sponsoring_count_approximateIsSet;
@@ -632,15 +632,15 @@ protected:
     bool m_Has_organization_projectsIsSet;
     bool m_Has_repository_projects;
     bool m_Has_repository_projectsIsSet;
-    utility::string_t m_Created_at;
+    utility::datetime m_Created_at;
     bool m_Created_atIsSet;
     double m_Created_utc;
     bool m_Created_utcIsSet;
-    utility::string_t m_Updated_at;
+    utility::datetime m_Updated_at;
     bool m_Updated_atIsSet;
     double m_Updated_utc;
     bool m_Updated_utcIsSet;
-    utility::string_t m_Archived_at;
+    utility::datetime m_Archived_at;
     bool m_Archived_atIsSet;
     double m_Archived_utc;
     bool m_Archived_utcIsSet;

@@ -24,7 +24,7 @@ GitHubRepositoryFunding::GitHubRepositoryFunding()
 {
     m_Github_sponsorsIsSet = false;
     m_LinksIsSet = false;
-    m_Sponsorable_count = 0;
+    m_Sponsorable_count = 0L;
     m_Sponsorable_countIsSet = false;
     m_Sponsors_link = utility::conversions::to_string_t("");
     m_Sponsors_linkIsSet = false;
@@ -93,7 +93,7 @@ bool GitHubRepositoryFunding::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("sponsorable_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSponsorableCount;
+            int64_t refVal_setSponsorableCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSponsorableCount);
             setSponsorableCount(refVal_setSponsorableCount);
         }
@@ -159,7 +159,7 @@ bool GitHubRepositoryFunding::fromMultiPart(std::shared_ptr<MultipartFormData> m
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("sponsorable_count"))))
     {
-        int32_t refVal_setSponsorableCount;
+        int64_t refVal_setSponsorableCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("sponsorable_count"))), refVal_setSponsorableCount );
         setSponsorableCount(refVal_setSponsorableCount);
     }
@@ -212,12 +212,12 @@ void GitHubRepositoryFunding::unsetLinks()
 {
     m_LinksIsSet = false;
 }
-int32_t GitHubRepositoryFunding::getSponsorableCount() const
+int64_t GitHubRepositoryFunding::getSponsorableCount() const
 {
     return m_Sponsorable_count;
 }
 
-void GitHubRepositoryFunding::setSponsorableCount(int32_t value)
+void GitHubRepositoryFunding::setSponsorableCount(int64_t value)
 {
     m_Sponsorable_count = value;
     m_Sponsorable_countIsSet = true;

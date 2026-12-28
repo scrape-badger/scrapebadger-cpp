@@ -32,27 +32,27 @@ AllegroSellerSummary::AllegroSellerSummary()
     m_CompanyIsSet = false;
     m_Super_seller = false;
     m_Super_sellerIsSet = false;
-    m_Recommended = 0;
+    m_Recommended = 0L;
     m_RecommendedIsSet = false;
-    m_Not_recommended = 0;
+    m_Not_recommended = 0L;
     m_Not_recommendedIsSet = false;
-    m_Unique_recommended = 0;
+    m_Unique_recommended = 0L;
     m_Unique_recommendedIsSet = false;
-    m_Unique_not_recommended = 0;
+    m_Unique_not_recommended = 0L;
     m_Unique_not_recommendedIsSet = false;
     m_Recommended_percent = 0.0;
     m_Recommended_percentIsSet = false;
-    m_Received = 0;
+    m_Received = 0L;
     m_ReceivedIsSet = false;
-    m_Removed = 0;
+    m_Removed = 0L;
     m_RemovedIsSet = false;
-    m_Removed_by_admin = 0;
+    m_Removed_by_admin = 0L;
     m_Removed_by_adminIsSet = false;
-    m_Removed_by_buyer = 0;
+    m_Removed_by_buyer = 0L;
     m_Removed_by_buyerIsSet = false;
-    m_Removed_after_compensation = 0;
+    m_Removed_after_compensation = 0L;
     m_Removed_after_compensationIsSet = false;
-    m_Excluded = 0;
+    m_Excluded = 0L;
     m_ExcludedIsSet = false;
     m_Created_at = utility::conversions::to_string_t("");
     m_Created_atIsSet = false;
@@ -209,7 +209,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("recommended")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRecommended;
+            int64_t refVal_setRecommended;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRecommended);
             setRecommended(refVal_setRecommended);
         }
@@ -219,7 +219,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("not_recommended")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setNotRecommended;
+            int64_t refVal_setNotRecommended;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNotRecommended);
             setNotRecommended(refVal_setNotRecommended);
         }
@@ -229,7 +229,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("unique_recommended")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setUniqueRecommended;
+            int64_t refVal_setUniqueRecommended;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUniqueRecommended);
             setUniqueRecommended(refVal_setUniqueRecommended);
         }
@@ -239,7 +239,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("unique_not_recommended")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setUniqueNotRecommended;
+            int64_t refVal_setUniqueNotRecommended;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUniqueNotRecommended);
             setUniqueNotRecommended(refVal_setUniqueNotRecommended);
         }
@@ -259,7 +259,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("received")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReceived;
+            int64_t refVal_setReceived;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReceived);
             setReceived(refVal_setReceived);
         }
@@ -269,7 +269,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("removed")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRemoved;
+            int64_t refVal_setRemoved;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRemoved);
             setRemoved(refVal_setRemoved);
         }
@@ -279,7 +279,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("removed_by_admin")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRemovedByAdmin;
+            int64_t refVal_setRemovedByAdmin;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRemovedByAdmin);
             setRemovedByAdmin(refVal_setRemovedByAdmin);
         }
@@ -289,7 +289,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("removed_by_buyer")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRemovedByBuyer;
+            int64_t refVal_setRemovedByBuyer;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRemovedByBuyer);
             setRemovedByBuyer(refVal_setRemovedByBuyer);
         }
@@ -299,7 +299,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("removed_after_compensation")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRemovedAfterCompensation;
+            int64_t refVal_setRemovedAfterCompensation;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRemovedAfterCompensation);
             setRemovedAfterCompensation(refVal_setRemovedAfterCompensation);
         }
@@ -309,7 +309,7 @@ bool AllegroSellerSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("excluded")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setExcluded;
+            int64_t refVal_setExcluded;
             ok &= ModelBase::fromJson(fieldValue, refVal_setExcluded);
             setExcluded(refVal_setExcluded);
         }
@@ -459,25 +459,25 @@ bool AllegroSellerSummary::fromMultiPart(std::shared_ptr<MultipartFormData> mult
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("recommended"))))
     {
-        int32_t refVal_setRecommended;
+        int64_t refVal_setRecommended;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("recommended"))), refVal_setRecommended );
         setRecommended(refVal_setRecommended);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("not_recommended"))))
     {
-        int32_t refVal_setNotRecommended;
+        int64_t refVal_setNotRecommended;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("not_recommended"))), refVal_setNotRecommended );
         setNotRecommended(refVal_setNotRecommended);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("unique_recommended"))))
     {
-        int32_t refVal_setUniqueRecommended;
+        int64_t refVal_setUniqueRecommended;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("unique_recommended"))), refVal_setUniqueRecommended );
         setUniqueRecommended(refVal_setUniqueRecommended);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("unique_not_recommended"))))
     {
-        int32_t refVal_setUniqueNotRecommended;
+        int64_t refVal_setUniqueNotRecommended;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("unique_not_recommended"))), refVal_setUniqueNotRecommended );
         setUniqueNotRecommended(refVal_setUniqueNotRecommended);
     }
@@ -489,37 +489,37 @@ bool AllegroSellerSummary::fromMultiPart(std::shared_ptr<MultipartFormData> mult
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("received"))))
     {
-        int32_t refVal_setReceived;
+        int64_t refVal_setReceived;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("received"))), refVal_setReceived );
         setReceived(refVal_setReceived);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("removed"))))
     {
-        int32_t refVal_setRemoved;
+        int64_t refVal_setRemoved;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("removed"))), refVal_setRemoved );
         setRemoved(refVal_setRemoved);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("removed_by_admin"))))
     {
-        int32_t refVal_setRemovedByAdmin;
+        int64_t refVal_setRemovedByAdmin;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("removed_by_admin"))), refVal_setRemovedByAdmin );
         setRemovedByAdmin(refVal_setRemovedByAdmin);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("removed_by_buyer"))))
     {
-        int32_t refVal_setRemovedByBuyer;
+        int64_t refVal_setRemovedByBuyer;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("removed_by_buyer"))), refVal_setRemovedByBuyer );
         setRemovedByBuyer(refVal_setRemovedByBuyer);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("removed_after_compensation"))))
     {
-        int32_t refVal_setRemovedAfterCompensation;
+        int64_t refVal_setRemovedAfterCompensation;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("removed_after_compensation"))), refVal_setRemovedAfterCompensation );
         setRemovedAfterCompensation(refVal_setRemovedAfterCompensation);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("excluded"))))
     {
-        int32_t refVal_setExcluded;
+        int64_t refVal_setExcluded;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("excluded"))), refVal_setExcluded );
         setExcluded(refVal_setExcluded);
     }
@@ -638,12 +638,12 @@ void AllegroSellerSummary::unsetSuper_seller()
 {
     m_Super_sellerIsSet = false;
 }
-int32_t AllegroSellerSummary::getRecommended() const
+int64_t AllegroSellerSummary::getRecommended() const
 {
     return m_Recommended;
 }
 
-void AllegroSellerSummary::setRecommended(int32_t value)
+void AllegroSellerSummary::setRecommended(int64_t value)
 {
     m_Recommended = value;
     m_RecommendedIsSet = true;
@@ -658,12 +658,12 @@ void AllegroSellerSummary::unsetRecommended()
 {
     m_RecommendedIsSet = false;
 }
-int32_t AllegroSellerSummary::getNotRecommended() const
+int64_t AllegroSellerSummary::getNotRecommended() const
 {
     return m_Not_recommended;
 }
 
-void AllegroSellerSummary::setNotRecommended(int32_t value)
+void AllegroSellerSummary::setNotRecommended(int64_t value)
 {
     m_Not_recommended = value;
     m_Not_recommendedIsSet = true;
@@ -678,12 +678,12 @@ void AllegroSellerSummary::unsetNot_recommended()
 {
     m_Not_recommendedIsSet = false;
 }
-int32_t AllegroSellerSummary::getUniqueRecommended() const
+int64_t AllegroSellerSummary::getUniqueRecommended() const
 {
     return m_Unique_recommended;
 }
 
-void AllegroSellerSummary::setUniqueRecommended(int32_t value)
+void AllegroSellerSummary::setUniqueRecommended(int64_t value)
 {
     m_Unique_recommended = value;
     m_Unique_recommendedIsSet = true;
@@ -698,12 +698,12 @@ void AllegroSellerSummary::unsetUnique_recommended()
 {
     m_Unique_recommendedIsSet = false;
 }
-int32_t AllegroSellerSummary::getUniqueNotRecommended() const
+int64_t AllegroSellerSummary::getUniqueNotRecommended() const
 {
     return m_Unique_not_recommended;
 }
 
-void AllegroSellerSummary::setUniqueNotRecommended(int32_t value)
+void AllegroSellerSummary::setUniqueNotRecommended(int64_t value)
 {
     m_Unique_not_recommended = value;
     m_Unique_not_recommendedIsSet = true;
@@ -738,12 +738,12 @@ void AllegroSellerSummary::unsetRecommended_percent()
 {
     m_Recommended_percentIsSet = false;
 }
-int32_t AllegroSellerSummary::getReceived() const
+int64_t AllegroSellerSummary::getReceived() const
 {
     return m_Received;
 }
 
-void AllegroSellerSummary::setReceived(int32_t value)
+void AllegroSellerSummary::setReceived(int64_t value)
 {
     m_Received = value;
     m_ReceivedIsSet = true;
@@ -758,12 +758,12 @@ void AllegroSellerSummary::unsetReceived()
 {
     m_ReceivedIsSet = false;
 }
-int32_t AllegroSellerSummary::getRemoved() const
+int64_t AllegroSellerSummary::getRemoved() const
 {
     return m_Removed;
 }
 
-void AllegroSellerSummary::setRemoved(int32_t value)
+void AllegroSellerSummary::setRemoved(int64_t value)
 {
     m_Removed = value;
     m_RemovedIsSet = true;
@@ -778,12 +778,12 @@ void AllegroSellerSummary::unsetRemoved()
 {
     m_RemovedIsSet = false;
 }
-int32_t AllegroSellerSummary::getRemovedByAdmin() const
+int64_t AllegroSellerSummary::getRemovedByAdmin() const
 {
     return m_Removed_by_admin;
 }
 
-void AllegroSellerSummary::setRemovedByAdmin(int32_t value)
+void AllegroSellerSummary::setRemovedByAdmin(int64_t value)
 {
     m_Removed_by_admin = value;
     m_Removed_by_adminIsSet = true;
@@ -798,12 +798,12 @@ void AllegroSellerSummary::unsetRemoved_by_admin()
 {
     m_Removed_by_adminIsSet = false;
 }
-int32_t AllegroSellerSummary::getRemovedByBuyer() const
+int64_t AllegroSellerSummary::getRemovedByBuyer() const
 {
     return m_Removed_by_buyer;
 }
 
-void AllegroSellerSummary::setRemovedByBuyer(int32_t value)
+void AllegroSellerSummary::setRemovedByBuyer(int64_t value)
 {
     m_Removed_by_buyer = value;
     m_Removed_by_buyerIsSet = true;
@@ -818,12 +818,12 @@ void AllegroSellerSummary::unsetRemoved_by_buyer()
 {
     m_Removed_by_buyerIsSet = false;
 }
-int32_t AllegroSellerSummary::getRemovedAfterCompensation() const
+int64_t AllegroSellerSummary::getRemovedAfterCompensation() const
 {
     return m_Removed_after_compensation;
 }
 
-void AllegroSellerSummary::setRemovedAfterCompensation(int32_t value)
+void AllegroSellerSummary::setRemovedAfterCompensation(int64_t value)
 {
     m_Removed_after_compensation = value;
     m_Removed_after_compensationIsSet = true;
@@ -838,12 +838,12 @@ void AllegroSellerSummary::unsetRemoved_after_compensation()
 {
     m_Removed_after_compensationIsSet = false;
 }
-int32_t AllegroSellerSummary::getExcluded() const
+int64_t AllegroSellerSummary::getExcluded() const
 {
     return m_Excluded;
 }
 
-void AllegroSellerSummary::setExcluded(int32_t value)
+void AllegroSellerSummary::setExcluded(int64_t value)
 {
     m_Excluded = value;
     m_ExcludedIsSet = true;

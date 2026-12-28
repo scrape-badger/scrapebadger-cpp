@@ -22,7 +22,7 @@ namespace model {
 
 VintedColor::VintedColor()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Title = utility::conversions::to_string_t("");
     m_TitleIsSet = false;
@@ -75,7 +75,7 @@ bool VintedColor::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -149,7 +149,7 @@ bool VintedColor::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -174,12 +174,12 @@ bool VintedColor::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     return ok;
 }
 
-int32_t VintedColor::getId() const
+int64_t VintedColor::getId() const
 {
     return m_Id;
 }
 
-void VintedColor::setId(int32_t value)
+void VintedColor::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;

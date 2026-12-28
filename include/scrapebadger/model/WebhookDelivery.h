@@ -84,20 +84,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAttempts() const;
+    int64_t getAttempts() const;
     bool attemptsIsSet() const;
     void unsetAttempts();
 
-    void setAttempts(int32_t value);
+    void setAttempts(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLastStatus() const;
+    int64_t getLastStatus() const;
     bool lastStatusIsSet() const;
     void unsetLast_status();
 
-    void setLastStatus(int32_t value);
+    void setLastStatus(int64_t value);
 
     /// <summary>
     /// 
@@ -111,20 +111,20 @@ public:
     /// <summary>
     /// Unix time the call was submitted.
     /// </summary>
-    int32_t getCreatedAt() const;
+    int64_t getCreatedAt() const;
     bool createdAtIsSet() const;
     void unsetCreated_at();
 
-    void setCreatedAt(int32_t value);
+    void setCreatedAt(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getDeliveredAt() const;
+    int64_t getDeliveredAt() const;
     bool deliveredAtIsSet() const;
     void unsetDelivered_at();
 
-    void setDeliveredAt(int32_t value);
+    void setDeliveredAt(int64_t value);
 
     /// <summary>
     /// 
@@ -143,15 +143,15 @@ protected:
     bool m_EndpointIsSet;
     utility::string_t m_State;
     bool m_StateIsSet;
-    int32_t m_Attempts;
+    int64_t m_Attempts;
     bool m_AttemptsIsSet;
-    int32_t m_Last_status;
+    int64_t m_Last_status;
     bool m_Last_statusIsSet;
     utility::string_t m_Last_error;
     bool m_Last_errorIsSet;
-    int32_t m_Created_at;
+    int64_t m_Created_at;
     bool m_Created_atIsSet;
-    int32_t m_Delivered_at;
+    int64_t m_Delivered_at;
     bool m_Delivered_atIsSet;
     utility::string_t m_Callback_host;
     bool m_Callback_hostIsSet;

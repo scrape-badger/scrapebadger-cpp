@@ -28,7 +28,7 @@ Consumer::Consumer()
     m_NameIsSet = false;
     m_Country_code = utility::conversions::to_string_t("");
     m_Country_codeIsSet = false;
-    m_Review_count = 0;
+    m_Review_count = 0L;
     m_Review_countIsSet = false;
     m_Image_url = utility::conversions::to_string_t("");
     m_Image_urlIsSet = false;
@@ -123,7 +123,7 @@ bool Consumer::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReviewCount;
+            int64_t refVal_setReviewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCount);
             setReviewCount(refVal_setReviewCount);
         }
@@ -227,7 +227,7 @@ bool Consumer::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review_count"))))
     {
-        int32_t refVal_setReviewCount;
+        int64_t refVal_setReviewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count"))), refVal_setReviewCount );
         setReviewCount(refVal_setReviewCount);
     }
@@ -312,12 +312,12 @@ void Consumer::unsetCountry_code()
 {
     m_Country_codeIsSet = false;
 }
-int32_t Consumer::getReviewCount() const
+int64_t Consumer::getReviewCount() const
 {
     return m_Review_count;
 }
 
-void Consumer::setReviewCount(int32_t value)
+void Consumer::setReviewCount(int64_t value)
 {
     m_Review_count = value;
     m_Review_countIsSet = true;

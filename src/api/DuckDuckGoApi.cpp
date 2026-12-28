@@ -295,7 +295,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoDuckduckgoScraperH
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoImageSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<int32_t> page, boost::optional<utility::string_t> size, boost::optional<utility::string_t> color, boost::optional<utility::string_t> imageType, boost::optional<utility::string_t> layout, boost::optional<utility::string_t> license, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoImageSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<int64_t> page, boost::optional<utility::string_t> size, boost::optional<utility::string_t> color, boost::optional<utility::string_t> imageType, boost::optional<utility::string_t> layout, boost::optional<utility::string_t> license, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -488,7 +488,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoImageSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoInstantAnswer(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoInstantAnswer(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -649,7 +649,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoInstantAnswer(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoListSupportedRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoListSupportedRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -807,7 +807,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoListSupportedRegio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoNewsSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<utility::string_t> timelimit, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoNewsSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<utility::string_t> timelimit, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -984,7 +984,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoNewsSearch(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1149,7 +1149,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoSearchSuggestions(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoVideoSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<int32_t> page, boost::optional<utility::string_t> duration, boost::optional<utility::string_t> resolution, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoVideoSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<int64_t> page, boost::optional<utility::string_t> duration, boost::optional<utility::string_t> resolution, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1330,7 +1330,7 @@ pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoVideoSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoWebSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<utility::string_t> timelimit, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> DuckDuckGoApi::duckduckgoWebSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> safesearch, boost::optional<utility::string_t> timelimit, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

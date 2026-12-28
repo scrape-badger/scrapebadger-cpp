@@ -32,9 +32,9 @@ ScreenshotRequest::ScreenshotRequest()
     m_Proxy_tierIsSet = false;
     m_Full_page = false;
     m_Full_pageIsSet = false;
-    m_Width = 0;
+    m_Width = 0L;
     m_WidthIsSet = false;
-    m_Height = 0;
+    m_Height = 0L;
     m_HeightIsSet = false;
 }
 
@@ -143,7 +143,7 @@ bool ScreenshotRequest::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("width")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setWidth;
+            int64_t refVal_setWidth;
             ok &= ModelBase::fromJson(fieldValue, refVal_setWidth);
             setWidth(refVal_setWidth);
         }
@@ -153,7 +153,7 @@ bool ScreenshotRequest::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("height")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setHeight;
+            int64_t refVal_setHeight;
             ok &= ModelBase::fromJson(fieldValue, refVal_setHeight);
             setHeight(refVal_setHeight);
         }
@@ -239,13 +239,13 @@ bool ScreenshotRequest::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("width"))))
     {
-        int32_t refVal_setWidth;
+        int64_t refVal_setWidth;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("width"))), refVal_setWidth );
         setWidth(refVal_setWidth);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("height"))))
     {
-        int32_t refVal_setHeight;
+        int64_t refVal_setHeight;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("height"))), refVal_setHeight );
         setHeight(refVal_setHeight);
     }
@@ -352,12 +352,12 @@ void ScreenshotRequest::unsetFull_page()
 {
     m_Full_pageIsSet = false;
 }
-int32_t ScreenshotRequest::getWidth() const
+int64_t ScreenshotRequest::getWidth() const
 {
     return m_Width;
 }
 
-void ScreenshotRequest::setWidth(int32_t value)
+void ScreenshotRequest::setWidth(int64_t value)
 {
     m_Width = value;
     m_WidthIsSet = true;
@@ -372,12 +372,12 @@ void ScreenshotRequest::unsetWidth()
 {
     m_WidthIsSet = false;
 }
-int32_t ScreenshotRequest::getHeight() const
+int64_t ScreenshotRequest::getHeight() const
 {
     return m_Height;
 }
 
-void ScreenshotRequest::setHeight(int32_t value)
+void ScreenshotRequest::setHeight(int64_t value)
 {
     m_Height = value;
     m_HeightIsSet = true;

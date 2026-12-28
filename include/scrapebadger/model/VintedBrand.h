@@ -57,11 +57,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -84,20 +84,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getItemCount() const;
+    int64_t getItemCount() const;
     bool itemCountIsSet() const;
     void unsetItem_count();
 
-    void setItemCount(int32_t value);
+    void setItemCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getFavouriteCount() const;
+    int64_t getFavouriteCount() const;
     bool favouriteCountIsSet() const;
     void unsetFavourite_count();
 
-    void setFavouriteCount(int32_t value);
+    void setFavouriteCount(int64_t value);
 
     /// <summary>
     /// 
@@ -119,15 +119,15 @@ public:
 
 
 protected:
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Title;
     bool m_TitleIsSet;
     utility::string_t m_Slug;
     bool m_SlugIsSet;
-    int32_t m_Item_count;
+    int64_t m_Item_count;
     bool m_Item_countIsSet;
-    int32_t m_Favourite_count;
+    int64_t m_Favourite_count;
     bool m_Favourite_countIsSet;
     bool m_Is_luxury;
     bool m_Is_luxuryIsSet;

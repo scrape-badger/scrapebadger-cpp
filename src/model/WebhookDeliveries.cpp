@@ -23,7 +23,7 @@ namespace model {
 WebhookDeliveries::WebhookDeliveries()
 {
     m_DeliveriesIsSet = false;
-    m_Window_hours = 0;
+    m_Window_hours = 0L;
     m_Window_hoursIsSet = false;
 }
 
@@ -72,7 +72,7 @@ bool WebhookDeliveries::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("window_hours")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setWindowHours;
+            int64_t refVal_setWindowHours;
             ok &= ModelBase::fromJson(fieldValue, refVal_setWindowHours);
             setWindowHours(refVal_setWindowHours);
         }
@@ -114,7 +114,7 @@ bool WebhookDeliveries::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("window_hours"))))
     {
-        int32_t refVal_setWindowHours;
+        int64_t refVal_setWindowHours;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("window_hours"))), refVal_setWindowHours );
         setWindowHours(refVal_setWindowHours);
     }
@@ -141,12 +141,12 @@ void WebhookDeliveries::unsetDeliveries()
 {
     m_DeliveriesIsSet = false;
 }
-int32_t WebhookDeliveries::getWindowHours() const
+int64_t WebhookDeliveries::getWindowHours() const
 {
     return m_Window_hours;
 }
 
-void WebhookDeliveries::setWindowHours(int32_t value)
+void WebhookDeliveries::setWindowHours(int64_t value)
 {
     m_Window_hours = value;
     m_Window_hoursIsSet = true;

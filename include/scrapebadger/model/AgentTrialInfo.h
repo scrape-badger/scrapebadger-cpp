@@ -57,11 +57,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCreditsRemaining() const;
+    int64_t getCreditsRemaining() const;
     bool creditsRemainingIsSet() const;
     void unsetCredits_remaining();
 
-    void setCreditsRemaining(int32_t value);
+    void setCreditsRemaining(int64_t value);
 
     /// <summary>
     /// 
@@ -83,7 +83,7 @@ public:
 
 
 protected:
-    int32_t m_Credits_remaining;
+    int64_t m_Credits_remaining;
     bool m_Credits_remainingIsSet;
     utility::datetime m_Expires_at;
     bool m_Expires_atIsSet;

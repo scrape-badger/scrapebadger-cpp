@@ -75,7 +75,7 @@ public:
     void setRequestId(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Set for an item of &#x60;POST /v1/batch&#x60;.
     /// </summary>
     utility::string_t getBatchId() const;
     bool batchIdIsSet() const;
@@ -86,11 +86,11 @@ public:
     /// <summary>
     /// The call&#39;s own HTTP status.
     /// </summary>
-    int32_t getStatus() const;
+    int64_t getStatus() const;
     bool statusIsSet() const;
     void unsetStatus();
 
-    void setStatus(int32_t value);
+    void setStatus(int64_t value);
 
     /// <summary>
     /// The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms).
@@ -113,23 +113,23 @@ public:
     /// <summary>
     /// Unix time.
     /// </summary>
-    int32_t getResultExpiresAt() const;
+    int64_t getResultExpiresAt() const;
     bool resultExpiresAtIsSet() const;
     void unsetResult_expires_at();
 
-    void setResultExpiresAt(int32_t value);
+    void setResultExpiresAt(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBodySize() const;
+    int64_t getBodySize() const;
     bool bodySizeIsSet() const;
     void unsetBody_size();
 
-    void setBodySize(int32_t value);
+    void setBodySize(int64_t value);
 
     /// <summary>
-    /// 
+    /// The call&#39;s body: parsed JSON for a JSON response, else text; null when omitted.
     /// </summary>
     std::shared_ptr<AnyType> getBody() const;
     bool bodyIsSet() const;
@@ -149,20 +149,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAttempt() const;
+    int64_t getAttempt() const;
     bool attemptIsSet() const;
     void unsetAttempt();
 
-    void setAttempt(int32_t value);
+    void setAttempt(int64_t value);
 
     /// <summary>
     /// Unix time of this attempt.
     /// </summary>
-    int32_t getSentAt() const;
+    int64_t getSentAt() const;
     bool sentAtIsSet() const;
     void unsetSent_at();
 
-    void setSentAt(int32_t value);
+    void setSentAt(int64_t value);
 
 
 protected:
@@ -172,23 +172,23 @@ protected:
     bool m_Request_idIsSet;
     utility::string_t m_Batch_id;
     bool m_Batch_idIsSet;
-    int32_t m_Status;
+    int64_t m_Status;
     bool m_StatusIsSet;
     std::map<utility::string_t, utility::string_t> m_Headers;
     bool m_HeadersIsSet;
     utility::string_t m_Result_url;
     bool m_Result_urlIsSet;
-    int32_t m_Result_expires_at;
+    int64_t m_Result_expires_at;
     bool m_Result_expires_atIsSet;
-    int32_t m_Body_size;
+    int64_t m_Body_size;
     bool m_Body_sizeIsSet;
     std::shared_ptr<AnyType> m_Body;
     bool m_BodyIsSet;
     bool m_Body_omitted;
     bool m_Body_omittedIsSet;
-    int32_t m_Attempt;
+    int64_t m_Attempt;
     bool m_AttemptIsSet;
-    int32_t m_Sent_at;
+    int64_t m_Sent_at;
     bool m_Sent_atIsSet;
 };
 

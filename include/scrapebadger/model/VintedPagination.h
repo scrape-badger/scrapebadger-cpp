@@ -56,59 +56,59 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCurrentPage() const;
+    int64_t getCurrentPage() const;
     bool currentPageIsSet() const;
     void unsetCurrent_page();
 
-    void setCurrentPage(int32_t value);
+    void setCurrentPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalPages() const;
+    int64_t getTotalPages() const;
     bool totalPagesIsSet() const;
     void unsetTotal_pages();
 
-    void setTotalPages(int32_t value);
+    void setTotalPages(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalEntries() const;
+    int64_t getTotalEntries() const;
     bool totalEntriesIsSet() const;
     void unsetTotal_entries();
 
-    void setTotalEntries(int32_t value);
+    void setTotalEntries(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPerPage() const;
+    int64_t getPerPage() const;
     bool perPageIsSet() const;
     void unsetPer_page();
 
-    void setPerPage(int32_t value);
+    void setPerPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTime() const;
+    int64_t getTime() const;
     bool timeIsSet() const;
     void unsetTime();
 
-    void setTime(int32_t value);
+    void setTime(int64_t value);
 
 
 protected:
-    int32_t m_Current_page;
+    int64_t m_Current_page;
     bool m_Current_pageIsSet;
-    int32_t m_Total_pages;
+    int64_t m_Total_pages;
     bool m_Total_pagesIsSet;
-    int32_t m_Total_entries;
+    int64_t m_Total_entries;
     bool m_Total_entriesIsSet;
-    int32_t m_Per_page;
+    int64_t m_Per_page;
     bool m_Per_pageIsSet;
-    int32_t m_Time;
+    int64_t m_Time;
     bool m_TimeIsSet;
 };
 

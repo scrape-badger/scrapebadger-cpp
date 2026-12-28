@@ -35,7 +35,7 @@ LoopNetApi::~LoopNetApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetGetBrokerProfile(utility::string_t slug, utility::string_t brokerId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetGetBrokerProfile(utility::string_t slug, utility::string_t brokerId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -199,7 +199,7 @@ pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetGetBrokerProfile(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetGetListingDetail(utility::string_t listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetGetListingDetail(utility::string_t listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -362,7 +362,7 @@ pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetGetListingDetail(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetListCoverageMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetListCoverageMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -520,7 +520,7 @@ pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetListCoverageMarkets(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetListPropertyTypes(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetListPropertyTypes(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -938,7 +938,7 @@ pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetLoopnetScraperHealthChec
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetSearchCommercialRealEstate(utility::string_t location, boost::optional<utility::string_t> market, boost::optional<utility::string_t> listingType, boost::optional<utility::string_t> propertyType, boost::optional<int32_t> page, boost::optional<int32_t> minPrice, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> priceType, boost::optional<int32_t> minSize, boost::optional<int32_t> maxSize, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LoopNetApi::loopnetSearchCommercialRealEstate(utility::string_t location, boost::optional<utility::string_t> market, boost::optional<utility::string_t> listingType, boost::optional<utility::string_t> propertyType, boost::optional<int64_t> page, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> priceType, boost::optional<int64_t> minSize, boost::optional<int64_t> maxSize, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

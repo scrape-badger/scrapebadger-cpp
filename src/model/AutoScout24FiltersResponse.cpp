@@ -27,7 +27,7 @@ AutoScout24FiltersResponse::AutoScout24FiltersResponse()
     m_Source_url = utility::conversions::to_string_t("");
     m_Source_urlIsSet = false;
     m_FiltersIsSet = false;
-    m_Latency_ms = 0;
+    m_Latency_ms = 0L;
     m_Latency_msIsSet = false;
 }
 
@@ -104,7 +104,7 @@ bool AutoScout24FiltersResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("latency_ms")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLatencyMs;
+            int64_t refVal_setLatencyMs;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLatencyMs);
             setLatencyMs(refVal_setLatencyMs);
         }
@@ -166,7 +166,7 @@ bool AutoScout24FiltersResponse::fromMultiPart(std::shared_ptr<MultipartFormData
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("latency_ms"))))
     {
-        int32_t refVal_setLatencyMs;
+        int64_t refVal_setLatencyMs;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("latency_ms"))), refVal_setLatencyMs );
         setLatencyMs(refVal_setLatencyMs);
     }
@@ -233,12 +233,12 @@ void AutoScout24FiltersResponse::unsetFilters()
 {
     m_FiltersIsSet = false;
 }
-int32_t AutoScout24FiltersResponse::getLatencyMs() const
+int64_t AutoScout24FiltersResponse::getLatencyMs() const
 {
     return m_Latency_ms;
 }
 
-void AutoScout24FiltersResponse::setLatencyMs(int32_t value)
+void AutoScout24FiltersResponse::setLatencyMs(int64_t value)
 {
     m_Latency_ms = value;
     m_Latency_msIsSet = true;

@@ -23,9 +23,9 @@ namespace model {
 GitHubCalendarDay::GitHubCalendarDay()
 {
     m_dateIsSet = false;
-    m_Count = 0;
+    m_Count = 0L;
     m_CountIsSet = false;
-    m_Level = 0;
+    m_Level = 0L;
     m_LevelIsSet = false;
 }
 
@@ -78,7 +78,7 @@ bool GitHubCalendarDay::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCount;
+            int64_t refVal_setCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCount);
             setCount(refVal_setCount);
         }
@@ -88,7 +88,7 @@ bool GitHubCalendarDay::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("level")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLevel;
+            int64_t refVal_setLevel;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLevel);
             setLevel(refVal_setLevel);
         }
@@ -134,13 +134,13 @@ bool GitHubCalendarDay::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("count"))))
     {
-        int32_t refVal_setCount;
+        int64_t refVal_setCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("count"))), refVal_setCount );
         setCount(refVal_setCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("level"))))
     {
-        int32_t refVal_setLevel;
+        int64_t refVal_setLevel;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("level"))), refVal_setLevel );
         setLevel(refVal_setLevel);
     }
@@ -167,12 +167,12 @@ void GitHubCalendarDay::unsetdate()
 {
     m_dateIsSet = false;
 }
-int32_t GitHubCalendarDay::getCount() const
+int64_t GitHubCalendarDay::getCount() const
 {
     return m_Count;
 }
 
-void GitHubCalendarDay::setCount(int32_t value)
+void GitHubCalendarDay::setCount(int64_t value)
 {
     m_Count = value;
     m_CountIsSet = true;
@@ -187,12 +187,12 @@ void GitHubCalendarDay::unsetCount()
 {
     m_CountIsSet = false;
 }
-int32_t GitHubCalendarDay::getLevel() const
+int64_t GitHubCalendarDay::getLevel() const
 {
     return m_Level;
 }
 
-void GitHubCalendarDay::setLevel(int32_t value)
+void GitHubCalendarDay::setLevel(int64_t value)
 {
     m_Level = value;
     m_LevelIsSet = true;

@@ -27,13 +27,13 @@ GitHubActivityOverview::GitHubActivityOverview()
     m_Description = utility::conversions::to_string_t("");
     m_DescriptionIsSet = false;
     m_RepositoriesIsSet = false;
-    m_Commits_percentage = 0;
+    m_Commits_percentage = 0L;
     m_Commits_percentageIsSet = false;
-    m_Code_review_percentage = 0;
+    m_Code_review_percentage = 0L;
     m_Code_review_percentageIsSet = false;
-    m_Pull_requests_percentage = 0;
+    m_Pull_requests_percentage = 0L;
     m_Pull_requests_percentageIsSet = false;
-    m_Issues_percentage = 0;
+    m_Issues_percentage = 0L;
     m_Issues_percentageIsSet = false;
 }
 
@@ -122,7 +122,7 @@ bool GitHubActivityOverview::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("commits_percentage")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCommitsPercentage;
+            int64_t refVal_setCommitsPercentage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCommitsPercentage);
             setCommitsPercentage(refVal_setCommitsPercentage);
         }
@@ -132,7 +132,7 @@ bool GitHubActivityOverview::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("code_review_percentage")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCodeReviewPercentage;
+            int64_t refVal_setCodeReviewPercentage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCodeReviewPercentage);
             setCodeReviewPercentage(refVal_setCodeReviewPercentage);
         }
@@ -142,7 +142,7 @@ bool GitHubActivityOverview::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("pull_requests_percentage")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPullRequestsPercentage;
+            int64_t refVal_setPullRequestsPercentage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPullRequestsPercentage);
             setPullRequestsPercentage(refVal_setPullRequestsPercentage);
         }
@@ -152,7 +152,7 @@ bool GitHubActivityOverview::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("issues_percentage")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setIssuesPercentage;
+            int64_t refVal_setIssuesPercentage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setIssuesPercentage);
             setIssuesPercentage(refVal_setIssuesPercentage);
         }
@@ -226,25 +226,25 @@ bool GitHubActivityOverview::fromMultiPart(std::shared_ptr<MultipartFormData> mu
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("commits_percentage"))))
     {
-        int32_t refVal_setCommitsPercentage;
+        int64_t refVal_setCommitsPercentage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("commits_percentage"))), refVal_setCommitsPercentage );
         setCommitsPercentage(refVal_setCommitsPercentage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("code_review_percentage"))))
     {
-        int32_t refVal_setCodeReviewPercentage;
+        int64_t refVal_setCodeReviewPercentage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("code_review_percentage"))), refVal_setCodeReviewPercentage );
         setCodeReviewPercentage(refVal_setCodeReviewPercentage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("pull_requests_percentage"))))
     {
-        int32_t refVal_setPullRequestsPercentage;
+        int64_t refVal_setPullRequestsPercentage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("pull_requests_percentage"))), refVal_setPullRequestsPercentage );
         setPullRequestsPercentage(refVal_setPullRequestsPercentage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("issues_percentage"))))
     {
-        int32_t refVal_setIssuesPercentage;
+        int64_t refVal_setIssuesPercentage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("issues_percentage"))), refVal_setIssuesPercentage );
         setIssuesPercentage(refVal_setIssuesPercentage);
     }
@@ -311,12 +311,12 @@ void GitHubActivityOverview::unsetRepositories()
 {
     m_RepositoriesIsSet = false;
 }
-int32_t GitHubActivityOverview::getCommitsPercentage() const
+int64_t GitHubActivityOverview::getCommitsPercentage() const
 {
     return m_Commits_percentage;
 }
 
-void GitHubActivityOverview::setCommitsPercentage(int32_t value)
+void GitHubActivityOverview::setCommitsPercentage(int64_t value)
 {
     m_Commits_percentage = value;
     m_Commits_percentageIsSet = true;
@@ -331,12 +331,12 @@ void GitHubActivityOverview::unsetCommits_percentage()
 {
     m_Commits_percentageIsSet = false;
 }
-int32_t GitHubActivityOverview::getCodeReviewPercentage() const
+int64_t GitHubActivityOverview::getCodeReviewPercentage() const
 {
     return m_Code_review_percentage;
 }
 
-void GitHubActivityOverview::setCodeReviewPercentage(int32_t value)
+void GitHubActivityOverview::setCodeReviewPercentage(int64_t value)
 {
     m_Code_review_percentage = value;
     m_Code_review_percentageIsSet = true;
@@ -351,12 +351,12 @@ void GitHubActivityOverview::unsetCode_review_percentage()
 {
     m_Code_review_percentageIsSet = false;
 }
-int32_t GitHubActivityOverview::getPullRequestsPercentage() const
+int64_t GitHubActivityOverview::getPullRequestsPercentage() const
 {
     return m_Pull_requests_percentage;
 }
 
-void GitHubActivityOverview::setPullRequestsPercentage(int32_t value)
+void GitHubActivityOverview::setPullRequestsPercentage(int64_t value)
 {
     m_Pull_requests_percentage = value;
     m_Pull_requests_percentageIsSet = true;
@@ -371,12 +371,12 @@ void GitHubActivityOverview::unsetPull_requests_percentage()
 {
     m_Pull_requests_percentageIsSet = false;
 }
-int32_t GitHubActivityOverview::getIssuesPercentage() const
+int64_t GitHubActivityOverview::getIssuesPercentage() const
 {
     return m_Issues_percentage;
 }
 
-void GitHubActivityOverview::setIssuesPercentage(int32_t value)
+void GitHubActivityOverview::setIssuesPercentage(int64_t value)
 {
     m_Issues_percentage = value;
     m_Issues_percentageIsSet = true;

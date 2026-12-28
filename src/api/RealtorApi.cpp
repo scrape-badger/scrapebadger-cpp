@@ -35,7 +35,7 @@ RealtorApi::~RealtorApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorGetFullPropertyDetail(utility::string_t propertyId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorGetFullPropertyDetail(utility::string_t propertyId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -198,7 +198,7 @@ pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorGetFullPropertyDetail(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -356,7 +356,7 @@ pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorListMarkets(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorLocationAutocomplete(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorLocationAutocomplete(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -785,7 +785,7 @@ pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorRealtorScraperHealthChec
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorSearchPropertyListings(boost::optional<utility::string_t> location, boost::optional<utility::string_t> market, boost::optional<utility::string_t> status, boost::optional<double> priceMin, boost::optional<double> priceMax, boost::optional<int32_t> bedsMin, boost::optional<int32_t> bathsMin, boost::optional<int32_t> sqftMin, boost::optional<int32_t> sqftMax, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> sort, boost::optional<int32_t> page, boost::optional<int32_t> limit, boost::optional<double> latMin, boost::optional<double> latMax, boost::optional<double> lngMin, boost::optional<double> lngMax, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RealtorApi::realtorSearchPropertyListings(boost::optional<utility::string_t> location, boost::optional<utility::string_t> market, boost::optional<utility::string_t> status, boost::optional<double> priceMin, boost::optional<double> priceMax, boost::optional<int64_t> bedsMin, boost::optional<int64_t> bathsMin, boost::optional<int64_t> sqftMin, boost::optional<int64_t> sqftMax, boost::optional<utility::string_t> propertyType, boost::optional<utility::string_t> sort, boost::optional<int64_t> page, boost::optional<int64_t> limit, boost::optional<double> latMin, boost::optional<double> latMax, boost::optional<double> lngMin, boost::optional<double> lngMax, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

@@ -24,7 +24,7 @@ WebhookTestResponse::WebhookTestResponse()
 {
     m_Success = false;
     m_SuccessIsSet = false;
-    m_Status_code = 0;
+    m_Status_code = 0L;
     m_Status_codeIsSet = false;
     m_Response_time_ms = 0.0;
     m_Response_time_msIsSet = false;
@@ -85,7 +85,7 @@ bool WebhookTestResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("status_code")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStatusCode;
+            int64_t refVal_setStatusCode;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStatusCode);
             setStatusCode(refVal_setStatusCode);
         }
@@ -155,7 +155,7 @@ bool WebhookTestResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("status_code"))))
     {
-        int32_t refVal_setStatusCode;
+        int64_t refVal_setStatusCode;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("status_code"))), refVal_setStatusCode );
         setStatusCode(refVal_setStatusCode);
     }
@@ -194,12 +194,12 @@ void WebhookTestResponse::unsetSuccess()
 {
     m_SuccessIsSet = false;
 }
-int32_t WebhookTestResponse::getStatusCode() const
+int64_t WebhookTestResponse::getStatusCode() const
 {
     return m_Status_code;
 }
 
-void WebhookTestResponse::setStatusCode(int32_t value)
+void WebhookTestResponse::setStatusCode(int64_t value)
 {
     m_Status_code = value;
     m_Status_codeIsSet = true;

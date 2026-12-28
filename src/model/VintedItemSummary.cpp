@@ -22,7 +22,7 @@ namespace model {
 
 VintedItemSummary::VintedItemSummary()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Title = utility::conversions::to_string_t("");
     m_TitleIsSet = false;
@@ -45,9 +45,9 @@ VintedItemSummary::VintedItemSummary()
     m_Is_visibleIsSet = false;
     m_Promoted = false;
     m_PromotedIsSet = false;
-    m_Favourite_count = 0;
+    m_Favourite_count = 0L;
     m_Favourite_countIsSet = false;
-    m_View_count = 0;
+    m_View_count = 0L;
     m_View_countIsSet = false;
     m_Service_fee = utility::conversions::to_string_t("");
     m_Service_feeIsSet = false;
@@ -179,7 +179,7 @@ bool VintedItemSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -299,7 +299,7 @@ bool VintedItemSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("favourite_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFavouriteCount;
+            int64_t refVal_setFavouriteCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFavouriteCount);
             setFavouriteCount(refVal_setFavouriteCount);
         }
@@ -309,7 +309,7 @@ bool VintedItemSummary::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("view_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setViewCount;
+            int64_t refVal_setViewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setViewCount);
             setViewCount(refVal_setViewCount);
         }
@@ -505,7 +505,7 @@ bool VintedItemSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -577,13 +577,13 @@ bool VintedItemSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("favourite_count"))))
     {
-        int32_t refVal_setFavouriteCount;
+        int64_t refVal_setFavouriteCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("favourite_count"))), refVal_setFavouriteCount );
         setFavouriteCount(refVal_setFavouriteCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("view_count"))))
     {
-        int32_t refVal_setViewCount;
+        int64_t refVal_setViewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("view_count"))), refVal_setViewCount );
         setViewCount(refVal_setViewCount);
     }
@@ -638,12 +638,12 @@ bool VintedItemSummary::fromMultiPart(std::shared_ptr<MultipartFormData> multipa
     return ok;
 }
 
-int32_t VintedItemSummary::getId() const
+int64_t VintedItemSummary::getId() const
 {
     return m_Id;
 }
 
-void VintedItemSummary::setId(int32_t value)
+void VintedItemSummary::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -878,12 +878,12 @@ void VintedItemSummary::unsetPromoted()
 {
     m_PromotedIsSet = false;
 }
-int32_t VintedItemSummary::getFavouriteCount() const
+int64_t VintedItemSummary::getFavouriteCount() const
 {
     return m_Favourite_count;
 }
 
-void VintedItemSummary::setFavouriteCount(int32_t value)
+void VintedItemSummary::setFavouriteCount(int64_t value)
 {
     m_Favourite_count = value;
     m_Favourite_countIsSet = true;
@@ -898,12 +898,12 @@ void VintedItemSummary::unsetFavourite_count()
 {
     m_Favourite_countIsSet = false;
 }
-int32_t VintedItemSummary::getViewCount() const
+int64_t VintedItemSummary::getViewCount() const
 {
     return m_View_count;
 }
 
-void VintedItemSummary::setViewCount(int32_t value)
+void VintedItemSummary::setViewCount(int64_t value)
 {
     m_View_count = value;
     m_View_countIsSet = true;

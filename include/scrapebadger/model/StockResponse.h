@@ -79,11 +79,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<int32_t>& getMissingProductIds();
+    std::vector<int64_t>& getMissingProductIds();
     bool missingProductIdsIsSet() const;
     void unsetMissing_product_ids();
 
-    void setMissingProductIds(std::vector<int32_t> value);
+    void setMissingProductIds(std::vector<int64_t> value);
 
 
 protected:
@@ -91,7 +91,7 @@ protected:
     bool m_MarketIsSet;
     std::vector<std::shared_ptr<StockProduct>> m_Products;
     bool m_ProductsIsSet;
-    std::vector<int32_t> m_Missing_product_ids;
+    std::vector<int64_t> m_Missing_product_ids;
     bool m_Missing_product_idsIsSet;
 };
 

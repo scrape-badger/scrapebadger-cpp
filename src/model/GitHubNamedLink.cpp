@@ -26,7 +26,7 @@ GitHubNamedLink::GitHubNamedLink()
     m_NameIsSet = false;
     m_Link = utility::conversions::to_string_t("");
     m_LinkIsSet = false;
-    m_Repository_count = 0;
+    m_Repository_count = 0L;
     m_Repository_countIsSet = false;
 }
 
@@ -89,7 +89,7 @@ bool GitHubNamedLink::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("repository_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRepositoryCount;
+            int64_t refVal_setRepositoryCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRepositoryCount);
             setRepositoryCount(refVal_setRepositoryCount);
         }
@@ -141,7 +141,7 @@ bool GitHubNamedLink::fromMultiPart(std::shared_ptr<MultipartFormData> multipart
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("repository_count"))))
     {
-        int32_t refVal_setRepositoryCount;
+        int64_t refVal_setRepositoryCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("repository_count"))), refVal_setRepositoryCount );
         setRepositoryCount(refVal_setRepositoryCount);
     }
@@ -188,12 +188,12 @@ void GitHubNamedLink::unsetLink()
 {
     m_LinkIsSet = false;
 }
-int32_t GitHubNamedLink::getRepositoryCount() const
+int64_t GitHubNamedLink::getRepositoryCount() const
 {
     return m_Repository_count;
 }
 
-void GitHubNamedLink::setRepositoryCount(int32_t value)
+void GitHubNamedLink::setRepositoryCount(int64_t value)
 {
     m_Repository_count = value;
     m_Repository_countIsSet = true;

@@ -168,11 +168,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRatingPercent() const;
+    int64_t getRatingPercent() const;
     bool ratingPercentIsSet() const;
     void unsetRating_percent();
 
-    void setRatingPercent(int32_t value);
+    void setRatingPercent(int64_t value);
 
     /// <summary>
     /// 
@@ -222,20 +222,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getHelpful() const;
+    int64_t getHelpful() const;
     bool helpfulIsSet() const;
     void unsetHelpful();
 
-    void setHelpful(int32_t value);
+    void setHelpful(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getUnhelpful() const;
+    int64_t getUnhelpful() const;
     bool unhelpfulIsSet() const;
     void unsetUnhelpful();
 
-    void setUnhelpful(int32_t value);
+    void setUnhelpful(int64_t value);
 
 
 protected:
@@ -263,7 +263,7 @@ protected:
     bool m_Translated_consIsSet;
     utility::string_t m_Id;
     bool m_IdIsSet;
-    int32_t m_Rating_percent;
+    int64_t m_Rating_percent;
     bool m_Rating_percentIsSet;
     utility::string_t m_Pros;
     bool m_ProsIsSet;
@@ -275,9 +275,9 @@ protected:
     bool m_SourceIsSet;
     utility::string_t m_Seller;
     bool m_SellerIsSet;
-    int32_t m_Helpful;
+    int64_t m_Helpful;
     bool m_HelpfulIsSet;
-    int32_t m_Unhelpful;
+    int64_t m_Unhelpful;
     bool m_UnhelpfulIsSet;
 };
 

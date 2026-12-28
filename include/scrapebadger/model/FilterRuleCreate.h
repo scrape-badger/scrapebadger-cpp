@@ -84,11 +84,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getMaxResultsPerPoll() const;
+    int64_t getMaxResultsPerPoll() const;
     bool maxResultsPerPollIsSet() const;
     void unsetMax_results_per_poll();
 
-    void setMaxResultsPerPoll(int32_t value);
+    void setMaxResultsPerPoll(int64_t value);
 
     /// <summary>
     /// 
@@ -116,7 +116,7 @@ protected:
     bool m_QueryIsSet;
     double m_Interval_seconds;
     bool m_Interval_secondsIsSet;
-    int32_t m_Max_results_per_poll;
+    int64_t m_Max_results_per_poll;
     bool m_Max_results_per_pollIsSet;
     utility::string_t m_Webhook_url;
     bool m_Webhook_urlIsSet;

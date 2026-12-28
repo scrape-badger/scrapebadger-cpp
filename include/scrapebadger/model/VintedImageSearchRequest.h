@@ -21,9 +21,7 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
-#include <map>
 
 namespace org {
 namespace openapitools {
@@ -57,7 +55,7 @@ public:
     /// VintedImageSearchRequest members
 
     /// <summary>
-    /// 
+    /// Public HTTP(S) image URL. Supply exactly one of image_url or image_base64.
     /// </summary>
     utility::string_t getImageUrl() const;
     bool imageUrlIsSet() const;
@@ -66,7 +64,7 @@ public:
     void setImageUrl(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// JPEG, PNG or WebP, at most 5 MiB decoded. Bare base64 or a data:image/...;base64 URL.
     /// </summary>
     utility::string_t getImageBase64() const;
     bool imageBase64IsSet() const;
@@ -86,20 +84,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPerPage() const;
+    int64_t getPerPage() const;
     bool perPageIsSet() const;
     void unsetPer_page();
 
-    void setPerPage(int32_t value);
+    void setPerPage(int64_t value);
 
     /// <summary>
     /// 
@@ -120,7 +118,7 @@ public:
     void setPriceTo(double value);
 
     /// <summary>
-    /// 
+    /// Comma-separated brand IDs
     /// </summary>
     utility::string_t getBrandIds() const;
     bool brandIdsIsSet() const;
@@ -129,7 +127,7 @@ public:
     void setBrandIds(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Comma-separated category IDs
     /// </summary>
     utility::string_t getCatalogIds() const;
     bool catalogIdsIsSet() const;
@@ -138,7 +136,7 @@ public:
     void setCatalogIds(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Comma-separated color IDs
     /// </summary>
     utility::string_t getColorIds() const;
     bool colorIdsIsSet() const;
@@ -147,7 +145,7 @@ public:
     void setColorIds(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Comma-separated size IDs
     /// </summary>
     utility::string_t getSizeIds() const;
     bool sizeIdsIsSet() const;
@@ -156,7 +154,7 @@ public:
     void setSizeIds(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Comma-separated material IDs
     /// </summary>
     utility::string_t getMaterialIds() const;
     bool materialIdsIsSet() const;
@@ -165,7 +163,7 @@ public:
     void setMaterialIds(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Comma-separated condition IDs
     /// </summary>
     utility::string_t getStatusIds() const;
     bool statusIdsIsSet() const;
@@ -174,16 +172,16 @@ public:
     void setStatusIds(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Pagination time from the preceding page
     /// </summary>
-    int32_t getTime() const;
+    int64_t getTime() const;
     bool timeIsSet() const;
     void unsetTime();
 
-    void setTime(int32_t value);
+    void setTime(int64_t value);
 
     /// <summary>
-    /// 
+    /// Reuse across pages of one search
     /// </summary>
     utility::string_t getSearchSessionId() const;
     bool searchSessionIdIsSet() const;
@@ -199,9 +197,9 @@ protected:
     bool m_Image_base64IsSet;
     utility::string_t m_Market;
     bool m_MarketIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Per_page;
+    int64_t m_Per_page;
     bool m_Per_pageIsSet;
     double m_Price_from;
     bool m_Price_fromIsSet;
@@ -219,7 +217,7 @@ protected:
     bool m_Material_idsIsSet;
     utility::string_t m_Status_ids;
     bool m_Status_idsIsSet;
-    int32_t m_Time;
+    int64_t m_Time;
     bool m_TimeIsSet;
     utility::string_t m_Search_session_id;
     bool m_Search_session_idIsSet;

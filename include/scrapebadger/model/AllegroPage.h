@@ -89,29 +89,29 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAvailableCount() const;
+    int64_t getAvailableCount() const;
     bool availableCountIsSet() const;
     void unsetAvailable_count();
 
-    void setAvailableCount(int32_t value);
+    void setAvailableCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getProductsCount() const;
+    int64_t getProductsCount() const;
     bool productsCountIsSet() const;
     void unsetProducts_count();
 
-    void setProductsCount(int32_t value);
+    void setProductsCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAppliedFiltersCount() const;
+    int64_t getAppliedFiltersCount() const;
     bool appliedFiltersCountIsSet() const;
     void unsetApplied_filters_count();
 
-    void setAppliedFiltersCount(int32_t value);
+    void setAppliedFiltersCount(int64_t value);
 
     /// <summary>
     /// 
@@ -143,38 +143,38 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalResults() const;
+    int64_t getTotalResults() const;
     bool totalResultsIsSet() const;
     void unsetTotal_results();
 
-    void setTotalResults(int32_t value);
+    void setTotalResults(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalPages() const;
+    int64_t getTotalPages() const;
     bool totalPagesIsSet() const;
     void unsetTotal_pages();
 
-    void setTotalPages(int32_t value);
+    void setTotalPages(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNextPage() const;
+    int64_t getNextPage() const;
     bool nextPageIsSet() const;
     void unsetNext_page();
 
-    void setNextPage(int32_t value);
+    void setNextPage(int64_t value);
 
     /// <summary>
     /// 
@@ -193,11 +193,11 @@ protected:
     bool m_Search_phraseIsSet;
     utility::string_t m_Order;
     bool m_OrderIsSet;
-    int32_t m_Available_count;
+    int64_t m_Available_count;
     bool m_Available_countIsSet;
-    int32_t m_Products_count;
+    int64_t m_Products_count;
     bool m_Products_countIsSet;
-    int32_t m_Applied_filters_count;
+    int64_t m_Applied_filters_count;
     bool m_Applied_filters_countIsSet;
     bool m_Products_listing;
     bool m_Products_listingIsSet;
@@ -205,13 +205,13 @@ protected:
     bool m_Result_set_too_largeIsSet;
     utility::string_t m_Market;
     bool m_MarketIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Total_results;
+    int64_t m_Total_results;
     bool m_Total_resultsIsSet;
-    int32_t m_Total_pages;
+    int64_t m_Total_pages;
     bool m_Total_pagesIsSet;
-    int32_t m_Next_page;
+    int64_t m_Next_page;
     bool m_Next_pageIsSet;
     std::vector<std::shared_ptr<AllegroItem>> m_Items;
     bool m_ItemsIsSet;

@@ -22,7 +22,7 @@ namespace model {
 
 YelpBusiness::YelpBusiness()
 {
-    m_Position = 0;
+    m_Position = 0L;
     m_PositionIsSet = false;
     m_Is_ad = false;
     m_Is_adIsSet = false;
@@ -36,11 +36,11 @@ YelpBusiness::YelpBusiness()
     m_UrlIsSet = false;
     m_Rating = 0.0;
     m_RatingIsSet = false;
-    m_Review_count = 0;
+    m_Review_count = 0L;
     m_Review_countIsSet = false;
     m_Price = utility::conversions::to_string_t("");
     m_PriceIsSet = false;
-    m_Price_level = 0;
+    m_Price_level = 0L;
     m_Price_levelIsSet = false;
     m_CategoriesIsSet = false;
     m_NeighborhoodsIsSet = false;
@@ -206,7 +206,7 @@ bool YelpBusiness::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("position")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPosition;
+            int64_t refVal_setPosition;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPosition);
             setPosition(refVal_setPosition);
         }
@@ -276,7 +276,7 @@ bool YelpBusiness::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReviewCount;
+            int64_t refVal_setReviewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCount);
             setReviewCount(refVal_setReviewCount);
         }
@@ -296,7 +296,7 @@ bool YelpBusiness::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("price_level")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPriceLevel;
+            int64_t refVal_setPriceLevel;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPriceLevel);
             setPriceLevel(refVal_setPriceLevel);
         }
@@ -602,7 +602,7 @@ bool YelpBusiness::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("position"))))
     {
-        int32_t refVal_setPosition;
+        int64_t refVal_setPosition;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("position"))), refVal_setPosition );
         setPosition(refVal_setPosition);
     }
@@ -644,7 +644,7 @@ bool YelpBusiness::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review_count"))))
     {
-        int32_t refVal_setReviewCount;
+        int64_t refVal_setReviewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count"))), refVal_setReviewCount );
         setReviewCount(refVal_setReviewCount);
     }
@@ -656,7 +656,7 @@ bool YelpBusiness::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("price_level"))))
     {
-        int32_t refVal_setPriceLevel;
+        int64_t refVal_setPriceLevel;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("price_level"))), refVal_setPriceLevel );
         setPriceLevel(refVal_setPriceLevel);
     }
@@ -765,12 +765,12 @@ bool YelpBusiness::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     return ok;
 }
 
-int32_t YelpBusiness::getPosition() const
+int64_t YelpBusiness::getPosition() const
 {
     return m_Position;
 }
 
-void YelpBusiness::setPosition(int32_t value)
+void YelpBusiness::setPosition(int64_t value)
 {
     m_Position = value;
     m_PositionIsSet = true;
@@ -905,12 +905,12 @@ void YelpBusiness::unsetRating()
 {
     m_RatingIsSet = false;
 }
-int32_t YelpBusiness::getReviewCount() const
+int64_t YelpBusiness::getReviewCount() const
 {
     return m_Review_count;
 }
 
-void YelpBusiness::setReviewCount(int32_t value)
+void YelpBusiness::setReviewCount(int64_t value)
 {
     m_Review_count = value;
     m_Review_countIsSet = true;
@@ -945,12 +945,12 @@ void YelpBusiness::unsetPrice()
 {
     m_PriceIsSet = false;
 }
-int32_t YelpBusiness::getPriceLevel() const
+int64_t YelpBusiness::getPriceLevel() const
 {
     return m_Price_level;
 }
 
-void YelpBusiness::setPriceLevel(int32_t value)
+void YelpBusiness::setPriceLevel(int64_t value)
 {
     m_Price_level = value;
     m_Price_levelIsSet = true;

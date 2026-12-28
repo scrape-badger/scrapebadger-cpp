@@ -67,7 +67,7 @@ public:
     void setRequests(const std::vector<std::shared_ptr<BatchItem>>& value);
 
     /// <summary>
-    /// 
+    /// Webhook for every item.
     /// </summary>
     utility::string_t getCallbackUrl() const;
     bool callbackUrlIsSet() const;

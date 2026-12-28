@@ -35,7 +35,7 @@ GumtreeApi::~GumtreeApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetListing(utility::string_t listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetListing(utility::string_t listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -198,7 +198,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetListing(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetSearchFilters(boost::optional<utility::string_t> category, boost::optional<utility::string_t> location, boost::optional<utility::string_t> query, boost::optional<utility::string_t> filters, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetSearchFilters(boost::optional<utility::string_t> category, boost::optional<utility::string_t> location, boost::optional<utility::string_t> query, boost::optional<utility::string_t> filters, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -376,7 +376,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetSearchFilters(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetSellerListings(utility::string_t listingId, boost::optional<int32_t> page, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGetSellerListings(utility::string_t listingId, boost::optional<int64_t> page, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -803,7 +803,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeGumtreeScraperHealthChec
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListCategories(boost::optional<int32_t> parentId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListCategories(boost::optional<int64_t> parentId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -969,7 +969,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListCategories(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListLocations(boost::optional<int32_t> parentId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListLocations(boost::optional<int64_t> parentId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1135,7 +1135,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListLocations(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1293,7 +1293,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeListMarkets(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeLocationSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeLocationSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1458,7 +1458,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeLocationSuggestions(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeSearchListings(boost::optional<utility::string_t> query, boost::optional<utility::string_t> category, boost::optional<utility::string_t> location, boost::optional<double> distance, boost::optional<int32_t> minPrice, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> sellerType, boost::optional<bool> urgentOnly, boost::optional<bool> withPhotos, boost::optional<utility::string_t> filters, boost::optional<int32_t> page, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeSearchListings(boost::optional<utility::string_t> query, boost::optional<utility::string_t> category, boost::optional<utility::string_t> location, boost::optional<double> distance, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> sellerType, boost::optional<bool> urgentOnly, boost::optional<bool> withPhotos, boost::optional<utility::string_t> filters, boost::optional<int64_t> page, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1668,7 +1668,7 @@ pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeSearchListings(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GumtreeApi::gumtreeSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

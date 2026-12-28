@@ -34,7 +34,7 @@ BusinessRef::BusinessRef()
     m_Trust_scoreIsSet = false;
     m_Stars = 0.0;
     m_StarsIsSet = false;
-    m_Review_count = 0;
+    m_Review_count = 0L;
     m_Review_countIsSet = false;
 }
 
@@ -153,7 +153,7 @@ bool BusinessRef::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReviewCount;
+            int64_t refVal_setReviewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCount);
             setReviewCount(refVal_setReviewCount);
         }
@@ -245,7 +245,7 @@ bool BusinessRef::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review_count"))))
     {
-        int32_t refVal_setReviewCount;
+        int64_t refVal_setReviewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count"))), refVal_setReviewCount );
         setReviewCount(refVal_setReviewCount);
     }
@@ -372,12 +372,12 @@ void BusinessRef::unsetStars()
 {
     m_StarsIsSet = false;
 }
-int32_t BusinessRef::getReviewCount() const
+int64_t BusinessRef::getReviewCount() const
 {
     return m_Review_count;
 }
 
-void BusinessRef::setReviewCount(int32_t value)
+void BusinessRef::setReviewCount(int64_t value)
 {
     m_Review_count = value;
     m_Review_countIsSet = true;

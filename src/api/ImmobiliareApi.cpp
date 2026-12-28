@@ -35,7 +35,7 @@ ImmobiliareApi::~ImmobiliareApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetAgencyProfile(int32_t agencyId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetAgencyProfile(int64_t agencyId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -198,7 +198,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetAgencyProfile
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetAnAgencySListings(int32_t agencyId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> contract, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetAnAgencySListings(int64_t agencyId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> contract, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -369,7 +369,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetAnAgencySList
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetListingDetail(int32_t listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareGetListingDetail(int64_t listingId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -792,7 +792,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareImmobiliareScrap
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareListFilterEnums(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareListFilterEnums(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -950,7 +950,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareListFilterEnums(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1108,7 +1108,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareListMarkets(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareLocationAutocomplete(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareLocationAutocomplete(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1273,7 +1273,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareLocationAutocomp
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliarePriceMTimeSeries(utility::string_t regionId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> provinceId, boost::optional<utility::string_t> cityId, boost::optional<utility::string_t> contract, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliarePriceMTimeSeries(utility::string_t regionId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> provinceId, boost::optional<utility::string_t> cityId, boost::optional<utility::string_t> contract, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1450,7 +1450,7 @@ pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliarePriceMTimeSeries
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareSearchListings(boost::optional<utility::string_t> market, boost::optional<utility::string_t> location, boost::optional<utility::string_t> regionId, boost::optional<utility::string_t> provinceId, boost::optional<utility::string_t> cityId, boost::optional<utility::string_t> contract, boost::optional<utility::string_t> category, boost::optional<int32_t> priceMin, boost::optional<int32_t> priceMax, boost::optional<int32_t> surfaceMin, boost::optional<int32_t> surfaceMax, boost::optional<int32_t> roomsMin, boost::optional<int32_t> roomsMax, boost::optional<int32_t> bathroomsMin, boost::optional<utility::string_t> sort, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ImmobiliareApi::immobiliareSearchListings(boost::optional<utility::string_t> market, boost::optional<utility::string_t> location, boost::optional<utility::string_t> regionId, boost::optional<utility::string_t> provinceId, boost::optional<utility::string_t> cityId, boost::optional<utility::string_t> contract, boost::optional<utility::string_t> category, boost::optional<int64_t> priceMin, boost::optional<int64_t> priceMax, boost::optional<int64_t> surfaceMin, boost::optional<int64_t> surfaceMax, boost::optional<int64_t> roomsMin, boost::optional<int64_t> roomsMax, boost::optional<int64_t> bathroomsMin, boost::optional<utility::string_t> sort, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

@@ -295,7 +295,7 @@ pplx::task<std::shared_ptr<AnyType>> BingApi::bingBingScraperHealthCheckHead() c
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BingApi::bingImageSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> count, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BingApi::bingImageSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> count, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -468,7 +468,7 @@ pplx::task<std::shared_ptr<AnyType>> BingApi::bingImageSearch(utility::string_t 
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BingApi::bingListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BingApi::bingListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -626,7 +626,7 @@ pplx::task<std::shared_ptr<AnyType>> BingApi::bingListSupportedMarkets(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BingApi::bingNewsSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> freshness, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BingApi::bingNewsSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> freshness, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -795,7 +795,7 @@ pplx::task<std::shared_ptr<AnyType>> BingApi::bingNewsSearch(utility::string_t q
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BingApi::bingSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BingApi::bingSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -960,7 +960,7 @@ pplx::task<std::shared_ptr<AnyType>> BingApi::bingSearchSuggestions(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BingApi::bingVideoSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> count, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BingApi::bingVideoSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> count, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1133,7 +1133,7 @@ pplx::task<std::shared_ptr<AnyType>> BingApi::bingVideoSearch(utility::string_t 
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BingApi::bingWebSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int32_t> count, boost::optional<int32_t> offset, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BingApi::bingWebSearch(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<int64_t> count, boost::optional<int64_t> offset, boost::optional<utility::string_t> safeSearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

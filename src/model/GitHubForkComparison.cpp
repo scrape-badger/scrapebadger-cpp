@@ -22,9 +22,9 @@ namespace model {
 
 GitHubForkComparison::GitHubForkComparison()
 {
-    m_Ahead = 0;
+    m_Ahead = 0L;
     m_AheadIsSet = false;
-    m_Behind = 0;
+    m_Behind = 0L;
     m_BehindIsSet = false;
     m_Base_branch = utility::conversions::to_string_t("");
     m_Base_branchIsSet = false;
@@ -81,7 +81,7 @@ bool GitHubForkComparison::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("ahead")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setAhead;
+            int64_t refVal_setAhead;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAhead);
             setAhead(refVal_setAhead);
         }
@@ -91,7 +91,7 @@ bool GitHubForkComparison::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("behind")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBehind;
+            int64_t refVal_setBehind;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBehind);
             setBehind(refVal_setBehind);
         }
@@ -169,13 +169,13 @@ bool GitHubForkComparison::fromMultiPart(std::shared_ptr<MultipartFormData> mult
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("ahead"))))
     {
-        int32_t refVal_setAhead;
+        int64_t refVal_setAhead;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ahead"))), refVal_setAhead );
         setAhead(refVal_setAhead);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("behind"))))
     {
-        int32_t refVal_setBehind;
+        int64_t refVal_setBehind;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("behind"))), refVal_setBehind );
         setBehind(refVal_setBehind);
     }
@@ -200,12 +200,12 @@ bool GitHubForkComparison::fromMultiPart(std::shared_ptr<MultipartFormData> mult
     return ok;
 }
 
-int32_t GitHubForkComparison::getAhead() const
+int64_t GitHubForkComparison::getAhead() const
 {
     return m_Ahead;
 }
 
-void GitHubForkComparison::setAhead(int32_t value)
+void GitHubForkComparison::setAhead(int64_t value)
 {
     m_Ahead = value;
     m_AheadIsSet = true;
@@ -220,12 +220,12 @@ void GitHubForkComparison::unsetAhead()
 {
     m_AheadIsSet = false;
 }
-int32_t GitHubForkComparison::getBehind() const
+int64_t GitHubForkComparison::getBehind() const
 {
     return m_Behind;
 }
 
-void GitHubForkComparison::setBehind(int32_t value)
+void GitHubForkComparison::setBehind(int64_t value)
 {
     m_Behind = value;
     m_BehindIsSet = true;

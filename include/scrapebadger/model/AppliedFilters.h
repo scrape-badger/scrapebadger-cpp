@@ -69,11 +69,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<int32_t>& getStars();
+    std::vector<int64_t>& getStars();
     bool starsIsSet() const;
     void unsetStars();
 
-    void setStars(std::vector<int32_t> value);
+    void setStars(std::vector<int64_t> value);
 
     /// <summary>
     /// 
@@ -133,7 +133,7 @@ public:
 protected:
     utility::string_t m_Languages;
     bool m_LanguagesIsSet;
-    std::vector<int32_t> m_Stars;
+    std::vector<int64_t> m_Stars;
     bool m_StarsIsSet;
     utility::string_t m_date;
     bool m_dateIsSet;

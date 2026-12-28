@@ -68,39 +68,39 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotal() const;
+    int64_t getTotal() const;
     bool totalIsSet() const;
     void unsetTotal();
 
-    void setTotal(int32_t value);
+    void setTotal(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPageSize() const;
+    int64_t getPageSize() const;
     bool pageSizeIsSet() const;
     void unsetPage_size();
 
-    void setPageSize(int32_t value);
+    void setPageSize(int64_t value);
 
 
 protected:
     std::vector<std::shared_ptr<FilterRuleResponse>> m_Rules;
     bool m_RulesIsSet;
-    int32_t m_Total;
+    int64_t m_Total;
     bool m_TotalIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Page_size;
+    int64_t m_Page_size;
     bool m_Page_sizeIsSet;
 };
 

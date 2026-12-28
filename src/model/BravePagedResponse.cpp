@@ -30,7 +30,7 @@ BravePagedResponse::BravePagedResponse()
     m_Ui_languageIsSet = false;
     m_Safe_search = utility::conversions::to_string_t("");
     m_Safe_searchIsSet = false;
-    m_Result_count = 0;
+    m_Result_count = 0L;
     m_Result_countIsSet = false;
     m_ResultsIsSet = false;
     m_Query_infoIsSet = false;
@@ -40,10 +40,11 @@ BravePagedResponse::BravePagedResponse()
     m_Fetched_atIsSet = false;
     m_Fetched_utc = 0.0;
     m_Fetched_utcIsSet = false;
-    m_Page = 0;
+    m_Page = 0L;
     m_PageIsSet = false;
     m_Has_next = false;
     m_Has_nextIsSet = false;
+    m_Next_page = 0L;
     m_Next_pageIsSet = false;
 }
 
@@ -166,7 +167,7 @@ bool BravePagedResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("result_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setResultCount;
+            int64_t refVal_setResultCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setResultCount);
             setResultCount(refVal_setResultCount);
         }
@@ -226,7 +227,7 @@ bool BravePagedResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPage;
+            int64_t refVal_setPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPage);
             setPage(refVal_setPage);
         }
@@ -246,7 +247,7 @@ bool BravePagedResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("next_page")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Next_Page> refVal_setNextPage;
+            int64_t refVal_setNextPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setNextPage);
             setNextPage(refVal_setNextPage);
         }
@@ -350,7 +351,7 @@ bool BravePagedResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multip
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("result_count"))))
     {
-        int32_t refVal_setResultCount;
+        int64_t refVal_setResultCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("result_count"))), refVal_setResultCount );
         setResultCount(refVal_setResultCount);
     }
@@ -386,7 +387,7 @@ bool BravePagedResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multip
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page"))))
     {
-        int32_t refVal_setPage;
+        int64_t refVal_setPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page"))), refVal_setPage );
         setPage(refVal_setPage);
     }
@@ -398,7 +399,7 @@ bool BravePagedResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multip
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("next_page"))))
     {
-        std::shared_ptr<Next_Page> refVal_setNextPage;
+        int64_t refVal_setNextPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("next_page"))), refVal_setNextPage );
         setNextPage(refVal_setNextPage);
     }
@@ -485,12 +486,12 @@ void BravePagedResponse::unsetSafe_search()
 {
     m_Safe_searchIsSet = false;
 }
-int32_t BravePagedResponse::getResultCount() const
+int64_t BravePagedResponse::getResultCount() const
 {
     return m_Result_count;
 }
 
-void BravePagedResponse::setResultCount(int32_t value)
+void BravePagedResponse::setResultCount(int64_t value)
 {
     m_Result_count = value;
     m_Result_countIsSet = true;
@@ -605,12 +606,12 @@ void BravePagedResponse::unsetFetched_utc()
 {
     m_Fetched_utcIsSet = false;
 }
-int32_t BravePagedResponse::getPage() const
+int64_t BravePagedResponse::getPage() const
 {
     return m_Page;
 }
 
-void BravePagedResponse::setPage(int32_t value)
+void BravePagedResponse::setPage(int64_t value)
 {
     m_Page = value;
     m_PageIsSet = true;
@@ -645,12 +646,12 @@ void BravePagedResponse::unsetHas_next()
 {
     m_Has_nextIsSet = false;
 }
-std::shared_ptr<Next_Page> BravePagedResponse::getNextPage() const
+int64_t BravePagedResponse::getNextPage() const
 {
     return m_Next_page;
 }
 
-void BravePagedResponse::setNextPage(const std::shared_ptr<Next_Page>& value)
+void BravePagedResponse::setNextPage(int64_t value)
 {
     m_Next_page = value;
     m_Next_pageIsSet = true;

@@ -42,7 +42,7 @@ AllegroDetail::AllegroDetail()
     m_Super_sellerIsSet = false;
     m_Rating = 0.0;
     m_RatingIsSet = false;
-    m_Rating_count = 0;
+    m_Rating_count = 0L;
     m_Rating_countIsSet = false;
     m_ParametersIsSet = false;
     m_Offer_status = utility::conversions::to_string_t("");
@@ -51,9 +51,9 @@ AllegroDetail::AllegroDetail()
     m_Original_titleIsSet = false;
     m_Buy_now = false;
     m_Buy_nowIsSet = false;
-    m_Buyer_count = 0;
+    m_Buyer_count = 0L;
     m_Buyer_countIsSet = false;
-    m_Offer_count = 0;
+    m_Offer_count = 0L;
     m_Offer_countIsSet = false;
     m_Product_offers_url = utility::conversions::to_string_t("");
     m_Product_offers_urlIsSet = false;
@@ -83,9 +83,9 @@ AllegroDetail::AllegroDetail()
     m_Return_cost_labelIsSet = false;
     m_Seller_company_verified = false;
     m_Seller_company_verifiedIsSet = false;
-    m_Seller_positive_count_last_year = 0;
+    m_Seller_positive_count_last_year = 0L;
     m_Seller_positive_count_last_yearIsSet = false;
-    m_Seller_negative_count_last_year = 0;
+    m_Seller_negative_count_last_year = 0L;
     m_Seller_negative_count_last_yearIsSet = false;
     m_Seller_positive_percent_last_year = 0.0;
     m_Seller_positive_percent_last_yearIsSet = false;
@@ -134,15 +134,15 @@ AllegroDetail::AllegroDetail()
     m_Stock_typeIsSet = false;
     m_Stock_hidden = false;
     m_Stock_hiddenIsSet = false;
-    m_Purchase_limit = 0;
+    m_Purchase_limit = 0L;
     m_Purchase_limitIsSet = false;
     m_Verified_international_seller = false;
     m_Verified_international_sellerIsSet = false;
     m_Rating_label = utility::conversions::to_string_t("");
     m_Rating_labelIsSet = false;
-    m_Review_count = 0;
+    m_Review_count = 0L;
     m_Review_countIsSet = false;
-    m_Deleted_rating_count = 0;
+    m_Deleted_rating_count = 0L;
     m_Deleted_rating_countIsSet = false;
     m_Rating_distributionIsSet = false;
     m_FeaturesIsSet = false;
@@ -166,9 +166,9 @@ AllegroDetail::AllegroDetail()
     m_ConditionIsSet = false;
     m_Availability = utility::conversions::to_string_t("");
     m_AvailabilityIsSet = false;
-    m_Stock = 0;
+    m_Stock = 0L;
     m_StockIsSet = false;
-    m_Return_days = 0;
+    m_Return_days = 0L;
     m_Return_daysIsSet = false;
     m_Seller_rating = utility::conversions::to_string_t("");
     m_Seller_ratingIsSet = false;
@@ -622,7 +622,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRatingCount;
+            int64_t refVal_setRatingCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRatingCount);
             setRatingCount(refVal_setRatingCount);
         }
@@ -672,7 +672,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("buyer_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBuyerCount;
+            int64_t refVal_setBuyerCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBuyerCount);
             setBuyerCount(refVal_setBuyerCount);
         }
@@ -682,7 +682,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("offer_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOfferCount;
+            int64_t refVal_setOfferCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOfferCount);
             setOfferCount(refVal_setOfferCount);
         }
@@ -832,7 +832,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_positive_count_last_year")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSellerPositiveCountLastYear;
+            int64_t refVal_setSellerPositiveCountLastYear;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSellerPositiveCountLastYear);
             setSellerPositiveCountLastYear(refVal_setSellerPositiveCountLastYear);
         }
@@ -842,7 +842,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("seller_negative_count_last_year")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSellerNegativeCountLastYear;
+            int64_t refVal_setSellerNegativeCountLastYear;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSellerNegativeCountLastYear);
             setSellerNegativeCountLastYear(refVal_setSellerNegativeCountLastYear);
         }
@@ -1102,7 +1102,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("purchase_limit")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPurchaseLimit;
+            int64_t refVal_setPurchaseLimit;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPurchaseLimit);
             setPurchaseLimit(refVal_setPurchaseLimit);
         }
@@ -1132,7 +1132,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReviewCount;
+            int64_t refVal_setReviewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReviewCount);
             setReviewCount(refVal_setReviewCount);
         }
@@ -1142,7 +1142,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("deleted_rating_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setDeletedRatingCount;
+            int64_t refVal_setDeletedRatingCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDeletedRatingCount);
             setDeletedRatingCount(refVal_setDeletedRatingCount);
         }
@@ -1282,7 +1282,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("stock")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStock;
+            int64_t refVal_setStock;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStock);
             setStock(refVal_setStock);
         }
@@ -1292,7 +1292,7 @@ bool AllegroDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("return_days")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setReturnDays;
+            int64_t refVal_setReturnDays;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReturnDays);
             setReturnDays(refVal_setReturnDays);
         }
@@ -1720,7 +1720,7 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating_count"))))
     {
-        int32_t refVal_setRatingCount;
+        int64_t refVal_setRatingCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating_count"))), refVal_setRatingCount );
         setRatingCount(refVal_setRatingCount);
     }
@@ -1750,13 +1750,13 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("buyer_count"))))
     {
-        int32_t refVal_setBuyerCount;
+        int64_t refVal_setBuyerCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("buyer_count"))), refVal_setBuyerCount );
         setBuyerCount(refVal_setBuyerCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("offer_count"))))
     {
-        int32_t refVal_setOfferCount;
+        int64_t refVal_setOfferCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("offer_count"))), refVal_setOfferCount );
         setOfferCount(refVal_setOfferCount);
     }
@@ -1846,13 +1846,13 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("seller_positive_count_last_year"))))
     {
-        int32_t refVal_setSellerPositiveCountLastYear;
+        int64_t refVal_setSellerPositiveCountLastYear;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_positive_count_last_year"))), refVal_setSellerPositiveCountLastYear );
         setSellerPositiveCountLastYear(refVal_setSellerPositiveCountLastYear);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("seller_negative_count_last_year"))))
     {
-        int32_t refVal_setSellerNegativeCountLastYear;
+        int64_t refVal_setSellerNegativeCountLastYear;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("seller_negative_count_last_year"))), refVal_setSellerNegativeCountLastYear );
         setSellerNegativeCountLastYear(refVal_setSellerNegativeCountLastYear);
     }
@@ -2008,7 +2008,7 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("purchase_limit"))))
     {
-        int32_t refVal_setPurchaseLimit;
+        int64_t refVal_setPurchaseLimit;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("purchase_limit"))), refVal_setPurchaseLimit );
         setPurchaseLimit(refVal_setPurchaseLimit);
     }
@@ -2026,13 +2026,13 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review_count"))))
     {
-        int32_t refVal_setReviewCount;
+        int64_t refVal_setReviewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review_count"))), refVal_setReviewCount );
         setReviewCount(refVal_setReviewCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("deleted_rating_count"))))
     {
-        int32_t refVal_setDeletedRatingCount;
+        int64_t refVal_setDeletedRatingCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("deleted_rating_count"))), refVal_setDeletedRatingCount );
         setDeletedRatingCount(refVal_setDeletedRatingCount);
     }
@@ -2116,13 +2116,13 @@ bool AllegroDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("stock"))))
     {
-        int32_t refVal_setStock;
+        int64_t refVal_setStock;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("stock"))), refVal_setStock );
         setStock(refVal_setStock);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("return_days"))))
     {
-        int32_t refVal_setReturnDays;
+        int64_t refVal_setReturnDays;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("return_days"))), refVal_setReturnDays );
         setReturnDays(refVal_setReturnDays);
     }
@@ -2341,12 +2341,12 @@ void AllegroDetail::unsetRating()
 {
     m_RatingIsSet = false;
 }
-int32_t AllegroDetail::getRatingCount() const
+int64_t AllegroDetail::getRatingCount() const
 {
     return m_Rating_count;
 }
 
-void AllegroDetail::setRatingCount(int32_t value)
+void AllegroDetail::setRatingCount(int64_t value)
 {
     m_Rating_count = value;
     m_Rating_countIsSet = true;
@@ -2441,12 +2441,12 @@ void AllegroDetail::unsetBuy_now()
 {
     m_Buy_nowIsSet = false;
 }
-int32_t AllegroDetail::getBuyerCount() const
+int64_t AllegroDetail::getBuyerCount() const
 {
     return m_Buyer_count;
 }
 
-void AllegroDetail::setBuyerCount(int32_t value)
+void AllegroDetail::setBuyerCount(int64_t value)
 {
     m_Buyer_count = value;
     m_Buyer_countIsSet = true;
@@ -2461,12 +2461,12 @@ void AllegroDetail::unsetBuyer_count()
 {
     m_Buyer_countIsSet = false;
 }
-int32_t AllegroDetail::getOfferCount() const
+int64_t AllegroDetail::getOfferCount() const
 {
     return m_Offer_count;
 }
 
-void AllegroDetail::setOfferCount(int32_t value)
+void AllegroDetail::setOfferCount(int64_t value)
 {
     m_Offer_count = value;
     m_Offer_countIsSet = true;
@@ -2761,12 +2761,12 @@ void AllegroDetail::unsetSeller_company_verified()
 {
     m_Seller_company_verifiedIsSet = false;
 }
-int32_t AllegroDetail::getSellerPositiveCountLastYear() const
+int64_t AllegroDetail::getSellerPositiveCountLastYear() const
 {
     return m_Seller_positive_count_last_year;
 }
 
-void AllegroDetail::setSellerPositiveCountLastYear(int32_t value)
+void AllegroDetail::setSellerPositiveCountLastYear(int64_t value)
 {
     m_Seller_positive_count_last_year = value;
     m_Seller_positive_count_last_yearIsSet = true;
@@ -2781,12 +2781,12 @@ void AllegroDetail::unsetSeller_positive_count_last_year()
 {
     m_Seller_positive_count_last_yearIsSet = false;
 }
-int32_t AllegroDetail::getSellerNegativeCountLastYear() const
+int64_t AllegroDetail::getSellerNegativeCountLastYear() const
 {
     return m_Seller_negative_count_last_year;
 }
 
-void AllegroDetail::setSellerNegativeCountLastYear(int32_t value)
+void AllegroDetail::setSellerNegativeCountLastYear(int64_t value)
 {
     m_Seller_negative_count_last_year = value;
     m_Seller_negative_count_last_yearIsSet = true;
@@ -3301,12 +3301,12 @@ void AllegroDetail::unsetStock_hidden()
 {
     m_Stock_hiddenIsSet = false;
 }
-int32_t AllegroDetail::getPurchaseLimit() const
+int64_t AllegroDetail::getPurchaseLimit() const
 {
     return m_Purchase_limit;
 }
 
-void AllegroDetail::setPurchaseLimit(int32_t value)
+void AllegroDetail::setPurchaseLimit(int64_t value)
 {
     m_Purchase_limit = value;
     m_Purchase_limitIsSet = true;
@@ -3361,12 +3361,12 @@ void AllegroDetail::unsetRating_label()
 {
     m_Rating_labelIsSet = false;
 }
-int32_t AllegroDetail::getReviewCount() const
+int64_t AllegroDetail::getReviewCount() const
 {
     return m_Review_count;
 }
 
-void AllegroDetail::setReviewCount(int32_t value)
+void AllegroDetail::setReviewCount(int64_t value)
 {
     m_Review_count = value;
     m_Review_countIsSet = true;
@@ -3381,12 +3381,12 @@ void AllegroDetail::unsetReview_count()
 {
     m_Review_countIsSet = false;
 }
-int32_t AllegroDetail::getDeletedRatingCount() const
+int64_t AllegroDetail::getDeletedRatingCount() const
 {
     return m_Deleted_rating_count;
 }
 
-void AllegroDetail::setDeletedRatingCount(int32_t value)
+void AllegroDetail::setDeletedRatingCount(int64_t value)
 {
     m_Deleted_rating_count = value;
     m_Deleted_rating_countIsSet = true;
@@ -3661,12 +3661,12 @@ void AllegroDetail::unsetAvailability()
 {
     m_AvailabilityIsSet = false;
 }
-int32_t AllegroDetail::getStock() const
+int64_t AllegroDetail::getStock() const
 {
     return m_Stock;
 }
 
-void AllegroDetail::setStock(int32_t value)
+void AllegroDetail::setStock(int64_t value)
 {
     m_Stock = value;
     m_StockIsSet = true;
@@ -3681,12 +3681,12 @@ void AllegroDetail::unsetStock()
 {
     m_StockIsSet = false;
 }
-int32_t AllegroDetail::getReturnDays() const
+int64_t AllegroDetail::getReturnDays() const
 {
     return m_Return_days;
 }
 
-void AllegroDetail::setReturnDays(int32_t value)
+void AllegroDetail::setReturnDays(int64_t value)
 {
     m_Return_days = value;
     m_Return_daysIsSet = true;

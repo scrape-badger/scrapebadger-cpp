@@ -22,24 +22,34 @@ namespace model {
 
 Product::Product()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Name = utility::conversions::to_string_t("");
     m_NameIsSet = false;
     m_ProductCodeIsSet = false;
+    m_BrandName = utility::conversions::to_string_t("");
     m_BrandNameIsSet = false;
+    m_BrandId = 0L;
     m_BrandIdIsSet = false;
+    m_Colour = utility::conversions::to_string_t("");
     m_ColourIsSet = false;
+    m_ColourWayId = 0L;
     m_ColourWayIdIsSet = false;
     m_PriceIsSet = false;
+    m_Url = utility::conversions::to_string_t("");
     m_UrlIsSet = false;
+    m_ImageUrl = utility::conversions::to_string_t("");
     m_ImageUrlIsSet = false;
     m_AdditionalImageUrlsIsSet = false;
     m_ImagesIsSet = false;
     m_VariantsIsSet = false;
+    m_IsSellingFast = false;
     m_IsSellingFastIsSet = false;
+    m_IsRestockingSoon = false;
     m_IsRestockingSoonIsSet = false;
+    m_IsInStock = false;
     m_IsInStockIsSet = false;
+    m_Gender = utility::conversions::to_string_t("");
     m_GenderIsSet = false;
     m_DescriptionIsSet = false;
     m_RatingsIsSet = false;
@@ -153,7 +163,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -173,7 +183,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("productCode")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Productcode> refVal_setProductCode;
+            std::shared_ptr<AnyType> refVal_setProductCode;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProductCode);
             setProductCode(refVal_setProductCode);
         }
@@ -183,7 +193,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("brandName")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Brandname> refVal_setBrandName;
+            utility::string_t refVal_setBrandName;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBrandName);
             setBrandName(refVal_setBrandName);
         }
@@ -193,7 +203,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("brandId")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Brandid> refVal_setBrandId;
+            int64_t refVal_setBrandId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBrandId);
             setBrandId(refVal_setBrandId);
         }
@@ -203,7 +213,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("colour")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Colour> refVal_setColour;
+            utility::string_t refVal_setColour;
             ok &= ModelBase::fromJson(fieldValue, refVal_setColour);
             setColour(refVal_setColour);
         }
@@ -213,7 +223,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("colourWayId")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Colourwayid> refVal_setColourWayId;
+            int64_t refVal_setColourWayId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setColourWayId);
             setColourWayId(refVal_setColourWayId);
         }
@@ -223,7 +233,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("price")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Product_price> refVal_setPrice;
+            std::shared_ptr<Price> refVal_setPrice;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPrice);
             setPrice(refVal_setPrice);
         }
@@ -233,7 +243,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("url")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Url> refVal_setUrl;
+            utility::string_t refVal_setUrl;
             ok &= ModelBase::fromJson(fieldValue, refVal_setUrl);
             setUrl(refVal_setUrl);
         }
@@ -243,7 +253,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("imageUrl")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Imageurl> refVal_setImageUrl;
+            utility::string_t refVal_setImageUrl;
             ok &= ModelBase::fromJson(fieldValue, refVal_setImageUrl);
             setImageUrl(refVal_setImageUrl);
         }
@@ -283,7 +293,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("isSellingFast")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Issellingfast> refVal_setIsSellingFast;
+            bool refVal_setIsSellingFast;
             ok &= ModelBase::fromJson(fieldValue, refVal_setIsSellingFast);
             setIsSellingFast(refVal_setIsSellingFast);
         }
@@ -293,7 +303,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("isRestockingSoon")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Isrestockingsoon> refVal_setIsRestockingSoon;
+            bool refVal_setIsRestockingSoon;
             ok &= ModelBase::fromJson(fieldValue, refVal_setIsRestockingSoon);
             setIsRestockingSoon(refVal_setIsRestockingSoon);
         }
@@ -303,7 +313,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("isInStock")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Isinstock> refVal_setIsInStock;
+            bool refVal_setIsInStock;
             ok &= ModelBase::fromJson(fieldValue, refVal_setIsInStock);
             setIsInStock(refVal_setIsInStock);
         }
@@ -313,7 +323,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("gender")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Gender> refVal_setGender;
+            utility::string_t refVal_setGender;
             ok &= ModelBase::fromJson(fieldValue, refVal_setGender);
             setGender(refVal_setGender);
         }
@@ -323,7 +333,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("description")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Description_1> refVal_setDescription;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setDescription;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDescription);
             setDescription(refVal_setDescription);
         }
@@ -333,7 +343,7 @@ bool Product::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("ratings")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Ratings> refVal_setRatings;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setRatings;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRatings);
             setRatings(refVal_setRatings);
         }
@@ -451,7 +461,7 @@ bool Product::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -463,49 +473,49 @@ bool Product::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("productCode"))))
     {
-        std::shared_ptr<Productcode> refVal_setProductCode;
+        std::shared_ptr<AnyType> refVal_setProductCode;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("productCode"))), refVal_setProductCode );
         setProductCode(refVal_setProductCode);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("brandName"))))
     {
-        std::shared_ptr<Brandname> refVal_setBrandName;
+        utility::string_t refVal_setBrandName;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("brandName"))), refVal_setBrandName );
         setBrandName(refVal_setBrandName);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("brandId"))))
     {
-        std::shared_ptr<Brandid> refVal_setBrandId;
+        int64_t refVal_setBrandId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("brandId"))), refVal_setBrandId );
         setBrandId(refVal_setBrandId);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("colour"))))
     {
-        std::shared_ptr<Colour> refVal_setColour;
+        utility::string_t refVal_setColour;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("colour"))), refVal_setColour );
         setColour(refVal_setColour);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("colourWayId"))))
     {
-        std::shared_ptr<Colourwayid> refVal_setColourWayId;
+        int64_t refVal_setColourWayId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("colourWayId"))), refVal_setColourWayId );
         setColourWayId(refVal_setColourWayId);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("price"))))
     {
-        std::shared_ptr<Product_price> refVal_setPrice;
+        std::shared_ptr<Price> refVal_setPrice;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("price"))), refVal_setPrice );
         setPrice(refVal_setPrice);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("url"))))
     {
-        std::shared_ptr<Url> refVal_setUrl;
+        utility::string_t refVal_setUrl;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("url"))), refVal_setUrl );
         setUrl(refVal_setUrl);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("imageUrl"))))
     {
-        std::shared_ptr<Imageurl> refVal_setImageUrl;
+        utility::string_t refVal_setImageUrl;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("imageUrl"))), refVal_setImageUrl );
         setImageUrl(refVal_setImageUrl);
     }
@@ -529,37 +539,37 @@ bool Product::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("isSellingFast"))))
     {
-        std::shared_ptr<Issellingfast> refVal_setIsSellingFast;
+        bool refVal_setIsSellingFast;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("isSellingFast"))), refVal_setIsSellingFast );
         setIsSellingFast(refVal_setIsSellingFast);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("isRestockingSoon"))))
     {
-        std::shared_ptr<Isrestockingsoon> refVal_setIsRestockingSoon;
+        bool refVal_setIsRestockingSoon;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("isRestockingSoon"))), refVal_setIsRestockingSoon );
         setIsRestockingSoon(refVal_setIsRestockingSoon);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("isInStock"))))
     {
-        std::shared_ptr<Isinstock> refVal_setIsInStock;
+        bool refVal_setIsInStock;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("isInStock"))), refVal_setIsInStock );
         setIsInStock(refVal_setIsInStock);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("gender"))))
     {
-        std::shared_ptr<Gender> refVal_setGender;
+        utility::string_t refVal_setGender;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("gender"))), refVal_setGender );
         setGender(refVal_setGender);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("description"))))
     {
-        std::shared_ptr<Description_1> refVal_setDescription;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setDescription;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("description"))), refVal_setDescription );
         setDescription(refVal_setDescription);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("ratings"))))
     {
-        std::shared_ptr<Ratings> refVal_setRatings;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setRatings;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ratings"))), refVal_setRatings );
         setRatings(refVal_setRatings);
     }
@@ -572,12 +582,12 @@ bool Product::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const 
     return ok;
 }
 
-int32_t Product::getId() const
+int64_t Product::getId() const
 {
     return m_Id;
 }
 
-void Product::setId(int32_t value)
+void Product::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -612,12 +622,12 @@ void Product::unsetName()
 {
     m_NameIsSet = false;
 }
-std::shared_ptr<Productcode> Product::getProductCode() const
+std::shared_ptr<AnyType> Product::getProductCode() const
 {
     return m_ProductCode;
 }
 
-void Product::setProductCode(const std::shared_ptr<Productcode>& value)
+void Product::setProductCode(const std::shared_ptr<AnyType>& value)
 {
     m_ProductCode = value;
     m_ProductCodeIsSet = true;
@@ -632,12 +642,12 @@ void Product::unsetProductCode()
 {
     m_ProductCodeIsSet = false;
 }
-std::shared_ptr<Brandname> Product::getBrandName() const
+utility::string_t Product::getBrandName() const
 {
     return m_BrandName;
 }
 
-void Product::setBrandName(const std::shared_ptr<Brandname>& value)
+void Product::setBrandName(const utility::string_t& value)
 {
     m_BrandName = value;
     m_BrandNameIsSet = true;
@@ -652,12 +662,12 @@ void Product::unsetBrandName()
 {
     m_BrandNameIsSet = false;
 }
-std::shared_ptr<Brandid> Product::getBrandId() const
+int64_t Product::getBrandId() const
 {
     return m_BrandId;
 }
 
-void Product::setBrandId(const std::shared_ptr<Brandid>& value)
+void Product::setBrandId(int64_t value)
 {
     m_BrandId = value;
     m_BrandIdIsSet = true;
@@ -672,12 +682,12 @@ void Product::unsetBrandId()
 {
     m_BrandIdIsSet = false;
 }
-std::shared_ptr<Colour> Product::getColour() const
+utility::string_t Product::getColour() const
 {
     return m_Colour;
 }
 
-void Product::setColour(const std::shared_ptr<Colour>& value)
+void Product::setColour(const utility::string_t& value)
 {
     m_Colour = value;
     m_ColourIsSet = true;
@@ -692,12 +702,12 @@ void Product::unsetColour()
 {
     m_ColourIsSet = false;
 }
-std::shared_ptr<Colourwayid> Product::getColourWayId() const
+int64_t Product::getColourWayId() const
 {
     return m_ColourWayId;
 }
 
-void Product::setColourWayId(const std::shared_ptr<Colourwayid>& value)
+void Product::setColourWayId(int64_t value)
 {
     m_ColourWayId = value;
     m_ColourWayIdIsSet = true;
@@ -712,12 +722,12 @@ void Product::unsetColourWayId()
 {
     m_ColourWayIdIsSet = false;
 }
-std::shared_ptr<Product_price> Product::getPrice() const
+std::shared_ptr<Price> Product::getPrice() const
 {
     return m_Price;
 }
 
-void Product::setPrice(const std::shared_ptr<Product_price>& value)
+void Product::setPrice(const std::shared_ptr<Price>& value)
 {
     m_Price = value;
     m_PriceIsSet = true;
@@ -732,12 +742,12 @@ void Product::unsetPrice()
 {
     m_PriceIsSet = false;
 }
-std::shared_ptr<Url> Product::getUrl() const
+utility::string_t Product::getUrl() const
 {
     return m_Url;
 }
 
-void Product::setUrl(const std::shared_ptr<Url>& value)
+void Product::setUrl(const utility::string_t& value)
 {
     m_Url = value;
     m_UrlIsSet = true;
@@ -752,12 +762,12 @@ void Product::unsetUrl()
 {
     m_UrlIsSet = false;
 }
-std::shared_ptr<Imageurl> Product::getImageUrl() const
+utility::string_t Product::getImageUrl() const
 {
     return m_ImageUrl;
 }
 
-void Product::setImageUrl(const std::shared_ptr<Imageurl>& value)
+void Product::setImageUrl(const utility::string_t& value)
 {
     m_ImageUrl = value;
     m_ImageUrlIsSet = true;
@@ -832,12 +842,12 @@ void Product::unsetVariants()
 {
     m_VariantsIsSet = false;
 }
-std::shared_ptr<Issellingfast> Product::getIsSellingFast() const
+bool Product::isIsSellingFast() const
 {
     return m_IsSellingFast;
 }
 
-void Product::setIsSellingFast(const std::shared_ptr<Issellingfast>& value)
+void Product::setIsSellingFast(bool value)
 {
     m_IsSellingFast = value;
     m_IsSellingFastIsSet = true;
@@ -852,12 +862,12 @@ void Product::unsetIsSellingFast()
 {
     m_IsSellingFastIsSet = false;
 }
-std::shared_ptr<Isrestockingsoon> Product::getIsRestockingSoon() const
+bool Product::isIsRestockingSoon() const
 {
     return m_IsRestockingSoon;
 }
 
-void Product::setIsRestockingSoon(const std::shared_ptr<Isrestockingsoon>& value)
+void Product::setIsRestockingSoon(bool value)
 {
     m_IsRestockingSoon = value;
     m_IsRestockingSoonIsSet = true;
@@ -872,12 +882,12 @@ void Product::unsetIsRestockingSoon()
 {
     m_IsRestockingSoonIsSet = false;
 }
-std::shared_ptr<Isinstock> Product::getIsInStock() const
+bool Product::isIsInStock() const
 {
     return m_IsInStock;
 }
 
-void Product::setIsInStock(const std::shared_ptr<Isinstock>& value)
+void Product::setIsInStock(bool value)
 {
     m_IsInStock = value;
     m_IsInStockIsSet = true;
@@ -892,12 +902,12 @@ void Product::unsetIsInStock()
 {
     m_IsInStockIsSet = false;
 }
-std::shared_ptr<Gender> Product::getGender() const
+utility::string_t Product::getGender() const
 {
     return m_Gender;
 }
 
-void Product::setGender(const std::shared_ptr<Gender>& value)
+void Product::setGender(const utility::string_t& value)
 {
     m_Gender = value;
     m_GenderIsSet = true;
@@ -912,12 +922,12 @@ void Product::unsetGender()
 {
     m_GenderIsSet = false;
 }
-std::shared_ptr<Description_1> Product::getDescription() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& Product::getDescription()
 {
     return m_Description;
 }
 
-void Product::setDescription(const std::shared_ptr<Description_1>& value)
+void Product::setDescription(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Description = value;
     m_DescriptionIsSet = true;
@@ -932,12 +942,12 @@ void Product::unsetDescription()
 {
     m_DescriptionIsSet = false;
 }
-std::shared_ptr<Ratings> Product::getRatings() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& Product::getRatings()
 {
     return m_Ratings;
 }
 
-void Product::setRatings(const std::shared_ptr<Ratings>& value)
+void Product::setRatings(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Ratings = value;
     m_RatingsIsSet = true;

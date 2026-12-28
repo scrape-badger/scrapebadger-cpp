@@ -97,11 +97,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRating() const;
+    int64_t getRating() const;
     bool ratingIsSet() const;
     void unsetRating();
 
-    void setRating(int32_t value);
+    void setRating(int64_t value);
 
     /// <summary>
     /// 
@@ -122,7 +122,7 @@ public:
     void setPublishedAt(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Date of the experience.
     /// </summary>
     utility::string_t getExperiencedAt() const;
     bool experiencedAtIsSet() const;
@@ -142,14 +142,14 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLikes() const;
+    int64_t getLikes() const;
     bool likesIsSet() const;
     void unsetLikes();
 
-    void setLikes(int32_t value);
+    void setLikes(int64_t value);
 
     /// <summary>
-    /// 
+    /// How the review was collected, e.g. Organic, Invitation.
     /// </summary>
     utility::string_t getSource() const;
     bool sourceIsSet() const;
@@ -194,7 +194,7 @@ public:
     void setConsumer(const std::shared_ptr<Consumer>& value);
 
     /// <summary>
-    /// 
+    /// The business&#39;s public reply.
     /// </summary>
     std::shared_ptr<Reply> getReply() const;
     bool replyIsSet() const;
@@ -212,7 +212,7 @@ protected:
     bool m_TitleIsSet;
     utility::string_t m_Text;
     bool m_TextIsSet;
-    int32_t m_Rating;
+    int64_t m_Rating;
     bool m_RatingIsSet;
     utility::string_t m_Language;
     bool m_LanguageIsSet;
@@ -222,7 +222,7 @@ protected:
     bool m_Experienced_atIsSet;
     utility::string_t m_Updated_at;
     bool m_Updated_atIsSet;
-    int32_t m_Likes;
+    int64_t m_Likes;
     bool m_LikesIsSet;
     utility::string_t m_Source;
     bool m_SourceIsSet;

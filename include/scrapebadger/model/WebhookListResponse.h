@@ -68,17 +68,17 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotal() const;
+    int64_t getTotal() const;
     bool totalIsSet() const;
     void unsetTotal();
 
-    void setTotal(int32_t value);
+    void setTotal(int64_t value);
 
 
 protected:
     std::vector<std::shared_ptr<WebhookListItem>> m_Webhooks;
     bool m_WebhooksIsSet;
-    int32_t m_Total;
+    int64_t m_Total;
     bool m_TotalIsSet;
 };
 

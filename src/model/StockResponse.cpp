@@ -87,7 +87,7 @@ bool StockResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("missing_product_ids")));
         if(!fieldValue.is_null())
         {
-            std::vector<int32_t> refVal_setMissingProductIds;
+            std::vector<int64_t> refVal_setMissingProductIds;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMissingProductIds);
             setMissingProductIds(refVal_setMissingProductIds);
         }
@@ -139,7 +139,7 @@ bool StockResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, 
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("missing_product_ids"))))
     {
-        std::vector<int32_t> refVal_setMissingProductIds;
+        std::vector<int64_t> refVal_setMissingProductIds;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("missing_product_ids"))), refVal_setMissingProductIds );
         setMissingProductIds(refVal_setMissingProductIds);
     }
@@ -186,12 +186,12 @@ void StockResponse::unsetProducts()
 {
     m_ProductsIsSet = false;
 }
-std::vector<int32_t>& StockResponse::getMissingProductIds()
+std::vector<int64_t>& StockResponse::getMissingProductIds()
 {
     return m_Missing_product_ids;
 }
 
-void StockResponse::setMissingProductIds(std::vector<int32_t> value)
+void StockResponse::setMissingProductIds(std::vector<int64_t> value)
 {
     m_Missing_product_ids = value;
     m_Missing_product_idsIsSet = true;

@@ -28,7 +28,7 @@ FilterRuleCreate::FilterRuleCreate()
     m_QueryIsSet = false;
     m_Interval_seconds = 0.0;
     m_Interval_secondsIsSet = false;
-    m_Max_results_per_poll = 0;
+    m_Max_results_per_poll = 0L;
     m_Max_results_per_pollIsSet = false;
     m_Webhook_url = utility::conversions::to_string_t("");
     m_Webhook_urlIsSet = false;
@@ -117,7 +117,7 @@ bool FilterRuleCreate::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("max_results_per_poll")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setMaxResultsPerPoll;
+            int64_t refVal_setMaxResultsPerPoll;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMaxResultsPerPoll);
             setMaxResultsPerPoll(refVal_setMaxResultsPerPoll);
         }
@@ -207,7 +207,7 @@ bool FilterRuleCreate::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("max_results_per_poll"))))
     {
-        int32_t refVal_setMaxResultsPerPoll;
+        int64_t refVal_setMaxResultsPerPoll;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("max_results_per_poll"))), refVal_setMaxResultsPerPoll );
         setMaxResultsPerPoll(refVal_setMaxResultsPerPoll);
     }
@@ -286,12 +286,12 @@ void FilterRuleCreate::unsetInterval_seconds()
 {
     m_Interval_secondsIsSet = false;
 }
-int32_t FilterRuleCreate::getMaxResultsPerPoll() const
+int64_t FilterRuleCreate::getMaxResultsPerPoll() const
 {
     return m_Max_results_per_poll;
 }
 
-void FilterRuleCreate::setMaxResultsPerPoll(int32_t value)
+void FilterRuleCreate::setMaxResultsPerPoll(int64_t value)
 {
     m_Max_results_per_poll = value;
     m_Max_results_per_pollIsSet = true;

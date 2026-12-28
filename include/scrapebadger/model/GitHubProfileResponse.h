@@ -133,20 +133,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAdditionalSponsorsCount() const;
+    int64_t getAdditionalSponsorsCount() const;
     bool additionalSponsorsCountIsSet() const;
     void unsetAdditional_sponsors_count();
 
-    void setAdditionalSponsorsCount(int32_t value);
+    void setAdditionalSponsorsCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAdditionalSponsoringCount() const;
+    int64_t getAdditionalSponsoringCount() const;
     bool additionalSponsoringCountIsSet() const;
     void unsetAdditional_sponsoring_count();
 
-    void setAdditionalSponsoringCount(int32_t value);
+    void setAdditionalSponsoringCount(int64_t value);
 
     /// <summary>
     /// 
@@ -167,7 +167,7 @@ public:
     void setHighlights(const std::vector<std::shared_ptr<GitHubTextLink>>& value);
 
     /// <summary>
-    /// 
+    /// Public user overview only; omitted for organizations and other tabs.
     /// </summary>
     std::shared_ptr<GitHubContributions> getContributions() const;
     bool contributionsIsSet() const;
@@ -263,9 +263,9 @@ protected:
     bool m_SponsorsIsSet;
     std::vector<std::shared_ptr<GitHubAccountPreview>> m_Sponsoring;
     bool m_SponsoringIsSet;
-    int32_t m_Additional_sponsors_count;
+    int64_t m_Additional_sponsors_count;
     bool m_Additional_sponsors_countIsSet;
-    int32_t m_Additional_sponsoring_count;
+    int64_t m_Additional_sponsoring_count;
     bool m_Additional_sponsoring_countIsSet;
     std::vector<std::shared_ptr<GitHubAchievement>> m_Achievements;
     bool m_AchievementsIsSet;

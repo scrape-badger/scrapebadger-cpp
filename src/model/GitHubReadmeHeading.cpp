@@ -22,7 +22,7 @@ namespace model {
 
 GitHubReadmeHeading::GitHubReadmeHeading()
 {
-    m_Level = 0;
+    m_Level = 0L;
     m_LevelIsSet = false;
     m_Text = utility::conversions::to_string_t("");
     m_TextIsSet = false;
@@ -69,7 +69,7 @@ bool GitHubReadmeHeading::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("level")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLevel;
+            int64_t refVal_setLevel;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLevel);
             setLevel(refVal_setLevel);
         }
@@ -129,7 +129,7 @@ bool GitHubReadmeHeading::fromMultiPart(std::shared_ptr<MultipartFormData> multi
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("level"))))
     {
-        int32_t refVal_setLevel;
+        int64_t refVal_setLevel;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("level"))), refVal_setLevel );
         setLevel(refVal_setLevel);
     }
@@ -148,12 +148,12 @@ bool GitHubReadmeHeading::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     return ok;
 }
 
-int32_t GitHubReadmeHeading::getLevel() const
+int64_t GitHubReadmeHeading::getLevel() const
 {
     return m_Level;
 }
 
-void GitHubReadmeHeading::setLevel(int32_t value)
+void GitHubReadmeHeading::setLevel(int64_t value)
 {
     m_Level = value;
     m_LevelIsSet = true;

@@ -30,7 +30,7 @@ Review::Review()
     m_TitleIsSet = false;
     m_Text = utility::conversions::to_string_t("");
     m_TextIsSet = false;
-    m_Rating = 0;
+    m_Rating = 0L;
     m_RatingIsSet = false;
     m_Language = utility::conversions::to_string_t("");
     m_LanguageIsSet = false;
@@ -40,7 +40,7 @@ Review::Review()
     m_Experienced_atIsSet = false;
     m_Updated_at = utility::conversions::to_string_t("");
     m_Updated_atIsSet = false;
-    m_Likes = 0;
+    m_Likes = 0L;
     m_LikesIsSet = false;
     m_Source = utility::conversions::to_string_t("");
     m_SourceIsSet = false;
@@ -185,7 +185,7 @@ bool Review::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setRating;
+            int64_t refVal_setRating;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRating);
             setRating(refVal_setRating);
         }
@@ -235,7 +235,7 @@ bool Review::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("likes")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setLikes;
+            int64_t refVal_setLikes;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLikes);
             setLikes(refVal_setLikes);
         }
@@ -411,7 +411,7 @@ bool Review::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const u
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating"))))
     {
-        int32_t refVal_setRating;
+        int64_t refVal_setRating;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating"))), refVal_setRating );
         setRating(refVal_setRating);
     }
@@ -441,7 +441,7 @@ bool Review::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, const u
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("likes"))))
     {
-        int32_t refVal_setLikes;
+        int64_t refVal_setLikes;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("likes"))), refVal_setLikes );
         setLikes(refVal_setLikes);
     }
@@ -564,12 +564,12 @@ void Review::unsetText()
 {
     m_TextIsSet = false;
 }
-int32_t Review::getRating() const
+int64_t Review::getRating() const
 {
     return m_Rating;
 }
 
-void Review::setRating(int32_t value)
+void Review::setRating(int64_t value)
 {
     m_Rating = value;
     m_RatingIsSet = true;
@@ -664,12 +664,12 @@ void Review::unsetUpdated_at()
 {
     m_Updated_atIsSet = false;
 }
-int32_t Review::getLikes() const
+int64_t Review::getLikes() const
 {
     return m_Likes;
 }
 
-void Review::setLikes(int32_t value)
+void Review::setLikes(int64_t value)
 {
     m_Likes = value;
     m_LikesIsSet = true;

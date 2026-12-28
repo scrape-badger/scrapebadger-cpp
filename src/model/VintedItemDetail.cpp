@@ -22,7 +22,7 @@ namespace model {
 
 VintedItemDetail::VintedItemDetail()
 {
-    m_Id = 0;
+    m_Id = 0L;
     m_IdIsSet = false;
     m_Title = utility::conversions::to_string_t("");
     m_TitleIsSet = false;
@@ -45,9 +45,9 @@ VintedItemDetail::VintedItemDetail()
     m_Is_visibleIsSet = false;
     m_Promoted = false;
     m_PromotedIsSet = false;
-    m_Favourite_count = 0;
+    m_Favourite_count = 0L;
     m_Favourite_countIsSet = false;
-    m_View_count = 0;
+    m_View_count = 0L;
     m_View_countIsSet = false;
     m_Service_fee = utility::conversions::to_string_t("");
     m_Service_feeIsSet = false;
@@ -64,13 +64,13 @@ VintedItemDetail::VintedItemDetail()
     m_PhotosIsSet = false;
     m_Description = utility::conversions::to_string_t("");
     m_DescriptionIsSet = false;
-    m_Catalog_id = 0;
+    m_Catalog_id = 0L;
     m_Catalog_idIsSet = false;
     m_Color1 = utility::conversions::to_string_t("");
     m_Color1IsSet = false;
     m_Color2 = utility::conversions::to_string_t("");
     m_Color2IsSet = false;
-    m_Package_size_id = 0;
+    m_Package_size_id = 0L;
     m_Package_size_idIsSet = false;
     m_Is_favourite = false;
     m_Is_favouriteIsSet = false;
@@ -89,11 +89,11 @@ VintedItemDetail::VintedItemDetail()
     m_Is_closed = false;
     m_Is_closedIsSet = false;
     m_SellerIsSet = false;
-    m_Size_id = 0;
+    m_Size_id = 0L;
     m_Size_idIsSet = false;
-    m_Status_id = 0;
+    m_Status_id = 0L;
     m_Status_idIsSet = false;
-    m_Brand_id = 0;
+    m_Brand_id = 0L;
     m_Brand_idIsSet = false;
     m_CategoryIsSet = false;
     m_Upload_date = utility::conversions::to_string_t("");
@@ -297,7 +297,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setId;
+            int64_t refVal_setId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setId);
             setId(refVal_setId);
         }
@@ -417,7 +417,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("favourite_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFavouriteCount;
+            int64_t refVal_setFavouriteCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFavouriteCount);
             setFavouriteCount(refVal_setFavouriteCount);
         }
@@ -427,7 +427,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("view_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setViewCount;
+            int64_t refVal_setViewCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setViewCount);
             setViewCount(refVal_setViewCount);
         }
@@ -527,7 +527,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("catalog_id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCatalogId;
+            int64_t refVal_setCatalogId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCatalogId);
             setCatalogId(refVal_setCatalogId);
         }
@@ -557,7 +557,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("package_size_id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPackageSizeId;
+            int64_t refVal_setPackageSizeId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPackageSizeId);
             setPackageSizeId(refVal_setPackageSizeId);
         }
@@ -657,7 +657,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("size_id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSizeId;
+            int64_t refVal_setSizeId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSizeId);
             setSizeId(refVal_setSizeId);
         }
@@ -667,7 +667,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("status_id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStatusId;
+            int64_t refVal_setStatusId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStatusId);
             setStatusId(refVal_setStatusId);
         }
@@ -677,7 +677,7 @@ bool VintedItemDetail::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("brand_id")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBrandId;
+            int64_t refVal_setBrandId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBrandId);
             setBrandId(refVal_setBrandId);
         }
@@ -903,7 +903,7 @@ bool VintedItemDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("id"))))
     {
-        int32_t refVal_setId;
+        int64_t refVal_setId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("id"))), refVal_setId );
         setId(refVal_setId);
     }
@@ -975,13 +975,13 @@ bool VintedItemDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("favourite_count"))))
     {
-        int32_t refVal_setFavouriteCount;
+        int64_t refVal_setFavouriteCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("favourite_count"))), refVal_setFavouriteCount );
         setFavouriteCount(refVal_setFavouriteCount);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("view_count"))))
     {
-        int32_t refVal_setViewCount;
+        int64_t refVal_setViewCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("view_count"))), refVal_setViewCount );
         setViewCount(refVal_setViewCount);
     }
@@ -1041,7 +1041,7 @@ bool VintedItemDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("catalog_id"))))
     {
-        int32_t refVal_setCatalogId;
+        int64_t refVal_setCatalogId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("catalog_id"))), refVal_setCatalogId );
         setCatalogId(refVal_setCatalogId);
     }
@@ -1059,7 +1059,7 @@ bool VintedItemDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("package_size_id"))))
     {
-        int32_t refVal_setPackageSizeId;
+        int64_t refVal_setPackageSizeId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("package_size_id"))), refVal_setPackageSizeId );
         setPackageSizeId(refVal_setPackageSizeId);
     }
@@ -1119,19 +1119,19 @@ bool VintedItemDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("size_id"))))
     {
-        int32_t refVal_setSizeId;
+        int64_t refVal_setSizeId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("size_id"))), refVal_setSizeId );
         setSizeId(refVal_setSizeId);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("status_id"))))
     {
-        int32_t refVal_setStatusId;
+        int64_t refVal_setStatusId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("status_id"))), refVal_setStatusId );
         setStatusId(refVal_setStatusId);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("brand_id"))))
     {
-        int32_t refVal_setBrandId;
+        int64_t refVal_setBrandId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("brand_id"))), refVal_setBrandId );
         setBrandId(refVal_setBrandId);
     }
@@ -1156,12 +1156,12 @@ bool VintedItemDetail::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
     return ok;
 }
 
-int32_t VintedItemDetail::getId() const
+int64_t VintedItemDetail::getId() const
 {
     return m_Id;
 }
 
-void VintedItemDetail::setId(int32_t value)
+void VintedItemDetail::setId(int64_t value)
 {
     m_Id = value;
     m_IdIsSet = true;
@@ -1396,12 +1396,12 @@ void VintedItemDetail::unsetPromoted()
 {
     m_PromotedIsSet = false;
 }
-int32_t VintedItemDetail::getFavouriteCount() const
+int64_t VintedItemDetail::getFavouriteCount() const
 {
     return m_Favourite_count;
 }
 
-void VintedItemDetail::setFavouriteCount(int32_t value)
+void VintedItemDetail::setFavouriteCount(int64_t value)
 {
     m_Favourite_count = value;
     m_Favourite_countIsSet = true;
@@ -1416,12 +1416,12 @@ void VintedItemDetail::unsetFavourite_count()
 {
     m_Favourite_countIsSet = false;
 }
-int32_t VintedItemDetail::getViewCount() const
+int64_t VintedItemDetail::getViewCount() const
 {
     return m_View_count;
 }
 
-void VintedItemDetail::setViewCount(int32_t value)
+void VintedItemDetail::setViewCount(int64_t value)
 {
     m_View_count = value;
     m_View_countIsSet = true;
@@ -1616,12 +1616,12 @@ void VintedItemDetail::unsetDescription()
 {
     m_DescriptionIsSet = false;
 }
-int32_t VintedItemDetail::getCatalogId() const
+int64_t VintedItemDetail::getCatalogId() const
 {
     return m_Catalog_id;
 }
 
-void VintedItemDetail::setCatalogId(int32_t value)
+void VintedItemDetail::setCatalogId(int64_t value)
 {
     m_Catalog_id = value;
     m_Catalog_idIsSet = true;
@@ -1676,12 +1676,12 @@ void VintedItemDetail::unsetColor2()
 {
     m_Color2IsSet = false;
 }
-int32_t VintedItemDetail::getPackageSizeId() const
+int64_t VintedItemDetail::getPackageSizeId() const
 {
     return m_Package_size_id;
 }
 
-void VintedItemDetail::setPackageSizeId(int32_t value)
+void VintedItemDetail::setPackageSizeId(int64_t value)
 {
     m_Package_size_id = value;
     m_Package_size_idIsSet = true;
@@ -1876,12 +1876,12 @@ void VintedItemDetail::unsetSeller()
 {
     m_SellerIsSet = false;
 }
-int32_t VintedItemDetail::getSizeId() const
+int64_t VintedItemDetail::getSizeId() const
 {
     return m_Size_id;
 }
 
-void VintedItemDetail::setSizeId(int32_t value)
+void VintedItemDetail::setSizeId(int64_t value)
 {
     m_Size_id = value;
     m_Size_idIsSet = true;
@@ -1896,12 +1896,12 @@ void VintedItemDetail::unsetSize_id()
 {
     m_Size_idIsSet = false;
 }
-int32_t VintedItemDetail::getStatusId() const
+int64_t VintedItemDetail::getStatusId() const
 {
     return m_Status_id;
 }
 
-void VintedItemDetail::setStatusId(int32_t value)
+void VintedItemDetail::setStatusId(int64_t value)
 {
     m_Status_id = value;
     m_Status_idIsSet = true;
@@ -1916,12 +1916,12 @@ void VintedItemDetail::unsetStatus_id()
 {
     m_Status_idIsSet = false;
 }
-int32_t VintedItemDetail::getBrandId() const
+int64_t VintedItemDetail::getBrandId() const
 {
     return m_Brand_id;
 }
 
-void VintedItemDetail::setBrandId(int32_t value)
+void VintedItemDetail::setBrandId(int64_t value)
 {
     m_Brand_id = value;
     m_Brand_idIsSet = true;

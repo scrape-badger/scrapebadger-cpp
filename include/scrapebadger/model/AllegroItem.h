@@ -149,11 +149,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRatingCount() const;
+    int64_t getRatingCount() const;
     bool ratingCountIsSet() const;
     void unsetRating_count();
 
-    void setRatingCount(int32_t value);
+    void setRatingCount(int64_t value);
 
     /// <summary>
     /// 
@@ -329,11 +329,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPosition() const;
+    int64_t getPosition() const;
     bool positionIsSet() const;
     void unsetPosition();
 
-    void setPosition(int32_t value);
+    void setPosition(int64_t value);
 
     /// <summary>
     /// 
@@ -482,11 +482,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getOfferCount() const;
+    int64_t getOfferCount() const;
     bool offerCountIsSet() const;
     void unsetOffer_count();
 
-    void setOfferCount(int32_t value);
+    void setOfferCount(int64_t value);
 
     /// <summary>
     /// 
@@ -528,7 +528,7 @@ protected:
     bool m_Super_sellerIsSet;
     double m_Rating;
     bool m_RatingIsSet;
-    int32_t m_Rating_count;
+    int64_t m_Rating_count;
     bool m_Rating_countIsSet;
     std::map<utility::string_t, std::vector<utility::string_t>> m_Parameters;
     bool m_ParametersIsSet;
@@ -568,7 +568,7 @@ protected:
     bool m_BadgesIsSet;
     utility::string_t m_Popularity_tooltip;
     bool m_Popularity_tooltipIsSet;
-    int32_t m_Position;
+    int64_t m_Position;
     bool m_PositionIsSet;
     std::vector<utility::string_t> m_Images;
     bool m_ImagesIsSet;
@@ -602,7 +602,7 @@ protected:
     bool m_DeliveryIsSet;
     utility::string_t m_Popularity;
     bool m_PopularityIsSet;
-    int32_t m_Offer_count;
+    int64_t m_Offer_count;
     bool m_Offer_countIsSet;
     bool m_Sponsored;
     bool m_SponsoredIsSet;

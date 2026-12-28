@@ -75,9 +75,9 @@ public:
     /// <remarks>
     /// This account&#39;s async-request webhook deliveries of the last 24 h, newest first. Free. Needs a full-access API key, like the webhook secret: a trial key gets &#x60;403 trial_not_allowed&#x60;, a key restricted to some APIs &#x60;403 full_access_required&#x60;.
     /// </remarks>
-    /// <param name="limit">How many deliveries to return (1-200). (optional, default to 0)</param>
+    /// <param name="limit">How many deliveries to return (1-200). (optional, default to 0L)</param>
     pplx::task<std::shared_ptr<WebhookDeliveries>> accountWebhookDeliveries(
-        boost::optional<int32_t> limit
+        boost::optional<int64_t> limit
     ) const;
 
 protected:

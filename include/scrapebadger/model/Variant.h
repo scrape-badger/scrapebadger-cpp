@@ -60,20 +60,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getVariantId() const;
+    int64_t getVariantId() const;
     bool variantIdIsSet() const;
     void unsetVariantId();
 
-    void setVariantId(int32_t value);
+    void setVariantId(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -96,11 +96,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSizeId() const;
+    int64_t getSizeId() const;
     bool sizeIdIsSet() const;
     void unsetSizeId();
 
-    void setSizeId(int32_t value);
+    void setSizeId(int64_t value);
 
     /// <summary>
     /// 
@@ -114,11 +114,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getColourWayId() const;
+    int64_t getColourWayId() const;
     bool colourWayIdIsSet() const;
     void unsetColourWayId();
 
-    void setColourWayId(int32_t value);
+    void setColourWayId(int64_t value);
 
     /// <summary>
     /// 
@@ -176,19 +176,19 @@ public:
 
 
 protected:
-    int32_t m_VariantId;
+    int64_t m_VariantId;
     bool m_VariantIdIsSet;
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     utility::string_t m_Size;
     bool m_SizeIsSet;
     utility::string_t m_BrandSize;
     bool m_BrandSizeIsSet;
-    int32_t m_SizeId;
+    int64_t m_SizeId;
     bool m_SizeIdIsSet;
     utility::string_t m_Colour;
     bool m_ColourIsSet;
-    int32_t m_ColourWayId;
+    int64_t m_ColourWayId;
     bool m_ColourWayIdIsSet;
     utility::string_t m_Sku;
     bool m_SkuIsSet;

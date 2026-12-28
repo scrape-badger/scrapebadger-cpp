@@ -35,7 +35,7 @@ TikTokApi::~TikTokApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokBestSellingTiktokShopProducts(boost::optional<utility::string_t> region, boost::optional<utility::string_t> categoryId, boost::optional<int32_t> pages, boost::optional<int32_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokBestSellingTiktokShopProducts(boost::optional<utility::string_t> region, boost::optional<utility::string_t> categoryId, boost::optional<int64_t> pages, boost::optional<int64_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -209,7 +209,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokBestSellingTiktokShopProdu
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGeneralSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGeneralSearch(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -382,7 +382,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGeneralSearch(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility::string_t commentId, utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility::string_t commentId, utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -556,7 +556,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetComments(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetComments(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -727,7 +727,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetComments(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetFollowers(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetFollowers(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -898,7 +898,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetFollowers(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetFollowing(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetFollowing(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1069,7 +1069,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetFollowing(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagDetail(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagDetail(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1232,7 +1232,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagVideos(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> source, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagVideos(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> source, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1407,7 +1407,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetHashtagVideos(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetLikedVideos(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetLikedVideos(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1578,7 +1578,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetLikedVideos(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicSoundDetail(utility::string_t musicId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicSoundDetail(utility::string_t musicId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1741,7 +1741,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicSoundDetail(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicVideos(utility::string_t musicId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> source, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicVideos(utility::string_t musicId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> source, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1916,7 +1916,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetMusicVideos(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetNewHashtagVideos(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<int32_t> withinHours, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetNewHashtagVideos(utility::string_t name, boost::optional<utility::string_t> region, boost::optional<int64_t> withinHours, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2087,7 +2087,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetNewHashtagVideos(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetOembedMetadata(utility::string_t url, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetOembedMetadata(utility::string_t url, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2252,7 +2252,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetOembedMetadata(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2423,7 +2423,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetRelatedVideos(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetReposts(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetReposts(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2594,7 +2594,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetReposts(utility::string
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTiktokAdDetail(utility::string_t adId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTiktokAdDetail(utility::string_t adId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2757,7 +2757,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTiktokAdDetail(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTranscript(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTranscript(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2920,7 +2920,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTranscript(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetUserProfile(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetUserProfile(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3083,7 +3083,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetUserProfile(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetUserVideos(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetUserVideos(utility::string_t username, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3254,7 +3254,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetUserVideos(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetVideoByUrl(utility::string_t url, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetVideoByUrl(utility::string_t url, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3419,7 +3419,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetVideoByUrl(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetVideoDetail(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetVideoDetail(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3846,7 +3846,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokHealthCheckHead() const
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokListRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokListRegions(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4004,7 +4004,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokListRegions(boost::optiona
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchHashtags(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchHashtags(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4177,7 +4177,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchHashtags(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTheTiktokAdLibrary(boost::optional<utility::string_t> query, boost::optional<utility::string_t> advertiserId, boost::optional<utility::string_t> region, boost::optional<int32_t> days, boost::optional<utility::string_t> sort, boost::optional<int32_t> offset, boost::optional<utility::string_t> searchId, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTheTiktokAdLibrary(boost::optional<utility::string_t> query, boost::optional<utility::string_t> advertiserId, boost::optional<utility::string_t> region, boost::optional<int64_t> days, boost::optional<utility::string_t> sort, boost::optional<int64_t> offset, boost::optional<utility::string_t> searchId, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4367,7 +4367,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTheTiktokAdLibrary(b
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTiktokAdvertisers(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTiktokAdvertisers(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4536,7 +4536,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTiktokAdvertisers(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTiktokShopProducts(utility::string_t q, boost::optional<utility::string_t> region, boost::optional<utility::string_t> pageToken, boost::optional<int32_t> offset, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTiktokShopProducts(utility::string_t q, boost::optional<utility::string_t> region, boost::optional<utility::string_t> pageToken, boost::optional<int64_t> offset, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4709,7 +4709,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchTiktokShopProducts(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchUsers(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchUsers(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4882,7 +4882,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchUsers(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchVideos(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchVideos(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5055,7 +5055,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokSearchVideos(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopCategoryProducts(utility::string_t categoryId, boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<std::vector<utility::string_t>> excludeProductIds, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopCategoryProducts(utility::string_t categoryId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<std::vector<utility::string_t>> excludeProductIds, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5226,7 +5226,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopCategoryProducts
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopCategorySubcategoriesTopProducts(utility::string_t categoryId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopCategorySubcategoriesTopProducts(utility::string_t categoryId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5389,7 +5389,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopCategorySubcateg
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopProductDetail(utility::string_t productId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopProductDetail(utility::string_t productId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5552,7 +5552,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopProductDetail(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopProductReviews(utility::string_t productId, boost::optional<utility::string_t> region, boost::optional<int32_t> page, boost::optional<int32_t> count, boost::optional<utility::string_t> sort, boost::optional<int32_t> rating, boost::optional<bool> withMedia, boost::optional<bool> verified, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopProductReviews(utility::string_t productId, boost::optional<utility::string_t> region, boost::optional<int64_t> page, boost::optional<int64_t> count, boost::optional<utility::string_t> sort, boost::optional<int64_t> rating, boost::optional<bool> withMedia, boost::optional<bool> verified, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5739,7 +5739,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopProductReviews(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopRegionalMallFeed(boost::optional<utility::string_t> region, boost::optional<int32_t> tabId, boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopRegionalMallFeed(boost::optional<utility::string_t> region, boost::optional<int64_t> tabId, boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5909,7 +5909,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopRegionalMallFeed
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopRootCategories(boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopRootCategories(boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6071,7 +6071,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopRootCategories(b
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopStoreProducts(utility::string_t sellerId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> cursor, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopStoreProducts(utility::string_t sellerId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> cursor, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6242,7 +6242,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopStoreProducts(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopThemeRanking(utility::string_t rankId, boost::optional<utility::string_t> region, boost::optional<int32_t> rankType, boost::optional<int32_t> cursor, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopThemeRanking(utility::string_t rankId, boost::optional<utility::string_t> region, boost::optional<int64_t> rankType, boost::optional<int64_t> cursor, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6417,7 +6417,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTiktokShopThemeRanking(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingHashtags(boost::optional<utility::string_t> region, boost::optional<int32_t> period, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingHashtags(boost::optional<utility::string_t> region, boost::optional<int64_t> period, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6587,7 +6587,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingHashtags(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingSongs(boost::optional<utility::string_t> region, boost::optional<int32_t> period, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingSongs(boost::optional<utility::string_t> region, boost::optional<int64_t> period, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6757,7 +6757,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingSongs(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingVideos(boost::optional<utility::string_t> region, boost::optional<int32_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokTrendingVideos(boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

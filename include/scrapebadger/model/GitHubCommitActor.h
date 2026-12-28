@@ -104,11 +104,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -131,7 +131,7 @@ protected:
     bool m_LinkIsSet;
     utility::string_t m_Avatar_url;
     bool m_Avatar_urlIsSet;
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     bool m_Is_github;
     bool m_Is_githubIsSet;

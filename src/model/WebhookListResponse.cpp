@@ -23,7 +23,7 @@ namespace model {
 WebhookListResponse::WebhookListResponse()
 {
     m_WebhooksIsSet = false;
-    m_Total = 0;
+    m_Total = 0L;
     m_TotalIsSet = false;
 }
 
@@ -72,7 +72,7 @@ bool WebhookListResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotal;
+            int64_t refVal_setTotal;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotal);
             setTotal(refVal_setTotal);
         }
@@ -114,7 +114,7 @@ bool WebhookListResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total"))))
     {
-        int32_t refVal_setTotal;
+        int64_t refVal_setTotal;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total"))), refVal_setTotal );
         setTotal(refVal_setTotal);
     }
@@ -141,12 +141,12 @@ void WebhookListResponse::unsetWebhooks()
 {
     m_WebhooksIsSet = false;
 }
-int32_t WebhookListResponse::getTotal() const
+int64_t WebhookListResponse::getTotal() const
 {
     return m_Total;
 }
 
-void WebhookListResponse::setTotal(int32_t value)
+void WebhookListResponse::setTotal(int64_t value)
 {
     m_Total = value;
     m_TotalIsSet = true;

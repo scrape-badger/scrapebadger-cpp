@@ -129,11 +129,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getMonthlyCredits() const;
+    int64_t getMonthlyCredits() const;
     bool monthlyCreditsIsSet() const;
     void unsetMonthly_credits();
 
-    void setMonthlyCredits(int32_t value);
+    void setMonthlyCredits(int64_t value);
 
     /// <summary>
     /// 
@@ -180,7 +180,7 @@ protected:
     bool m_Cancel_at_period_endIsSet;
     utility::datetime m_Cancel_effective_at;
     bool m_Cancel_effective_atIsSet;
-    int32_t m_Monthly_credits;
+    int64_t m_Monthly_credits;
     bool m_Monthly_creditsIsSet;
     utility::string_t m_Pending_plan_code;
     bool m_Pending_plan_codeIsSet;

@@ -68,17 +68,17 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getWindowHours() const;
+    int64_t getWindowHours() const;
     bool windowHoursIsSet() const;
     void unsetWindow_hours();
 
-    void setWindowHours(int32_t value);
+    void setWindowHours(int64_t value);
 
 
 protected:
     std::vector<std::shared_ptr<WebhookDelivery>> m_Deliveries;
     bool m_DeliveriesIsSet;
-    int32_t m_Window_hours;
+    int64_t m_Window_hours;
     bool m_Window_hoursIsSet;
 };
 

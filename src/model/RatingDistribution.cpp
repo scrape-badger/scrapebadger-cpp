@@ -22,15 +22,15 @@ namespace model {
 
 RatingDistribution::RatingDistribution()
 {
-    m_One = 0;
+    m_One = 0L;
     m_OneIsSet = false;
-    m_Two = 0;
+    m_Two = 0L;
     m_TwoIsSet = false;
-    m_Three = 0;
+    m_Three = 0L;
     m_ThreeIsSet = false;
-    m_Four = 0;
+    m_Four = 0L;
     m_FourIsSet = false;
-    m_Five = 0;
+    m_Five = 0L;
     m_FiveIsSet = false;
 }
 
@@ -81,7 +81,7 @@ bool RatingDistribution::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("one")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setOne;
+            int64_t refVal_setOne;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOne);
             setOne(refVal_setOne);
         }
@@ -91,7 +91,7 @@ bool RatingDistribution::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("two")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTwo;
+            int64_t refVal_setTwo;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTwo);
             setTwo(refVal_setTwo);
         }
@@ -101,7 +101,7 @@ bool RatingDistribution::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("three")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setThree;
+            int64_t refVal_setThree;
             ok &= ModelBase::fromJson(fieldValue, refVal_setThree);
             setThree(refVal_setThree);
         }
@@ -111,7 +111,7 @@ bool RatingDistribution::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("four")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFour;
+            int64_t refVal_setFour;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFour);
             setFour(refVal_setFour);
         }
@@ -121,7 +121,7 @@ bool RatingDistribution::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("five")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setFive;
+            int64_t refVal_setFive;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFive);
             setFive(refVal_setFive);
         }
@@ -169,43 +169,43 @@ bool RatingDistribution::fromMultiPart(std::shared_ptr<MultipartFormData> multip
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("one"))))
     {
-        int32_t refVal_setOne;
+        int64_t refVal_setOne;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("one"))), refVal_setOne );
         setOne(refVal_setOne);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("two"))))
     {
-        int32_t refVal_setTwo;
+        int64_t refVal_setTwo;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("two"))), refVal_setTwo );
         setTwo(refVal_setTwo);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("three"))))
     {
-        int32_t refVal_setThree;
+        int64_t refVal_setThree;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("three"))), refVal_setThree );
         setThree(refVal_setThree);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("four"))))
     {
-        int32_t refVal_setFour;
+        int64_t refVal_setFour;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("four"))), refVal_setFour );
         setFour(refVal_setFour);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("five"))))
     {
-        int32_t refVal_setFive;
+        int64_t refVal_setFive;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("five"))), refVal_setFive );
         setFive(refVal_setFive);
     }
     return ok;
 }
 
-int32_t RatingDistribution::getOne() const
+int64_t RatingDistribution::getOne() const
 {
     return m_One;
 }
 
-void RatingDistribution::setOne(int32_t value)
+void RatingDistribution::setOne(int64_t value)
 {
     m_One = value;
     m_OneIsSet = true;
@@ -220,12 +220,12 @@ void RatingDistribution::unsetOne()
 {
     m_OneIsSet = false;
 }
-int32_t RatingDistribution::getTwo() const
+int64_t RatingDistribution::getTwo() const
 {
     return m_Two;
 }
 
-void RatingDistribution::setTwo(int32_t value)
+void RatingDistribution::setTwo(int64_t value)
 {
     m_Two = value;
     m_TwoIsSet = true;
@@ -240,12 +240,12 @@ void RatingDistribution::unsetTwo()
 {
     m_TwoIsSet = false;
 }
-int32_t RatingDistribution::getThree() const
+int64_t RatingDistribution::getThree() const
 {
     return m_Three;
 }
 
-void RatingDistribution::setThree(int32_t value)
+void RatingDistribution::setThree(int64_t value)
 {
     m_Three = value;
     m_ThreeIsSet = true;
@@ -260,12 +260,12 @@ void RatingDistribution::unsetThree()
 {
     m_ThreeIsSet = false;
 }
-int32_t RatingDistribution::getFour() const
+int64_t RatingDistribution::getFour() const
 {
     return m_Four;
 }
 
-void RatingDistribution::setFour(int32_t value)
+void RatingDistribution::setFour(int64_t value)
 {
     m_Four = value;
     m_FourIsSet = true;
@@ -280,12 +280,12 @@ void RatingDistribution::unsetFour()
 {
     m_FourIsSet = false;
 }
-int32_t RatingDistribution::getFive() const
+int64_t RatingDistribution::getFive() const
 {
     return m_Five;
 }
 
-void RatingDistribution::setFive(int32_t value)
+void RatingDistribution::setFive(int64_t value)
 {
     m_Five = value;
     m_FiveIsSet = true;

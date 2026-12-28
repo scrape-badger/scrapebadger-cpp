@@ -137,7 +137,7 @@ bool ExtractRequest::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("extract_rules")));
         if(!fieldValue.is_null())
         {
-            std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>> refVal_setExtractRules;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setExtractRules;
             ok &= ModelBase::fromJson(fieldValue, refVal_setExtractRules);
             setExtractRules(refVal_setExtractRules);
         }
@@ -251,7 +251,7 @@ bool ExtractRequest::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("extract_rules"))))
     {
-        std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>> refVal_setExtractRules;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setExtractRules;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("extract_rules"))), refVal_setExtractRules );
         setExtractRules(refVal_setExtractRules);
     }
@@ -356,12 +356,12 @@ void ExtractRequest::unsetProxy_tier()
 {
     m_Proxy_tierIsSet = false;
 }
-std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>>& ExtractRequest::getExtractRules()
+std::map<utility::string_t, std::shared_ptr<AnyType>>& ExtractRequest::getExtractRules()
 {
     return m_Extract_rules;
 }
 
-void ExtractRequest::setExtractRules(const std::map<utility::string_t, std::shared_ptr<ExtractRequest_extract_rules_value>>& value)
+void ExtractRequest::setExtractRules(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Extract_rules = value;
     m_Extract_rulesIsSet = true;

@@ -24,11 +24,11 @@ ReviewsResponse::ReviewsResponse()
 {
     m_BusinessIsSet = false;
     m_ReviewsIsSet = false;
-    m_Page = 0;
+    m_Page = 0L;
     m_PageIsSet = false;
-    m_Total_pages = 0;
+    m_Total_pages = 0L;
     m_Total_pagesIsSet = false;
-    m_Total_reviews = 0;
+    m_Total_reviews = 0L;
     m_Total_reviewsIsSet = false;
     m_Has_more = false;
     m_Has_moreIsSet = false;
@@ -110,7 +110,7 @@ bool ReviewsResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPage;
+            int64_t refVal_setPage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPage);
             setPage(refVal_setPage);
         }
@@ -120,7 +120,7 @@ bool ReviewsResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_pages")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalPages;
+            int64_t refVal_setTotalPages;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalPages);
             setTotalPages(refVal_setTotalPages);
         }
@@ -130,7 +130,7 @@ bool ReviewsResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_reviews")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalReviews;
+            int64_t refVal_setTotalReviews;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalReviews);
             setTotalReviews(refVal_setTotalReviews);
         }
@@ -218,19 +218,19 @@ bool ReviewsResponse::fromMultiPart(std::shared_ptr<MultipartFormData> multipart
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page"))))
     {
-        int32_t refVal_setPage;
+        int64_t refVal_setPage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page"))), refVal_setPage );
         setPage(refVal_setPage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_pages"))))
     {
-        int32_t refVal_setTotalPages;
+        int64_t refVal_setTotalPages;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_pages"))), refVal_setTotalPages );
         setTotalPages(refVal_setTotalPages);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_reviews"))))
     {
-        int32_t refVal_setTotalReviews;
+        int64_t refVal_setTotalReviews;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_reviews"))), refVal_setTotalReviews );
         setTotalReviews(refVal_setTotalReviews);
     }
@@ -289,12 +289,12 @@ void ReviewsResponse::unsetReviews()
 {
     m_ReviewsIsSet = false;
 }
-int32_t ReviewsResponse::getPage() const
+int64_t ReviewsResponse::getPage() const
 {
     return m_Page;
 }
 
-void ReviewsResponse::setPage(int32_t value)
+void ReviewsResponse::setPage(int64_t value)
 {
     m_Page = value;
     m_PageIsSet = true;
@@ -309,12 +309,12 @@ void ReviewsResponse::unsetPage()
 {
     m_PageIsSet = false;
 }
-int32_t ReviewsResponse::getTotalPages() const
+int64_t ReviewsResponse::getTotalPages() const
 {
     return m_Total_pages;
 }
 
-void ReviewsResponse::setTotalPages(int32_t value)
+void ReviewsResponse::setTotalPages(int64_t value)
 {
     m_Total_pages = value;
     m_Total_pagesIsSet = true;
@@ -329,12 +329,12 @@ void ReviewsResponse::unsetTotal_pages()
 {
     m_Total_pagesIsSet = false;
 }
-int32_t ReviewsResponse::getTotalReviews() const
+int64_t ReviewsResponse::getTotalReviews() const
 {
     return m_Total_reviews;
 }
 
-void ReviewsResponse::setTotalReviews(int32_t value)
+void ReviewsResponse::setTotalReviews(int64_t value)
 {
     m_Total_reviews = value;
     m_Total_reviewsIsSet = true;

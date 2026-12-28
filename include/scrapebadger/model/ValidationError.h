@@ -21,8 +21,8 @@
 
 #include "scrapebadger/ModelBase.h"
 
+#include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
-#include "scrapebadger/model/ValidationError_loc_inner.h"
 #include <vector>
 
 namespace org {
@@ -59,11 +59,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    std::vector<std::shared_ptr<ValidationError_loc_inner>>& getLoc();
+    std::vector<std::shared_ptr<AnyType>>& getLoc();
     bool locIsSet() const;
     void unsetLoc();
 
-    void setLoc(const std::vector<std::shared_ptr<ValidationError_loc_inner>>& value);
+    void setLoc(const std::vector<std::shared_ptr<AnyType>>& value);
 
     /// <summary>
     /// 
@@ -85,7 +85,7 @@ public:
 
 
 protected:
-    std::vector<std::shared_ptr<ValidationError_loc_inner>> m_Loc;
+    std::vector<std::shared_ptr<AnyType>> m_Loc;
     bool m_LocIsSet;
     utility::string_t m_Msg;
     bool m_MsgIsSet;

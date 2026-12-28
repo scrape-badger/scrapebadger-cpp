@@ -161,11 +161,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRatingCount() const;
+    int64_t getRatingCount() const;
     bool ratingCountIsSet() const;
     void unsetRating_count();
 
-    void setRatingCount(int32_t value);
+    void setRatingCount(int64_t value);
 
     /// <summary>
     /// 
@@ -206,20 +206,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getBuyerCount() const;
+    int64_t getBuyerCount() const;
     bool buyerCountIsSet() const;
     void unsetBuyer_count();
 
-    void setBuyerCount(int32_t value);
+    void setBuyerCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getOfferCount() const;
+    int64_t getOfferCount() const;
     bool offerCountIsSet() const;
     void unsetOffer_count();
 
-    void setOfferCount(int32_t value);
+    void setOfferCount(int64_t value);
 
     /// <summary>
     /// 
@@ -350,20 +350,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSellerPositiveCountLastYear() const;
+    int64_t getSellerPositiveCountLastYear() const;
     bool sellerPositiveCountLastYearIsSet() const;
     void unsetSeller_positive_count_last_year();
 
-    void setSellerPositiveCountLastYear(int32_t value);
+    void setSellerPositiveCountLastYear(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSellerNegativeCountLastYear() const;
+    int64_t getSellerNegativeCountLastYear() const;
     bool sellerNegativeCountLastYearIsSet() const;
     void unsetSeller_negative_count_last_year();
 
-    void setSellerNegativeCountLastYear(int32_t value);
+    void setSellerNegativeCountLastYear(int64_t value);
 
     /// <summary>
     /// 
@@ -593,11 +593,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPurchaseLimit() const;
+    int64_t getPurchaseLimit() const;
     bool purchaseLimitIsSet() const;
     void unsetPurchase_limit();
 
-    void setPurchaseLimit(int32_t value);
+    void setPurchaseLimit(int64_t value);
 
     /// <summary>
     /// 
@@ -620,20 +620,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReviewCount() const;
+    int64_t getReviewCount() const;
     bool reviewCountIsSet() const;
     void unsetReview_count();
 
-    void setReviewCount(int32_t value);
+    void setReviewCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getDeletedRatingCount() const;
+    int64_t getDeletedRatingCount() const;
     bool deletedRatingCountIsSet() const;
     void unsetDeleted_rating_count();
 
-    void setDeletedRatingCount(int32_t value);
+    void setDeletedRatingCount(int64_t value);
 
     /// <summary>
     /// 
@@ -755,20 +755,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getStock() const;
+    int64_t getStock() const;
     bool stockIsSet() const;
     void unsetStock();
 
-    void setStock(int32_t value);
+    void setStock(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReturnDays() const;
+    int64_t getReturnDays() const;
     bool returnDaysIsSet() const;
     void unsetReturn_days();
 
-    void setReturnDays(int32_t value);
+    void setReturnDays(int64_t value);
 
     /// <summary>
     /// 
@@ -810,7 +810,7 @@ protected:
     bool m_Super_sellerIsSet;
     double m_Rating;
     bool m_RatingIsSet;
-    int32_t m_Rating_count;
+    int64_t m_Rating_count;
     bool m_Rating_countIsSet;
     std::map<utility::string_t, std::vector<utility::string_t>> m_Parameters;
     bool m_ParametersIsSet;
@@ -820,9 +820,9 @@ protected:
     bool m_Original_titleIsSet;
     bool m_Buy_now;
     bool m_Buy_nowIsSet;
-    int32_t m_Buyer_count;
+    int64_t m_Buyer_count;
     bool m_Buyer_countIsSet;
-    int32_t m_Offer_count;
+    int64_t m_Offer_count;
     bool m_Offer_countIsSet;
     utility::string_t m_Product_offers_url;
     bool m_Product_offers_urlIsSet;
@@ -852,9 +852,9 @@ protected:
     bool m_Return_cost_labelIsSet;
     bool m_Seller_company_verified;
     bool m_Seller_company_verifiedIsSet;
-    int32_t m_Seller_positive_count_last_year;
+    int64_t m_Seller_positive_count_last_year;
     bool m_Seller_positive_count_last_yearIsSet;
-    int32_t m_Seller_negative_count_last_year;
+    int64_t m_Seller_negative_count_last_year;
     bool m_Seller_negative_count_last_yearIsSet;
     double m_Seller_positive_percent_last_year;
     bool m_Seller_positive_percent_last_yearIsSet;
@@ -906,15 +906,15 @@ protected:
     bool m_Stock_typeIsSet;
     bool m_Stock_hidden;
     bool m_Stock_hiddenIsSet;
-    int32_t m_Purchase_limit;
+    int64_t m_Purchase_limit;
     bool m_Purchase_limitIsSet;
     bool m_Verified_international_seller;
     bool m_Verified_international_sellerIsSet;
     utility::string_t m_Rating_label;
     bool m_Rating_labelIsSet;
-    int32_t m_Review_count;
+    int64_t m_Review_count;
     bool m_Review_countIsSet;
-    int32_t m_Deleted_rating_count;
+    int64_t m_Deleted_rating_count;
     bool m_Deleted_rating_countIsSet;
     std::map<utility::string_t, std::shared_ptr<AllegroRatingBucket>> m_Rating_distribution;
     bool m_Rating_distributionIsSet;
@@ -942,9 +942,9 @@ protected:
     bool m_ConditionIsSet;
     utility::string_t m_Availability;
     bool m_AvailabilityIsSet;
-    int32_t m_Stock;
+    int64_t m_Stock;
     bool m_StockIsSet;
-    int32_t m_Return_days;
+    int64_t m_Return_days;
     bool m_Return_daysIsSet;
     utility::string_t m_Seller_rating;
     bool m_Seller_ratingIsSet;

@@ -35,7 +35,7 @@ WallapopApi::~WallapopApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopAutocomplete(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopAutocomplete(utility::string_t query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -200,7 +200,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopAutocomplete(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetListingDetail(utility::string_t itemId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetListingDetail(utility::string_t itemId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -363,7 +363,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetListingDetail(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserListings(utility::string_t userId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> nextPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserListings(utility::string_t userId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> nextPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -530,7 +530,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserListings(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserProfile(utility::string_t userId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserProfile(utility::string_t userId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -693,7 +693,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserProfile(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserReviews(utility::string_t userId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> nextPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserReviews(utility::string_t userId, boost::optional<utility::string_t> market, boost::optional<utility::string_t> nextPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -860,7 +860,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopGetUserReviews(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListCategories(boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListCategories(boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1022,7 +1022,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListCategories(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListFilterOptions(utility::string_t filterId, boost::optional<int32_t> categoryId, boost::optional<utility::string_t> subcategoryIds, boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListFilterOptions(utility::string_t filterId, boost::optional<int64_t> categoryId, boost::optional<utility::string_t> subcategoryIds, boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1197,7 +1197,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListFilterOptions(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1355,7 +1355,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListMarkets(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListSearchFilters(boost::optional<int32_t> categoryId, boost::optional<utility::string_t> subcategoryIds, boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListSearchFilters(boost::optional<int64_t> categoryId, boost::optional<utility::string_t> subcategoryIds, boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1529,7 +1529,7 @@ pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopListSearchFilters(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopSearchListings(boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<double> latitude, boost::optional<double> longitude, boost::optional<int32_t> distanceKm, boost::optional<int32_t> categoryId, boost::optional<utility::string_t> subcategoryIds, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> brand, boost::optional<utility::string_t> model, boost::optional<utility::string_t> color, boost::optional<utility::string_t> timeFilter, boost::optional<bool> shippable, boost::optional<bool> hasWarranty, boost::optional<bool> refurbished, boost::optional<int32_t> minYear, boost::optional<int32_t> maxYear, boost::optional<int32_t> minKm, boost::optional<int32_t> maxKm, boost::optional<utility::string_t> gearbox, boost::optional<int32_t> minHorsepower, boost::optional<int32_t> maxHorsepower, boost::optional<utility::string_t> orderBy, boost::optional<utility::string_t> nextPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> WallapopApi::wallapopSearchListings(boost::optional<utility::string_t> query, boost::optional<utility::string_t> market, boost::optional<double> latitude, boost::optional<double> longitude, boost::optional<int64_t> distanceKm, boost::optional<int64_t> categoryId, boost::optional<utility::string_t> subcategoryIds, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> brand, boost::optional<utility::string_t> model, boost::optional<utility::string_t> color, boost::optional<utility::string_t> timeFilter, boost::optional<bool> shippable, boost::optional<bool> hasWarranty, boost::optional<bool> refurbished, boost::optional<int64_t> minYear, boost::optional<int64_t> maxYear, boost::optional<int64_t> minKm, boost::optional<int64_t> maxKm, boost::optional<utility::string_t> gearbox, boost::optional<int64_t> minHorsepower, boost::optional<int64_t> maxHorsepower, boost::optional<utility::string_t> orderBy, boost::optional<utility::string_t> nextPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

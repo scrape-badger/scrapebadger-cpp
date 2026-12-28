@@ -22,29 +22,44 @@ namespace model {
 
 BraveResult::BraveResult()
 {
-    m_Position = 0;
+    m_Position = 0L;
     m_PositionIsSet = false;
     m_Title = utility::conversions::to_string_t("");
     m_TitleIsSet = false;
     m_Url = utility::conversions::to_string_t("");
     m_UrlIsSet = false;
+    m_Snippet = utility::conversions::to_string_t("");
     m_SnippetIsSet = false;
+    m_Description = utility::conversions::to_string_t("");
     m_DescriptionIsSet = false;
+    m_Display_url = utility::conversions::to_string_t("");
     m_Display_urlIsSet = false;
+    m_Site_name = utility::conversions::to_string_t("");
     m_Site_nameIsSet = false;
+    m_Language = utility::conversions::to_string_t("");
     m_LanguageIsSet = false;
+    m_Type = utility::conversions::to_string_t("");
     m_TypeIsSet = false;
+    m_Subtype = utility::conversions::to_string_t("");
     m_SubtypeIsSet = false;
+    m_Is_live = false;
     m_Is_liveIsSet = false;
     m_ProfileIsSet = false;
     m_Meta_urlIsSet = false;
     m_ThumbnailIsSet = false;
+    m_Age = utility::conversions::to_string_t("");
     m_AgeIsSet = false;
+    m_Page_age = utility::conversions::to_string_t("");
     m_Page_ageIsSet = false;
+    m_Published_at = utility::conversions::to_string_t("");
     m_Published_atIsSet = false;
+    m_Published_utc = 0.0;
     m_Published_utcIsSet = false;
+    m_Page_fetched = utility::conversions::to_string_t("");
     m_Page_fetchedIsSet = false;
+    m_Page_fetched_at = utility::conversions::to_string_t("");
     m_Page_fetched_atIsSet = false;
+    m_Page_fetched_utc = 0.0;
     m_Page_fetched_utcIsSet = false;
     m_SitelinksIsSet = false;
     m_ArticleIsSet = false;
@@ -64,8 +79,11 @@ BraveResult::BraveResult()
     m_VideoIsSet = false;
     m_PropertiesIsSet = false;
     m_DataIsSet = false;
+    m_Family_friendly = false;
     m_Family_friendlyIsSet = false;
+    m_Confidence = utility::conversions::to_string_t("");
     m_ConfidenceIsSet = false;
+    m_Source = utility::conversions::to_string_t("");
     m_SourceIsSet = false;
 }
 
@@ -264,7 +282,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("position")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setPosition;
+            int64_t refVal_setPosition;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPosition);
             setPosition(refVal_setPosition);
         }
@@ -294,7 +312,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("snippet")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Snippet> refVal_setSnippet;
+            utility::string_t refVal_setSnippet;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSnippet);
             setSnippet(refVal_setSnippet);
         }
@@ -304,7 +322,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("description")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Description> refVal_setDescription;
+            utility::string_t refVal_setDescription;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDescription);
             setDescription(refVal_setDescription);
         }
@@ -314,7 +332,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("display_url")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Display_Url> refVal_setDisplayUrl;
+            utility::string_t refVal_setDisplayUrl;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDisplayUrl);
             setDisplayUrl(refVal_setDisplayUrl);
         }
@@ -324,7 +342,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("site_name")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Site_Name> refVal_setSiteName;
+            utility::string_t refVal_setSiteName;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSiteName);
             setSiteName(refVal_setSiteName);
         }
@@ -334,7 +352,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("language")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Language_1> refVal_setLanguage;
+            utility::string_t refVal_setLanguage;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLanguage);
             setLanguage(refVal_setLanguage);
         }
@@ -344,7 +362,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("type")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Type> refVal_setType;
+            utility::string_t refVal_setType;
             ok &= ModelBase::fromJson(fieldValue, refVal_setType);
             setType(refVal_setType);
         }
@@ -354,7 +372,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("subtype")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Subtype> refVal_setSubtype;
+            utility::string_t refVal_setSubtype;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSubtype);
             setSubtype(refVal_setSubtype);
         }
@@ -364,7 +382,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("is_live")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Is_Live> refVal_setIsLive;
+            bool refVal_setIsLive;
             ok &= ModelBase::fromJson(fieldValue, refVal_setIsLive);
             setIsLive(refVal_setIsLive);
         }
@@ -374,7 +392,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("profile")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Profile> refVal_setProfile;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setProfile;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProfile);
             setProfile(refVal_setProfile);
         }
@@ -384,7 +402,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("meta_url")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Meta_Url> refVal_setMetaUrl;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setMetaUrl;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMetaUrl);
             setMetaUrl(refVal_setMetaUrl);
         }
@@ -394,7 +412,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("thumbnail")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Thumbnail> refVal_setThumbnail;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setThumbnail;
             ok &= ModelBase::fromJson(fieldValue, refVal_setThumbnail);
             setThumbnail(refVal_setThumbnail);
         }
@@ -404,7 +422,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("age")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Age> refVal_setAge;
+            utility::string_t refVal_setAge;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAge);
             setAge(refVal_setAge);
         }
@@ -414,7 +432,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page_age")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Page_Age> refVal_setPageAge;
+            utility::string_t refVal_setPageAge;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPageAge);
             setPageAge(refVal_setPageAge);
         }
@@ -424,7 +442,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("published_at")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Published_At> refVal_setPublishedAt;
+            utility::string_t refVal_setPublishedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublishedAt);
             setPublishedAt(refVal_setPublishedAt);
         }
@@ -434,7 +452,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("published_utc")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Published_Utc> refVal_setPublishedUtc;
+            double refVal_setPublishedUtc;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPublishedUtc);
             setPublishedUtc(refVal_setPublishedUtc);
         }
@@ -444,7 +462,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page_fetched")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Page_Fetched> refVal_setPageFetched;
+            utility::string_t refVal_setPageFetched;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPageFetched);
             setPageFetched(refVal_setPageFetched);
         }
@@ -454,7 +472,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page_fetched_at")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Page_Fetched_At> refVal_setPageFetchedAt;
+            utility::string_t refVal_setPageFetchedAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPageFetchedAt);
             setPageFetchedAt(refVal_setPageFetchedAt);
         }
@@ -464,7 +482,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("page_fetched_utc")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Page_Fetched_Utc> refVal_setPageFetchedUtc;
+            double refVal_setPageFetchedUtc;
             ok &= ModelBase::fromJson(fieldValue, refVal_setPageFetchedUtc);
             setPageFetchedUtc(refVal_setPageFetchedUtc);
         }
@@ -484,7 +502,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("article")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Article> refVal_setArticle;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setArticle;
             ok &= ModelBase::fromJson(fieldValue, refVal_setArticle);
             setArticle(refVal_setArticle);
         }
@@ -494,7 +512,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("book")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Book> refVal_setBook;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setBook;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBook);
             setBook(refVal_setBook);
         }
@@ -504,7 +522,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("organization")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Organization> refVal_setOrganization;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setOrganization;
             ok &= ModelBase::fromJson(fieldValue, refVal_setOrganization);
             setOrganization(refVal_setOrganization);
         }
@@ -514,7 +532,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("location")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Location_1> refVal_setLocation;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setLocation;
             ok &= ModelBase::fromJson(fieldValue, refVal_setLocation);
             setLocation(refVal_setLocation);
         }
@@ -524,7 +542,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("product")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Product_1> refVal_setProduct;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setProduct;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProduct);
             setProduct(refVal_setProduct);
         }
@@ -534,7 +552,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("product_cluster")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Product_Cluster> refVal_setProductCluster;
+            std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> refVal_setProductCluster;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProductCluster);
             setProductCluster(refVal_setProductCluster);
         }
@@ -544,7 +562,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rating")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Rating> refVal_setRating;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setRating;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRating);
             setRating(refVal_setRating);
         }
@@ -554,7 +572,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("recipe")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Recipe> refVal_setRecipe;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setRecipe;
             ok &= ModelBase::fromJson(fieldValue, refVal_setRecipe);
             setRecipe(refVal_setRecipe);
         }
@@ -564,7 +582,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("review")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Review_1> refVal_setReview;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setReview;
             ok &= ModelBase::fromJson(fieldValue, refVal_setReview);
             setReview(refVal_setReview);
         }
@@ -574,7 +592,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("software")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Software> refVal_setSoftware;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setSoftware;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSoftware);
             setSoftware(refVal_setSoftware);
         }
@@ -584,7 +602,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("faq")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Faq> refVal_setFaq;
+            std::shared_ptr<AnyType> refVal_setFaq;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFaq);
             setFaq(refVal_setFaq);
         }
@@ -594,7 +612,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("qa")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Qa> refVal_setQa;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setQa;
             ok &= ModelBase::fromJson(fieldValue, refVal_setQa);
             setQa(refVal_setQa);
         }
@@ -604,7 +622,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("deep_results")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Deep_Results> refVal_setDeepResults;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setDeepResults;
             ok &= ModelBase::fromJson(fieldValue, refVal_setDeepResults);
             setDeepResults(refVal_setDeepResults);
         }
@@ -614,7 +632,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("cluster")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Cluster> refVal_setCluster;
+            std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> refVal_setCluster;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCluster);
             setCluster(refVal_setCluster);
         }
@@ -624,7 +642,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("video")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Video> refVal_setVideo;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setVideo;
             ok &= ModelBase::fromJson(fieldValue, refVal_setVideo);
             setVideo(refVal_setVideo);
         }
@@ -634,7 +652,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("properties")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Properties> refVal_setProperties;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setProperties;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProperties);
             setProperties(refVal_setProperties);
         }
@@ -644,7 +662,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("data")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Data> refVal_setData;
+            std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setData;
             ok &= ModelBase::fromJson(fieldValue, refVal_setData);
             setData(refVal_setData);
         }
@@ -654,7 +672,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("family_friendly")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Family_Friendly> refVal_setFamilyFriendly;
+            bool refVal_setFamilyFriendly;
             ok &= ModelBase::fromJson(fieldValue, refVal_setFamilyFriendly);
             setFamilyFriendly(refVal_setFamilyFriendly);
         }
@@ -664,7 +682,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("confidence")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Confidence> refVal_setConfidence;
+            utility::string_t refVal_setConfidence;
             ok &= ModelBase::fromJson(fieldValue, refVal_setConfidence);
             setConfidence(refVal_setConfidence);
         }
@@ -674,7 +692,7 @@ bool BraveResult::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("source")));
         if(!fieldValue.is_null())
         {
-            std::shared_ptr<Source> refVal_setSource;
+            utility::string_t refVal_setSource;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSource);
             setSource(refVal_setSource);
         }
@@ -870,7 +888,7 @@ bool BraveResult::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("position"))))
     {
-        int32_t refVal_setPosition;
+        int64_t refVal_setPosition;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("position"))), refVal_setPosition );
         setPosition(refVal_setPosition);
     }
@@ -888,109 +906,109 @@ bool BraveResult::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("snippet"))))
     {
-        std::shared_ptr<Snippet> refVal_setSnippet;
+        utility::string_t refVal_setSnippet;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("snippet"))), refVal_setSnippet );
         setSnippet(refVal_setSnippet);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("description"))))
     {
-        std::shared_ptr<Description> refVal_setDescription;
+        utility::string_t refVal_setDescription;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("description"))), refVal_setDescription );
         setDescription(refVal_setDescription);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("display_url"))))
     {
-        std::shared_ptr<Display_Url> refVal_setDisplayUrl;
+        utility::string_t refVal_setDisplayUrl;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("display_url"))), refVal_setDisplayUrl );
         setDisplayUrl(refVal_setDisplayUrl);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("site_name"))))
     {
-        std::shared_ptr<Site_Name> refVal_setSiteName;
+        utility::string_t refVal_setSiteName;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("site_name"))), refVal_setSiteName );
         setSiteName(refVal_setSiteName);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("language"))))
     {
-        std::shared_ptr<Language_1> refVal_setLanguage;
+        utility::string_t refVal_setLanguage;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("language"))), refVal_setLanguage );
         setLanguage(refVal_setLanguage);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("type"))))
     {
-        std::shared_ptr<Type> refVal_setType;
+        utility::string_t refVal_setType;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("type"))), refVal_setType );
         setType(refVal_setType);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("subtype"))))
     {
-        std::shared_ptr<Subtype> refVal_setSubtype;
+        utility::string_t refVal_setSubtype;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("subtype"))), refVal_setSubtype );
         setSubtype(refVal_setSubtype);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("is_live"))))
     {
-        std::shared_ptr<Is_Live> refVal_setIsLive;
+        bool refVal_setIsLive;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("is_live"))), refVal_setIsLive );
         setIsLive(refVal_setIsLive);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("profile"))))
     {
-        std::shared_ptr<Profile> refVal_setProfile;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setProfile;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("profile"))), refVal_setProfile );
         setProfile(refVal_setProfile);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("meta_url"))))
     {
-        std::shared_ptr<Meta_Url> refVal_setMetaUrl;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setMetaUrl;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("meta_url"))), refVal_setMetaUrl );
         setMetaUrl(refVal_setMetaUrl);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("thumbnail"))))
     {
-        std::shared_ptr<Thumbnail> refVal_setThumbnail;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setThumbnail;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("thumbnail"))), refVal_setThumbnail );
         setThumbnail(refVal_setThumbnail);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("age"))))
     {
-        std::shared_ptr<Age> refVal_setAge;
+        utility::string_t refVal_setAge;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("age"))), refVal_setAge );
         setAge(refVal_setAge);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page_age"))))
     {
-        std::shared_ptr<Page_Age> refVal_setPageAge;
+        utility::string_t refVal_setPageAge;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page_age"))), refVal_setPageAge );
         setPageAge(refVal_setPageAge);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("published_at"))))
     {
-        std::shared_ptr<Published_At> refVal_setPublishedAt;
+        utility::string_t refVal_setPublishedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("published_at"))), refVal_setPublishedAt );
         setPublishedAt(refVal_setPublishedAt);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("published_utc"))))
     {
-        std::shared_ptr<Published_Utc> refVal_setPublishedUtc;
+        double refVal_setPublishedUtc;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("published_utc"))), refVal_setPublishedUtc );
         setPublishedUtc(refVal_setPublishedUtc);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page_fetched"))))
     {
-        std::shared_ptr<Page_Fetched> refVal_setPageFetched;
+        utility::string_t refVal_setPageFetched;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page_fetched"))), refVal_setPageFetched );
         setPageFetched(refVal_setPageFetched);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page_fetched_at"))))
     {
-        std::shared_ptr<Page_Fetched_At> refVal_setPageFetchedAt;
+        utility::string_t refVal_setPageFetchedAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page_fetched_at"))), refVal_setPageFetchedAt );
         setPageFetchedAt(refVal_setPageFetchedAt);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("page_fetched_utc"))))
     {
-        std::shared_ptr<Page_Fetched_Utc> refVal_setPageFetchedUtc;
+        double refVal_setPageFetchedUtc;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("page_fetched_utc"))), refVal_setPageFetchedUtc );
         setPageFetchedUtc(refVal_setPageFetchedUtc);
     }
@@ -1002,133 +1020,133 @@ bool BraveResult::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("article"))))
     {
-        std::shared_ptr<Article> refVal_setArticle;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setArticle;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("article"))), refVal_setArticle );
         setArticle(refVal_setArticle);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("book"))))
     {
-        std::shared_ptr<Book> refVal_setBook;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setBook;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("book"))), refVal_setBook );
         setBook(refVal_setBook);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("organization"))))
     {
-        std::shared_ptr<Organization> refVal_setOrganization;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setOrganization;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("organization"))), refVal_setOrganization );
         setOrganization(refVal_setOrganization);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("location"))))
     {
-        std::shared_ptr<Location_1> refVal_setLocation;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setLocation;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("location"))), refVal_setLocation );
         setLocation(refVal_setLocation);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("product"))))
     {
-        std::shared_ptr<Product_1> refVal_setProduct;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setProduct;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("product"))), refVal_setProduct );
         setProduct(refVal_setProduct);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("product_cluster"))))
     {
-        std::shared_ptr<Product_Cluster> refVal_setProductCluster;
+        std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> refVal_setProductCluster;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("product_cluster"))), refVal_setProductCluster );
         setProductCluster(refVal_setProductCluster);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("rating"))))
     {
-        std::shared_ptr<Rating> refVal_setRating;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setRating;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rating"))), refVal_setRating );
         setRating(refVal_setRating);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("recipe"))))
     {
-        std::shared_ptr<Recipe> refVal_setRecipe;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setRecipe;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("recipe"))), refVal_setRecipe );
         setRecipe(refVal_setRecipe);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("review"))))
     {
-        std::shared_ptr<Review_1> refVal_setReview;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setReview;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("review"))), refVal_setReview );
         setReview(refVal_setReview);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("software"))))
     {
-        std::shared_ptr<Software> refVal_setSoftware;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setSoftware;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("software"))), refVal_setSoftware );
         setSoftware(refVal_setSoftware);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("faq"))))
     {
-        std::shared_ptr<Faq> refVal_setFaq;
+        std::shared_ptr<AnyType> refVal_setFaq;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("faq"))), refVal_setFaq );
         setFaq(refVal_setFaq);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("qa"))))
     {
-        std::shared_ptr<Qa> refVal_setQa;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setQa;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("qa"))), refVal_setQa );
         setQa(refVal_setQa);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("deep_results"))))
     {
-        std::shared_ptr<Deep_Results> refVal_setDeepResults;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setDeepResults;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("deep_results"))), refVal_setDeepResults );
         setDeepResults(refVal_setDeepResults);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("cluster"))))
     {
-        std::shared_ptr<Cluster> refVal_setCluster;
+        std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>> refVal_setCluster;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("cluster"))), refVal_setCluster );
         setCluster(refVal_setCluster);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("video"))))
     {
-        std::shared_ptr<Video> refVal_setVideo;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setVideo;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("video"))), refVal_setVideo );
         setVideo(refVal_setVideo);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("properties"))))
     {
-        std::shared_ptr<Properties> refVal_setProperties;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setProperties;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("properties"))), refVal_setProperties );
         setProperties(refVal_setProperties);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("data"))))
     {
-        std::shared_ptr<Data> refVal_setData;
+        std::map<utility::string_t, std::shared_ptr<AnyType>> refVal_setData;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("data"))), refVal_setData );
         setData(refVal_setData);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("family_friendly"))))
     {
-        std::shared_ptr<Family_Friendly> refVal_setFamilyFriendly;
+        bool refVal_setFamilyFriendly;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("family_friendly"))), refVal_setFamilyFriendly );
         setFamilyFriendly(refVal_setFamilyFriendly);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("confidence"))))
     {
-        std::shared_ptr<Confidence> refVal_setConfidence;
+        utility::string_t refVal_setConfidence;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("confidence"))), refVal_setConfidence );
         setConfidence(refVal_setConfidence);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("source"))))
     {
-        std::shared_ptr<Source> refVal_setSource;
+        utility::string_t refVal_setSource;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("source"))), refVal_setSource );
         setSource(refVal_setSource);
     }
     return ok;
 }
 
-int32_t BraveResult::getPosition() const
+int64_t BraveResult::getPosition() const
 {
     return m_Position;
 }
 
-void BraveResult::setPosition(int32_t value)
+void BraveResult::setPosition(int64_t value)
 {
     m_Position = value;
     m_PositionIsSet = true;
@@ -1183,12 +1201,12 @@ void BraveResult::unsetUrl()
 {
     m_UrlIsSet = false;
 }
-std::shared_ptr<Snippet> BraveResult::getSnippet() const
+utility::string_t BraveResult::getSnippet() const
 {
     return m_Snippet;
 }
 
-void BraveResult::setSnippet(const std::shared_ptr<Snippet>& value)
+void BraveResult::setSnippet(const utility::string_t& value)
 {
     m_Snippet = value;
     m_SnippetIsSet = true;
@@ -1203,12 +1221,12 @@ void BraveResult::unsetSnippet()
 {
     m_SnippetIsSet = false;
 }
-std::shared_ptr<Description> BraveResult::getDescription() const
+utility::string_t BraveResult::getDescription() const
 {
     return m_Description;
 }
 
-void BraveResult::setDescription(const std::shared_ptr<Description>& value)
+void BraveResult::setDescription(const utility::string_t& value)
 {
     m_Description = value;
     m_DescriptionIsSet = true;
@@ -1223,12 +1241,12 @@ void BraveResult::unsetDescription()
 {
     m_DescriptionIsSet = false;
 }
-std::shared_ptr<Display_Url> BraveResult::getDisplayUrl() const
+utility::string_t BraveResult::getDisplayUrl() const
 {
     return m_Display_url;
 }
 
-void BraveResult::setDisplayUrl(const std::shared_ptr<Display_Url>& value)
+void BraveResult::setDisplayUrl(const utility::string_t& value)
 {
     m_Display_url = value;
     m_Display_urlIsSet = true;
@@ -1243,12 +1261,12 @@ void BraveResult::unsetDisplay_url()
 {
     m_Display_urlIsSet = false;
 }
-std::shared_ptr<Site_Name> BraveResult::getSiteName() const
+utility::string_t BraveResult::getSiteName() const
 {
     return m_Site_name;
 }
 
-void BraveResult::setSiteName(const std::shared_ptr<Site_Name>& value)
+void BraveResult::setSiteName(const utility::string_t& value)
 {
     m_Site_name = value;
     m_Site_nameIsSet = true;
@@ -1263,12 +1281,12 @@ void BraveResult::unsetSite_name()
 {
     m_Site_nameIsSet = false;
 }
-std::shared_ptr<Language_1> BraveResult::getLanguage() const
+utility::string_t BraveResult::getLanguage() const
 {
     return m_Language;
 }
 
-void BraveResult::setLanguage(const std::shared_ptr<Language_1>& value)
+void BraveResult::setLanguage(const utility::string_t& value)
 {
     m_Language = value;
     m_LanguageIsSet = true;
@@ -1283,12 +1301,12 @@ void BraveResult::unsetLanguage()
 {
     m_LanguageIsSet = false;
 }
-std::shared_ptr<Type> BraveResult::getType() const
+utility::string_t BraveResult::getType() const
 {
     return m_Type;
 }
 
-void BraveResult::setType(const std::shared_ptr<Type>& value)
+void BraveResult::setType(const utility::string_t& value)
 {
     m_Type = value;
     m_TypeIsSet = true;
@@ -1303,12 +1321,12 @@ void BraveResult::unsetType()
 {
     m_TypeIsSet = false;
 }
-std::shared_ptr<Subtype> BraveResult::getSubtype() const
+utility::string_t BraveResult::getSubtype() const
 {
     return m_Subtype;
 }
 
-void BraveResult::setSubtype(const std::shared_ptr<Subtype>& value)
+void BraveResult::setSubtype(const utility::string_t& value)
 {
     m_Subtype = value;
     m_SubtypeIsSet = true;
@@ -1323,12 +1341,12 @@ void BraveResult::unsetSubtype()
 {
     m_SubtypeIsSet = false;
 }
-std::shared_ptr<Is_Live> BraveResult::getIsLive() const
+bool BraveResult::isIsLive() const
 {
     return m_Is_live;
 }
 
-void BraveResult::setIsLive(const std::shared_ptr<Is_Live>& value)
+void BraveResult::setIsLive(bool value)
 {
     m_Is_live = value;
     m_Is_liveIsSet = true;
@@ -1343,12 +1361,12 @@ void BraveResult::unsetIs_live()
 {
     m_Is_liveIsSet = false;
 }
-std::shared_ptr<Profile> BraveResult::getProfile() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getProfile()
 {
     return m_Profile;
 }
 
-void BraveResult::setProfile(const std::shared_ptr<Profile>& value)
+void BraveResult::setProfile(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Profile = value;
     m_ProfileIsSet = true;
@@ -1363,12 +1381,12 @@ void BraveResult::unsetProfile()
 {
     m_ProfileIsSet = false;
 }
-std::shared_ptr<Meta_Url> BraveResult::getMetaUrl() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getMetaUrl()
 {
     return m_Meta_url;
 }
 
-void BraveResult::setMetaUrl(const std::shared_ptr<Meta_Url>& value)
+void BraveResult::setMetaUrl(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Meta_url = value;
     m_Meta_urlIsSet = true;
@@ -1383,12 +1401,12 @@ void BraveResult::unsetMeta_url()
 {
     m_Meta_urlIsSet = false;
 }
-std::shared_ptr<Thumbnail> BraveResult::getThumbnail() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getThumbnail()
 {
     return m_Thumbnail;
 }
 
-void BraveResult::setThumbnail(const std::shared_ptr<Thumbnail>& value)
+void BraveResult::setThumbnail(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Thumbnail = value;
     m_ThumbnailIsSet = true;
@@ -1403,12 +1421,12 @@ void BraveResult::unsetThumbnail()
 {
     m_ThumbnailIsSet = false;
 }
-std::shared_ptr<Age> BraveResult::getAge() const
+utility::string_t BraveResult::getAge() const
 {
     return m_Age;
 }
 
-void BraveResult::setAge(const std::shared_ptr<Age>& value)
+void BraveResult::setAge(const utility::string_t& value)
 {
     m_Age = value;
     m_AgeIsSet = true;
@@ -1423,12 +1441,12 @@ void BraveResult::unsetAge()
 {
     m_AgeIsSet = false;
 }
-std::shared_ptr<Page_Age> BraveResult::getPageAge() const
+utility::string_t BraveResult::getPageAge() const
 {
     return m_Page_age;
 }
 
-void BraveResult::setPageAge(const std::shared_ptr<Page_Age>& value)
+void BraveResult::setPageAge(const utility::string_t& value)
 {
     m_Page_age = value;
     m_Page_ageIsSet = true;
@@ -1443,12 +1461,12 @@ void BraveResult::unsetPage_age()
 {
     m_Page_ageIsSet = false;
 }
-std::shared_ptr<Published_At> BraveResult::getPublishedAt() const
+utility::string_t BraveResult::getPublishedAt() const
 {
     return m_Published_at;
 }
 
-void BraveResult::setPublishedAt(const std::shared_ptr<Published_At>& value)
+void BraveResult::setPublishedAt(const utility::string_t& value)
 {
     m_Published_at = value;
     m_Published_atIsSet = true;
@@ -1463,12 +1481,12 @@ void BraveResult::unsetPublished_at()
 {
     m_Published_atIsSet = false;
 }
-std::shared_ptr<Published_Utc> BraveResult::getPublishedUtc() const
+double BraveResult::getPublishedUtc() const
 {
     return m_Published_utc;
 }
 
-void BraveResult::setPublishedUtc(const std::shared_ptr<Published_Utc>& value)
+void BraveResult::setPublishedUtc(double value)
 {
     m_Published_utc = value;
     m_Published_utcIsSet = true;
@@ -1483,12 +1501,12 @@ void BraveResult::unsetPublished_utc()
 {
     m_Published_utcIsSet = false;
 }
-std::shared_ptr<Page_Fetched> BraveResult::getPageFetched() const
+utility::string_t BraveResult::getPageFetched() const
 {
     return m_Page_fetched;
 }
 
-void BraveResult::setPageFetched(const std::shared_ptr<Page_Fetched>& value)
+void BraveResult::setPageFetched(const utility::string_t& value)
 {
     m_Page_fetched = value;
     m_Page_fetchedIsSet = true;
@@ -1503,12 +1521,12 @@ void BraveResult::unsetPage_fetched()
 {
     m_Page_fetchedIsSet = false;
 }
-std::shared_ptr<Page_Fetched_At> BraveResult::getPageFetchedAt() const
+utility::string_t BraveResult::getPageFetchedAt() const
 {
     return m_Page_fetched_at;
 }
 
-void BraveResult::setPageFetchedAt(const std::shared_ptr<Page_Fetched_At>& value)
+void BraveResult::setPageFetchedAt(const utility::string_t& value)
 {
     m_Page_fetched_at = value;
     m_Page_fetched_atIsSet = true;
@@ -1523,12 +1541,12 @@ void BraveResult::unsetPage_fetched_at()
 {
     m_Page_fetched_atIsSet = false;
 }
-std::shared_ptr<Page_Fetched_Utc> BraveResult::getPageFetchedUtc() const
+double BraveResult::getPageFetchedUtc() const
 {
     return m_Page_fetched_utc;
 }
 
-void BraveResult::setPageFetchedUtc(const std::shared_ptr<Page_Fetched_Utc>& value)
+void BraveResult::setPageFetchedUtc(double value)
 {
     m_Page_fetched_utc = value;
     m_Page_fetched_utcIsSet = true;
@@ -1563,12 +1581,12 @@ void BraveResult::unsetSitelinks()
 {
     m_SitelinksIsSet = false;
 }
-std::shared_ptr<Article> BraveResult::getArticle() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getArticle()
 {
     return m_Article;
 }
 
-void BraveResult::setArticle(const std::shared_ptr<Article>& value)
+void BraveResult::setArticle(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Article = value;
     m_ArticleIsSet = true;
@@ -1583,12 +1601,12 @@ void BraveResult::unsetArticle()
 {
     m_ArticleIsSet = false;
 }
-std::shared_ptr<Book> BraveResult::getBook() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getBook()
 {
     return m_Book;
 }
 
-void BraveResult::setBook(const std::shared_ptr<Book>& value)
+void BraveResult::setBook(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Book = value;
     m_BookIsSet = true;
@@ -1603,12 +1621,12 @@ void BraveResult::unsetBook()
 {
     m_BookIsSet = false;
 }
-std::shared_ptr<Organization> BraveResult::getOrganization() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getOrganization()
 {
     return m_Organization;
 }
 
-void BraveResult::setOrganization(const std::shared_ptr<Organization>& value)
+void BraveResult::setOrganization(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Organization = value;
     m_OrganizationIsSet = true;
@@ -1623,12 +1641,12 @@ void BraveResult::unsetOrganization()
 {
     m_OrganizationIsSet = false;
 }
-std::shared_ptr<Location_1> BraveResult::getLocation() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getLocation()
 {
     return m_Location;
 }
 
-void BraveResult::setLocation(const std::shared_ptr<Location_1>& value)
+void BraveResult::setLocation(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Location = value;
     m_LocationIsSet = true;
@@ -1643,12 +1661,12 @@ void BraveResult::unsetLocation()
 {
     m_LocationIsSet = false;
 }
-std::shared_ptr<Product_1> BraveResult::getProduct() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getProduct()
 {
     return m_Product;
 }
 
-void BraveResult::setProduct(const std::shared_ptr<Product_1>& value)
+void BraveResult::setProduct(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Product = value;
     m_ProductIsSet = true;
@@ -1663,12 +1681,12 @@ void BraveResult::unsetProduct()
 {
     m_ProductIsSet = false;
 }
-std::shared_ptr<Product_Cluster> BraveResult::getProductCluster() const
+std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& BraveResult::getProductCluster()
 {
     return m_Product_cluster;
 }
 
-void BraveResult::setProductCluster(const std::shared_ptr<Product_Cluster>& value)
+void BraveResult::setProductCluster(const std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& value)
 {
     m_Product_cluster = value;
     m_Product_clusterIsSet = true;
@@ -1683,12 +1701,12 @@ void BraveResult::unsetProduct_cluster()
 {
     m_Product_clusterIsSet = false;
 }
-std::shared_ptr<Rating> BraveResult::getRating() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getRating()
 {
     return m_Rating;
 }
 
-void BraveResult::setRating(const std::shared_ptr<Rating>& value)
+void BraveResult::setRating(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Rating = value;
     m_RatingIsSet = true;
@@ -1703,12 +1721,12 @@ void BraveResult::unsetRating()
 {
     m_RatingIsSet = false;
 }
-std::shared_ptr<Recipe> BraveResult::getRecipe() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getRecipe()
 {
     return m_Recipe;
 }
 
-void BraveResult::setRecipe(const std::shared_ptr<Recipe>& value)
+void BraveResult::setRecipe(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Recipe = value;
     m_RecipeIsSet = true;
@@ -1723,12 +1741,12 @@ void BraveResult::unsetRecipe()
 {
     m_RecipeIsSet = false;
 }
-std::shared_ptr<Review_1> BraveResult::getReview() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getReview()
 {
     return m_Review;
 }
 
-void BraveResult::setReview(const std::shared_ptr<Review_1>& value)
+void BraveResult::setReview(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Review = value;
     m_ReviewIsSet = true;
@@ -1743,12 +1761,12 @@ void BraveResult::unsetReview()
 {
     m_ReviewIsSet = false;
 }
-std::shared_ptr<Software> BraveResult::getSoftware() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getSoftware()
 {
     return m_Software;
 }
 
-void BraveResult::setSoftware(const std::shared_ptr<Software>& value)
+void BraveResult::setSoftware(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Software = value;
     m_SoftwareIsSet = true;
@@ -1763,12 +1781,12 @@ void BraveResult::unsetSoftware()
 {
     m_SoftwareIsSet = false;
 }
-std::shared_ptr<Faq> BraveResult::getFaq() const
+std::shared_ptr<AnyType> BraveResult::getFaq() const
 {
     return m_Faq;
 }
 
-void BraveResult::setFaq(const std::shared_ptr<Faq>& value)
+void BraveResult::setFaq(const std::shared_ptr<AnyType>& value)
 {
     m_Faq = value;
     m_FaqIsSet = true;
@@ -1783,12 +1801,12 @@ void BraveResult::unsetFaq()
 {
     m_FaqIsSet = false;
 }
-std::shared_ptr<Qa> BraveResult::getQa() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getQa()
 {
     return m_Qa;
 }
 
-void BraveResult::setQa(const std::shared_ptr<Qa>& value)
+void BraveResult::setQa(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Qa = value;
     m_QaIsSet = true;
@@ -1803,12 +1821,12 @@ void BraveResult::unsetQa()
 {
     m_QaIsSet = false;
 }
-std::shared_ptr<Deep_Results> BraveResult::getDeepResults() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getDeepResults()
 {
     return m_Deep_results;
 }
 
-void BraveResult::setDeepResults(const std::shared_ptr<Deep_Results>& value)
+void BraveResult::setDeepResults(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Deep_results = value;
     m_Deep_resultsIsSet = true;
@@ -1823,12 +1841,12 @@ void BraveResult::unsetDeep_results()
 {
     m_Deep_resultsIsSet = false;
 }
-std::shared_ptr<Cluster> BraveResult::getCluster() const
+std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& BraveResult::getCluster()
 {
     return m_Cluster;
 }
 
-void BraveResult::setCluster(const std::shared_ptr<Cluster>& value)
+void BraveResult::setCluster(const std::vector<std::map<utility::string_t, std::shared_ptr<AnyType>>>& value)
 {
     m_Cluster = value;
     m_ClusterIsSet = true;
@@ -1843,12 +1861,12 @@ void BraveResult::unsetCluster()
 {
     m_ClusterIsSet = false;
 }
-std::shared_ptr<Video> BraveResult::getVideo() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getVideo()
 {
     return m_Video;
 }
 
-void BraveResult::setVideo(const std::shared_ptr<Video>& value)
+void BraveResult::setVideo(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Video = value;
     m_VideoIsSet = true;
@@ -1863,12 +1881,12 @@ void BraveResult::unsetVideo()
 {
     m_VideoIsSet = false;
 }
-std::shared_ptr<Properties> BraveResult::getProperties() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getProperties()
 {
     return m_Properties;
 }
 
-void BraveResult::setProperties(const std::shared_ptr<Properties>& value)
+void BraveResult::setProperties(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Properties = value;
     m_PropertiesIsSet = true;
@@ -1883,12 +1901,12 @@ void BraveResult::unsetProperties()
 {
     m_PropertiesIsSet = false;
 }
-std::shared_ptr<Data> BraveResult::getData() const
+std::map<utility::string_t, std::shared_ptr<AnyType>>& BraveResult::getData()
 {
     return m_Data;
 }
 
-void BraveResult::setData(const std::shared_ptr<Data>& value)
+void BraveResult::setData(const std::map<utility::string_t, std::shared_ptr<AnyType>>& value)
 {
     m_Data = value;
     m_DataIsSet = true;
@@ -1903,12 +1921,12 @@ void BraveResult::unsetData()
 {
     m_DataIsSet = false;
 }
-std::shared_ptr<Family_Friendly> BraveResult::getFamilyFriendly() const
+bool BraveResult::isFamilyFriendly() const
 {
     return m_Family_friendly;
 }
 
-void BraveResult::setFamilyFriendly(const std::shared_ptr<Family_Friendly>& value)
+void BraveResult::setFamilyFriendly(bool value)
 {
     m_Family_friendly = value;
     m_Family_friendlyIsSet = true;
@@ -1923,12 +1941,12 @@ void BraveResult::unsetFamily_friendly()
 {
     m_Family_friendlyIsSet = false;
 }
-std::shared_ptr<Confidence> BraveResult::getConfidence() const
+utility::string_t BraveResult::getConfidence() const
 {
     return m_Confidence;
 }
 
-void BraveResult::setConfidence(const std::shared_ptr<Confidence>& value)
+void BraveResult::setConfidence(const utility::string_t& value)
 {
     m_Confidence = value;
     m_ConfidenceIsSet = true;
@@ -1943,12 +1961,12 @@ void BraveResult::unsetConfidence()
 {
     m_ConfidenceIsSet = false;
 }
-std::shared_ptr<Source> BraveResult::getSource() const
+utility::string_t BraveResult::getSource() const
 {
     return m_Source;
 }
 
-void BraveResult::setSource(const std::shared_ptr<Source>& value)
+void BraveResult::setSource(const utility::string_t& value)
 {
     m_Source = value;
     m_SourceIsSet = true;

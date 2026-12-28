@@ -28,7 +28,7 @@ CategoryInfo::CategoryInfo()
     m_NameIsSet = false;
     m_Parent_id = utility::conversions::to_string_t("");
     m_Parent_idIsSet = false;
-    m_Business_count = 0;
+    m_Business_count = 0L;
     m_Business_countIsSet = false;
     m_SubcategoriesIsSet = false;
 }
@@ -110,7 +110,7 @@ bool CategoryInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("business_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBusinessCount;
+            int64_t refVal_setBusinessCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBusinessCount);
             setBusinessCount(refVal_setBusinessCount);
         }
@@ -186,7 +186,7 @@ bool CategoryInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("business_count"))))
     {
-        int32_t refVal_setBusinessCount;
+        int64_t refVal_setBusinessCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("business_count"))), refVal_setBusinessCount );
         setBusinessCount(refVal_setBusinessCount);
     }
@@ -259,12 +259,12 @@ void CategoryInfo::unsetParent_id()
 {
     m_Parent_idIsSet = false;
 }
-int32_t CategoryInfo::getBusinessCount() const
+int64_t CategoryInfo::getBusinessCount() const
 {
     return m_Business_count;
 }
 
-void CategoryInfo::setBusinessCount(int32_t value)
+void CategoryInfo::setBusinessCount(int64_t value)
 {
     m_Business_count = value;
     m_Business_countIsSet = true;

@@ -68,28 +68,28 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCount() const;
+    int64_t getCount() const;
     bool countIsSet() const;
     void unsetCount();
 
-    void setCount(int32_t value);
+    void setCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLevel() const;
+    int64_t getLevel() const;
     bool levelIsSet() const;
     void unsetLevel();
 
-    void setLevel(int32_t value);
+    void setLevel(int64_t value);
 
 
 protected:
     utility::datetime m_date;
     bool m_dateIsSet;
-    int32_t m_Count;
+    int64_t m_Count;
     bool m_CountIsSet;
-    int32_t m_Level;
+    int64_t m_Level;
     bool m_LevelIsSet;
 };
 

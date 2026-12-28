@@ -35,7 +35,7 @@ BestBuyApi::~BestBuyApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyBrowseACategory(utility::string_t categoryId, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyBrowseACategory(utility::string_t categoryId, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -200,7 +200,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyBrowseACategory(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetCategories(boost::optional<utility::string_t> query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetCategories(boost::optional<utility::string_t> query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -362,7 +362,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetCategories(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetLaptopAndComputerDeals(boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetLaptopAndComputerDeals(boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -524,7 +524,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetLaptopAndComputerDeal
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductAvailability(utility::string_t sku, utility::string_t zipCode, boost::optional<utility::string_t> storeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductAvailability(utility::string_t sku, utility::string_t zipCode, boost::optional<utility::string_t> storeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -690,7 +690,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductAvailability(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductDetail(utility::string_t sku, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductDetail(utility::string_t sku, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -849,7 +849,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductDetail(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductQuestions(utility::string_t sku, boost::optional<int32_t> page, boost::optional<int32_t> pageSize, boost::optional<utility::string_t> query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductQuestions(utility::string_t sku, boost::optional<int64_t> page, boost::optional<int64_t> pageSize, boost::optional<utility::string_t> query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1020,7 +1020,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductQuestions(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductReviews(utility::string_t sku, boost::optional<int32_t> page, boost::optional<int32_t> pageSize, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductReviews(utility::string_t sku, boost::optional<int64_t> page, boost::optional<int64_t> pageSize, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1191,7 +1191,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetProductReviews(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1352,7 +1352,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyGetSearchSuggestions(uti
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyListSupportedMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1510,7 +1510,7 @@ pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuyListSupportedMarkets(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuySearchProducts(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BestBuyApi::bestbuySearchProducts(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

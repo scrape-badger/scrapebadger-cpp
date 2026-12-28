@@ -27,7 +27,7 @@ BraveAutocompleteResponse::BraveAutocompleteResponse()
     m_Country = utility::conversions::to_string_t("");
     m_CountryIsSet = false;
     m_SuggestionsIsSet = false;
-    m_Result_count = 0;
+    m_Result_count = 0L;
     m_Result_countIsSet = false;
     m_Source_url = utility::conversions::to_string_t("");
     m_Source_urlIsSet = false;
@@ -122,7 +122,7 @@ bool BraveAutocompleteResponse::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("result_count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setResultCount;
+            int64_t refVal_setResultCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setResultCount);
             setResultCount(refVal_setResultCount);
         }
@@ -226,7 +226,7 @@ bool BraveAutocompleteResponse::fromMultiPart(std::shared_ptr<MultipartFormData>
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("result_count"))))
     {
-        int32_t refVal_setResultCount;
+        int64_t refVal_setResultCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("result_count"))), refVal_setResultCount );
         setResultCount(refVal_setResultCount);
     }
@@ -311,12 +311,12 @@ void BraveAutocompleteResponse::unsetSuggestions()
 {
     m_SuggestionsIsSet = false;
 }
-int32_t BraveAutocompleteResponse::getResultCount() const
+int64_t BraveAutocompleteResponse::getResultCount() const
 {
     return m_Result_count;
 }
 
-void BraveAutocompleteResponse::setResultCount(int32_t value)
+void BraveAutocompleteResponse::setResultCount(int64_t value)
 {
     m_Result_count = value;
     m_Result_countIsSet = true;

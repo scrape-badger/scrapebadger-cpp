@@ -77,20 +77,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNegativeReviewsCount() const;
+    int64_t getNegativeReviewsCount() const;
     bool negativeReviewsCountIsSet() const;
     void unsetNegative_reviews_count();
 
-    void setNegativeReviewsCount(int32_t value);
+    void setNegativeReviewsCount(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNegativeReviewsWithRepliesCount() const;
+    int64_t getNegativeReviewsWithRepliesCount() const;
     bool negativeReviewsWithRepliesCountIsSet() const;
     void unsetNegative_reviews_with_replies_count();
 
-    void setNegativeReviewsWithRepliesCount(int32_t value);
+    void setNegativeReviewsWithRepliesCount(int64_t value);
 
     /// <summary>
     /// 
@@ -107,9 +107,9 @@ protected:
     bool m_Reply_percentageIsSet;
     double m_Average_days_to_reply;
     bool m_Average_days_to_replyIsSet;
-    int32_t m_Negative_reviews_count;
+    int64_t m_Negative_reviews_count;
     bool m_Negative_reviews_countIsSet;
-    int32_t m_Negative_reviews_with_replies_count;
+    int64_t m_Negative_reviews_with_replies_count;
     bool m_Negative_reviews_with_replies_countIsSet;
     utility::string_t m_Last_reply_to_negative_review_at;
     bool m_Last_reply_to_negative_review_atIsSet;

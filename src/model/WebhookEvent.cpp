@@ -28,21 +28,21 @@ WebhookEvent::WebhookEvent()
     m_Request_idIsSet = false;
     m_Batch_id = utility::conversions::to_string_t("");
     m_Batch_idIsSet = false;
-    m_Status = 0;
+    m_Status = 0L;
     m_StatusIsSet = false;
     m_HeadersIsSet = false;
     m_Result_url = utility::conversions::to_string_t("");
     m_Result_urlIsSet = false;
-    m_Result_expires_at = 0;
+    m_Result_expires_at = 0L;
     m_Result_expires_atIsSet = false;
-    m_Body_size = 0;
+    m_Body_size = 0L;
     m_Body_sizeIsSet = false;
     m_BodyIsSet = false;
     m_Body_omitted = false;
     m_Body_omittedIsSet = false;
-    m_Attempt = 0;
+    m_Attempt = 0L;
     m_AttemptIsSet = false;
-    m_Sent_at = 0;
+    m_Sent_at = 0L;
     m_Sent_atIsSet = false;
 }
 
@@ -151,7 +151,7 @@ bool WebhookEvent::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("status")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setStatus;
+            int64_t refVal_setStatus;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStatus);
             setStatus(refVal_setStatus);
         }
@@ -181,7 +181,7 @@ bool WebhookEvent::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("result_expires_at")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setResultExpiresAt;
+            int64_t refVal_setResultExpiresAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setResultExpiresAt);
             setResultExpiresAt(refVal_setResultExpiresAt);
         }
@@ -191,7 +191,7 @@ bool WebhookEvent::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("body_size")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setBodySize;
+            int64_t refVal_setBodySize;
             ok &= ModelBase::fromJson(fieldValue, refVal_setBodySize);
             setBodySize(refVal_setBodySize);
         }
@@ -221,7 +221,7 @@ bool WebhookEvent::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("attempt")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setAttempt;
+            int64_t refVal_setAttempt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setAttempt);
             setAttempt(refVal_setAttempt);
         }
@@ -231,7 +231,7 @@ bool WebhookEvent::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("sent_at")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSentAt;
+            int64_t refVal_setSentAt;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSentAt);
             setSentAt(refVal_setSentAt);
         }
@@ -325,7 +325,7 @@ bool WebhookEvent::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("status"))))
     {
-        int32_t refVal_setStatus;
+        int64_t refVal_setStatus;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("status"))), refVal_setStatus );
         setStatus(refVal_setStatus);
     }
@@ -343,13 +343,13 @@ bool WebhookEvent::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("result_expires_at"))))
     {
-        int32_t refVal_setResultExpiresAt;
+        int64_t refVal_setResultExpiresAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("result_expires_at"))), refVal_setResultExpiresAt );
         setResultExpiresAt(refVal_setResultExpiresAt);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("body_size"))))
     {
-        int32_t refVal_setBodySize;
+        int64_t refVal_setBodySize;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("body_size"))), refVal_setBodySize );
         setBodySize(refVal_setBodySize);
     }
@@ -367,13 +367,13 @@ bool WebhookEvent::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("attempt"))))
     {
-        int32_t refVal_setAttempt;
+        int64_t refVal_setAttempt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("attempt"))), refVal_setAttempt );
         setAttempt(refVal_setAttempt);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("sent_at"))))
     {
-        int32_t refVal_setSentAt;
+        int64_t refVal_setSentAt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("sent_at"))), refVal_setSentAt );
         setSentAt(refVal_setSentAt);
     }
@@ -440,12 +440,12 @@ void WebhookEvent::unsetBatch_id()
 {
     m_Batch_idIsSet = false;
 }
-int32_t WebhookEvent::getStatus() const
+int64_t WebhookEvent::getStatus() const
 {
     return m_Status;
 }
 
-void WebhookEvent::setStatus(int32_t value)
+void WebhookEvent::setStatus(int64_t value)
 {
     m_Status = value;
     m_StatusIsSet = true;
@@ -500,12 +500,12 @@ void WebhookEvent::unsetResult_url()
 {
     m_Result_urlIsSet = false;
 }
-int32_t WebhookEvent::getResultExpiresAt() const
+int64_t WebhookEvent::getResultExpiresAt() const
 {
     return m_Result_expires_at;
 }
 
-void WebhookEvent::setResultExpiresAt(int32_t value)
+void WebhookEvent::setResultExpiresAt(int64_t value)
 {
     m_Result_expires_at = value;
     m_Result_expires_atIsSet = true;
@@ -520,12 +520,12 @@ void WebhookEvent::unsetResult_expires_at()
 {
     m_Result_expires_atIsSet = false;
 }
-int32_t WebhookEvent::getBodySize() const
+int64_t WebhookEvent::getBodySize() const
 {
     return m_Body_size;
 }
 
-void WebhookEvent::setBodySize(int32_t value)
+void WebhookEvent::setBodySize(int64_t value)
 {
     m_Body_size = value;
     m_Body_sizeIsSet = true;
@@ -580,12 +580,12 @@ void WebhookEvent::unsetBody_omitted()
 {
     m_Body_omittedIsSet = false;
 }
-int32_t WebhookEvent::getAttempt() const
+int64_t WebhookEvent::getAttempt() const
 {
     return m_Attempt;
 }
 
-void WebhookEvent::setAttempt(int32_t value)
+void WebhookEvent::setAttempt(int64_t value)
 {
     m_Attempt = value;
     m_AttemptIsSet = true;
@@ -600,12 +600,12 @@ void WebhookEvent::unsetAttempt()
 {
     m_AttemptIsSet = false;
 }
-int32_t WebhookEvent::getSentAt() const
+int64_t WebhookEvent::getSentAt() const
 {
     return m_Sent_at;
 }
 
-void WebhookEvent::setSentAt(int32_t value)
+void WebhookEvent::setSentAt(int64_t value)
 {
     m_Sent_at = value;
     m_Sent_atIsSet = true;

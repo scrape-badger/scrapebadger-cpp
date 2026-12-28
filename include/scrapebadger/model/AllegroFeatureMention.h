@@ -66,28 +66,28 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getStart() const;
+    int64_t getStart() const;
     bool startIsSet() const;
     void unsetStart();
 
-    void setStart(int32_t value);
+    void setStart(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getEnd() const;
+    int64_t getEnd() const;
     bool endIsSet() const;
     void unsetEnd();
 
-    void setEnd(int32_t value);
+    void setEnd(int64_t value);
 
 
 protected:
     utility::string_t m_Source;
     bool m_SourceIsSet;
-    int32_t m_Start;
+    int64_t m_Start;
     bool m_StartIsSet;
-    int32_t m_End;
+    int64_t m_End;
     bool m_EndIsSet;
 };
 

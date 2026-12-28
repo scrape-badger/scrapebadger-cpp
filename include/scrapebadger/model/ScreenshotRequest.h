@@ -21,9 +21,7 @@
 
 #include "scrapebadger/ModelBase.h"
 
-#include "scrapebadger/AnyType.h"
 #include <cpprest/details/basic_types.h>
-#include <map>
 
 namespace org {
 namespace openapitools {
@@ -66,7 +64,7 @@ public:
     void setUrl(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// CSS selector to wait for before capturing (browser render).
     /// </summary>
     utility::string_t getWaitFor() const;
     bool waitForIsSet() const;
@@ -75,7 +73,7 @@ public:
     void setWaitFor(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Proxy exit country (ISO code).
     /// </summary>
     utility::string_t getCountry() const;
     bool countryIsSet() const;
@@ -102,22 +100,22 @@ public:
     void setFullPage(bool value);
 
     /// <summary>
-    /// 
+    /// Viewport width in pixels.
     /// </summary>
-    int32_t getWidth() const;
+    int64_t getWidth() const;
     bool widthIsSet() const;
     void unsetWidth();
 
-    void setWidth(int32_t value);
+    void setWidth(int64_t value);
 
     /// <summary>
-    /// 
+    /// Viewport height in pixels.
     /// </summary>
-    int32_t getHeight() const;
+    int64_t getHeight() const;
     bool heightIsSet() const;
     void unsetHeight();
 
-    void setHeight(int32_t value);
+    void setHeight(int64_t value);
 
 
 protected:
@@ -131,9 +129,9 @@ protected:
     bool m_Proxy_tierIsSet;
     bool m_Full_page;
     bool m_Full_pageIsSet;
-    int32_t m_Width;
+    int64_t m_Width;
     bool m_WidthIsSet;
-    int32_t m_Height;
+    int64_t m_Height;
     bool m_HeightIsSet;
 };
 

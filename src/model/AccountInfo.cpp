@@ -22,15 +22,15 @@ namespace model {
 
 AccountInfo::AccountInfo()
 {
-    m_Credits_balance = 0;
+    m_Credits_balance = 0L;
     m_Credits_balanceIsSet = false;
-    m_Subscription_credits_balance = 0;
+    m_Subscription_credits_balance = 0L;
     m_Subscription_credits_balanceIsSet = false;
-    m_Total_credits_balance = 0;
+    m_Total_credits_balance = 0L;
     m_Total_credits_balanceIsSet = false;
-    m_Max_concurrency = 0;
+    m_Max_concurrency = 0L;
     m_Max_concurrencyIsSet = false;
-    m_Concurrent_requests = 0;
+    m_Concurrent_requests = 0L;
     m_Concurrent_requestsIsSet = false;
     m_SubscriptionIsSet = false;
     m_Agent_trialIsSet = false;
@@ -91,7 +91,7 @@ bool AccountInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("credits_balance")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCreditsBalance;
+            int64_t refVal_setCreditsBalance;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCreditsBalance);
             setCreditsBalance(refVal_setCreditsBalance);
         }
@@ -101,7 +101,7 @@ bool AccountInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("subscription_credits_balance")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setSubscriptionCreditsBalance;
+            int64_t refVal_setSubscriptionCreditsBalance;
             ok &= ModelBase::fromJson(fieldValue, refVal_setSubscriptionCreditsBalance);
             setSubscriptionCreditsBalance(refVal_setSubscriptionCreditsBalance);
         }
@@ -111,7 +111,7 @@ bool AccountInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("total_credits_balance")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setTotalCreditsBalance;
+            int64_t refVal_setTotalCreditsBalance;
             ok &= ModelBase::fromJson(fieldValue, refVal_setTotalCreditsBalance);
             setTotalCreditsBalance(refVal_setTotalCreditsBalance);
         }
@@ -121,7 +121,7 @@ bool AccountInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("max_concurrency")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setMaxConcurrency;
+            int64_t refVal_setMaxConcurrency;
             ok &= ModelBase::fromJson(fieldValue, refVal_setMaxConcurrency);
             setMaxConcurrency(refVal_setMaxConcurrency);
         }
@@ -131,7 +131,7 @@ bool AccountInfo::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("concurrent_requests")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setConcurrentRequests;
+            int64_t refVal_setConcurrentRequests;
             ok &= ModelBase::fromJson(fieldValue, refVal_setConcurrentRequests);
             setConcurrentRequests(refVal_setConcurrentRequests);
         }
@@ -207,31 +207,31 @@ bool AccountInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("credits_balance"))))
     {
-        int32_t refVal_setCreditsBalance;
+        int64_t refVal_setCreditsBalance;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("credits_balance"))), refVal_setCreditsBalance );
         setCreditsBalance(refVal_setCreditsBalance);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("subscription_credits_balance"))))
     {
-        int32_t refVal_setSubscriptionCreditsBalance;
+        int64_t refVal_setSubscriptionCreditsBalance;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("subscription_credits_balance"))), refVal_setSubscriptionCreditsBalance );
         setSubscriptionCreditsBalance(refVal_setSubscriptionCreditsBalance);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("total_credits_balance"))))
     {
-        int32_t refVal_setTotalCreditsBalance;
+        int64_t refVal_setTotalCreditsBalance;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("total_credits_balance"))), refVal_setTotalCreditsBalance );
         setTotalCreditsBalance(refVal_setTotalCreditsBalance);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("max_concurrency"))))
     {
-        int32_t refVal_setMaxConcurrency;
+        int64_t refVal_setMaxConcurrency;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("max_concurrency"))), refVal_setMaxConcurrency );
         setMaxConcurrency(refVal_setMaxConcurrency);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("concurrent_requests"))))
     {
-        int32_t refVal_setConcurrentRequests;
+        int64_t refVal_setConcurrentRequests;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("concurrent_requests"))), refVal_setConcurrentRequests );
         setConcurrentRequests(refVal_setConcurrentRequests);
     }
@@ -250,12 +250,12 @@ bool AccountInfo::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, co
     return ok;
 }
 
-int32_t AccountInfo::getCreditsBalance() const
+int64_t AccountInfo::getCreditsBalance() const
 {
     return m_Credits_balance;
 }
 
-void AccountInfo::setCreditsBalance(int32_t value)
+void AccountInfo::setCreditsBalance(int64_t value)
 {
     m_Credits_balance = value;
     m_Credits_balanceIsSet = true;
@@ -270,12 +270,12 @@ void AccountInfo::unsetCredits_balance()
 {
     m_Credits_balanceIsSet = false;
 }
-int32_t AccountInfo::getSubscriptionCreditsBalance() const
+int64_t AccountInfo::getSubscriptionCreditsBalance() const
 {
     return m_Subscription_credits_balance;
 }
 
-void AccountInfo::setSubscriptionCreditsBalance(int32_t value)
+void AccountInfo::setSubscriptionCreditsBalance(int64_t value)
 {
     m_Subscription_credits_balance = value;
     m_Subscription_credits_balanceIsSet = true;
@@ -290,12 +290,12 @@ void AccountInfo::unsetSubscription_credits_balance()
 {
     m_Subscription_credits_balanceIsSet = false;
 }
-int32_t AccountInfo::getTotalCreditsBalance() const
+int64_t AccountInfo::getTotalCreditsBalance() const
 {
     return m_Total_credits_balance;
 }
 
-void AccountInfo::setTotalCreditsBalance(int32_t value)
+void AccountInfo::setTotalCreditsBalance(int64_t value)
 {
     m_Total_credits_balance = value;
     m_Total_credits_balanceIsSet = true;
@@ -310,12 +310,12 @@ void AccountInfo::unsetTotal_credits_balance()
 {
     m_Total_credits_balanceIsSet = false;
 }
-int32_t AccountInfo::getMaxConcurrency() const
+int64_t AccountInfo::getMaxConcurrency() const
 {
     return m_Max_concurrency;
 }
 
-void AccountInfo::setMaxConcurrency(int32_t value)
+void AccountInfo::setMaxConcurrency(int64_t value)
 {
     m_Max_concurrency = value;
     m_Max_concurrencyIsSet = true;
@@ -330,12 +330,12 @@ void AccountInfo::unsetMax_concurrency()
 {
     m_Max_concurrencyIsSet = false;
 }
-int32_t AccountInfo::getConcurrentRequests() const
+int64_t AccountInfo::getConcurrentRequests() const
 {
     return m_Concurrent_requests;
 }
 
-void AccountInfo::setConcurrentRequests(int32_t value)
+void AccountInfo::setConcurrentRequests(int64_t value)
 {
     m_Concurrent_requests = value;
     m_Concurrent_requestsIsSet = true;

@@ -107,7 +107,7 @@ bool AppliedFilters::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("stars")));
         if(!fieldValue.is_null())
         {
-            std::vector<int32_t> refVal_setStars;
+            std::vector<int64_t> refVal_setStars;
             ok &= ModelBase::fromJson(fieldValue, refVal_setStars);
             setStars(refVal_setStars);
         }
@@ -233,7 +233,7 @@ bool AppliedFilters::fromMultiPart(std::shared_ptr<MultipartFormData> multipart,
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("stars"))))
     {
-        std::vector<int32_t> refVal_setStars;
+        std::vector<int64_t> refVal_setStars;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("stars"))), refVal_setStars );
         setStars(refVal_setStars);
     }
@@ -296,12 +296,12 @@ void AppliedFilters::unsetLanguages()
 {
     m_LanguagesIsSet = false;
 }
-std::vector<int32_t>& AppliedFilters::getStars()
+std::vector<int64_t>& AppliedFilters::getStars()
 {
     return m_Stars;
 }
 
-void AppliedFilters::setStars(std::vector<int32_t> value)
+void AppliedFilters::setStars(std::vector<int64_t> value)
 {
     m_Stars = value;
     m_StarsIsSet = true;

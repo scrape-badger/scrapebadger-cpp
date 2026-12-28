@@ -57,7 +57,7 @@ public:
     /// GoogleResolveRow members
 
     /// <summary>
-    /// 
+    /// On a resolved row: the result&#39;s own URL. On any other row: the &#x60;link&#x60; that was sent, if any.
     /// </summary>
     utility::string_t getLink() const;
     bool linkIsSet() const;
@@ -66,7 +66,7 @@ public:
     void setLink(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Absent on a resolved row. On a row that is not ready: the token to send next time. It can differ from the one sent, so keep the latest. On a failed row: the token that was sent.
     /// </summary>
     utility::string_t getLinkToken() const;
     bool linkTokenIsSet() const;
@@ -75,16 +75,16 @@ public:
     void setLinkToken(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Set on a row that is not ready: how many seconds to wait before sending its &#x60;link_token&#x60; again. At least 1.
     /// </summary>
-    int32_t getRetryAfterSeconds() const;
+    int64_t getRetryAfterSeconds() const;
     bool retryAfterSecondsIsSet() const;
     void unsetRetry_after_seconds();
 
-    void setRetryAfterSeconds(int32_t value);
+    void setRetryAfterSeconds(int64_t value);
 
     /// <summary>
-    /// 
+    /// Set on a failed row: why the link will not resolve. Do not send this &#x60;link_token&#x60; again.
     /// </summary>
     utility::string_t getError() const;
     bool errorIsSet() const;
@@ -98,7 +98,7 @@ protected:
     bool m_LinkIsSet;
     utility::string_t m_Link_token;
     bool m_Link_tokenIsSet;
-    int32_t m_Retry_after_seconds;
+    int64_t m_Retry_after_seconds;
     bool m_Retry_after_secondsIsSet;
     utility::string_t m_Error;
     bool m_ErrorIsSet;

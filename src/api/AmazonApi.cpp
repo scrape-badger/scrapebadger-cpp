@@ -295,7 +295,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonAmazonScraperHealthCheckHe
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonBestsellersByCategory(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> category, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonBestsellersByCategory(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> category, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -465,7 +465,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonBestsellersByCategory(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonBrowseNodeCategoryListing(utility::string_t node, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonBrowseNodeCategoryListing(utility::string_t node, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -638,7 +638,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonBrowseNodeCategoryListing(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetAllSellerOffersBuybox(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> zip, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetAllSellerOffersBuybox(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> zip, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -809,7 +809,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetAllSellerOffersBuybox(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductDetail(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> zip, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductDetail(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> zip, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -980,7 +980,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductReviews(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> star, boost::optional<bool> verifiedOnly, boost::optional<bool> mediaOnly, boost::optional<utility::string_t> mode, boost::optional<int32_t> maxPages, boost::optional<bool> perStar, boost::optional<int32_t> limit, boost::optional<utility::string_t> wootOffer, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductReviews(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> star, boost::optional<bool> verifiedOnly, boost::optional<bool> mediaOnly, boost::optional<utility::string_t> mode, boost::optional<int64_t> maxPages, boost::optional<bool> perStar, boost::optional<int64_t> limit, boost::optional<utility::string_t> wootOffer, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1183,7 +1183,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductReviews(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerFeedback(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerFeedback(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1350,7 +1350,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerFeedback(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerProfile(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerProfile(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1513,7 +1513,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerProfile(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerStorefrontProducts(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerStorefrontProducts(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1680,7 +1680,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerStorefrontProduct
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonKeywordSuggestions(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonKeywordSuggestions(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1845,7 +1845,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonKeywordSuggestions(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonListCategoryAliases(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonListCategoryAliases(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2007,7 +2007,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonListCategoryAliases(boost:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonListMarketplaces(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonListMarketplaces(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2165,7 +2165,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonListMarketplaces(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonNewReleasesByCategory(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> category, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonNewReleasesByCategory(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> category, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2335,7 +2335,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonNewReleasesByCategory(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonSearchAmazonProducts(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<int32_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> category, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> zip, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonSearchAmazonProducts(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> category, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> zip, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2528,7 +2528,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonSearchAmazonProducts(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonTodaySDeals(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> category, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonTodaySDeals(boost::optional<utility::string_t> domain, boost::optional<utility::string_t> category, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

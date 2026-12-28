@@ -22,7 +22,7 @@ namespace model {
 
 StockProduct::StockProduct()
 {
-    m_ProductId = 0;
+    m_ProductId = 0L;
     m_ProductIdIsSet = false;
     m_ProductPriceIsSet = false;
     m_IsInStock = false;
@@ -73,7 +73,7 @@ bool StockProduct::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("productId")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setProductId;
+            int64_t refVal_setProductId;
             ok &= ModelBase::fromJson(fieldValue, refVal_setProductId);
             setProductId(refVal_setProductId);
         }
@@ -147,7 +147,7 @@ bool StockProduct::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
 
     if(multipart->hasContent(utility::conversions::to_string_t(U("productId"))))
     {
-        int32_t refVal_setProductId;
+        int64_t refVal_setProductId;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("productId"))), refVal_setProductId );
         setProductId(refVal_setProductId);
     }
@@ -172,12 +172,12 @@ bool StockProduct::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, c
     return ok;
 }
 
-int32_t StockProduct::getProductId() const
+int64_t StockProduct::getProductId() const
 {
     return m_ProductId;
 }
 
-void StockProduct::setProductId(int32_t value)
+void StockProduct::setProductId(int64_t value)
 {
     m_ProductId = value;
     m_ProductIdIsSet = true;

@@ -35,7 +35,7 @@ RedditApi::~RedditApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetCrossPosts(utility::string_t postId, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetCrossPosts(utility::string_t postId, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -202,7 +202,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetCrossPosts(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostComments(utility::string_t postId, boost::optional<utility::string_t> sort, boost::optional<int32_t> limit, boost::optional<int32_t> depth, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostComments(utility::string_t postId, boost::optional<utility::string_t> sort, boost::optional<int64_t> limit, boost::optional<int64_t> depth, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -373,7 +373,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostComments(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostDetail(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostDetail(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -532,7 +532,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostDetail(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostsByDomain(utility::string_t domain, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostsByDomain(utility::string_t domain, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -707,7 +707,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetPostsByDomain(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditInfo(utility::string_t subreddit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditInfo(utility::string_t subreddit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -866,7 +866,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditInfo(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditPosts(utility::string_t subreddit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditPosts(utility::string_t subreddit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1041,7 +1041,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditPosts(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditRules(utility::string_t subreddit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditRules(utility::string_t subreddit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1200,7 +1200,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetSubredditRules(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetTrendingPosts(boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetTrendingPosts(boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1374,7 +1374,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetTrendingPosts(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserProfile(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserProfile(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1533,7 +1533,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserProfile(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSComments(utility::string_t username, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSComments(utility::string_t username, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1708,7 +1708,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSComments(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSModeratedSubreddits(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSModeratedSubreddits(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1867,7 +1867,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSModeratedSubreddit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSPosts(utility::string_t username, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSPosts(utility::string_t username, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2042,7 +2042,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSPosts(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSTrophies(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSTrophies(utility::string_t username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2201,7 +2201,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetUserSTrophies(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetWikiPageContent(utility::string_t subreddit, utility::string_t page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetWikiPageContent(utility::string_t subreddit, utility::string_t page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2361,7 +2361,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditGetWikiPageContent(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditListWikiPages(utility::string_t subreddit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditListWikiPages(utility::string_t subreddit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2520,7 +2520,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditListWikiPages(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditNewSubreddits(boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditNewSubreddits(boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2686,7 +2686,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditNewSubreddits(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditPopularSubreddits(boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditPopularSubreddits(boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3112,7 +3112,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditRedditScraperHealthCheckHe
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchRedditPosts(utility::string_t q, boost::optional<utility::string_t> subreddit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchRedditPosts(utility::string_t q, boost::optional<utility::string_t> subreddit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> t, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3293,7 +3293,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchRedditPosts(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchSubreddits(utility::string_t q, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchSubreddits(utility::string_t q, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3462,7 +3462,7 @@ pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchSubreddits(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchUsers(utility::string_t q, boost::optional<int32_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> RedditApi::redditSearchUsers(utility::string_t q, boost::optional<int64_t> limit, boost::optional<utility::string_t> after, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

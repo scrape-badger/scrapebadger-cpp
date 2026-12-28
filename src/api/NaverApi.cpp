@@ -35,7 +35,7 @@ NaverApi::~NaverApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverCafeSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverCafeSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -200,7 +200,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverCafeSearch(utility::string_t
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverClipSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverClipSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -365,7 +365,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverClipSearch(utility::string_t
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetGroupReviewSummary(utility::string_t groupProductNo, utility::string_t leafCategoryId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetGroupReviewSummary(utility::string_t groupProductNo, utility::string_t leafCategoryId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -527,7 +527,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetGroupReviewSummary(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveBroadcast(utility::string_t broadcastId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveBroadcast(utility::string_t broadcastId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -686,7 +686,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveBroadcast(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveBroadcastCounts(utility::string_t broadcastId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveBroadcastCounts(utility::string_t broadcastId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -845,7 +845,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveBroadcastCounts(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveChannel(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveChannel(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1004,7 +1004,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveChannel(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveShortclip(utility::string_t shortclipId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveShortclip(utility::string_t shortclipId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1163,7 +1163,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetLiveShortclip(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetPlacePhotos(utility::string_t placeId, boost::optional<utility::string_t> mediaSource, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetPlacePhotos(utility::string_t placeId, boost::optional<utility::string_t> mediaSource, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1330,7 +1330,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetPlacePhotos(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductDetail(utility::string_t productNo, boost::optional<utility::string_t> host, boost::optional<utility::string_t> storeUrl, boost::optional<utility::string_t> channelUid, boost::optional<utility::string_t> broadcastId, boost::optional<utility::string_t> liveChannelId, boost::optional<utility::string_t> query, boost::optional<bool> includeDetail, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductDetail(utility::string_t productNo, boost::optional<utility::string_t> host, boost::optional<utility::string_t> storeUrl, boost::optional<utility::string_t> channelUid, boost::optional<utility::string_t> broadcastId, boost::optional<utility::string_t> liveChannelId, boost::optional<utility::string_t> query, boost::optional<bool> includeDetail, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1517,7 +1517,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductDetail(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductGroup(utility::string_t originProductNo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductGroup(utility::string_t originProductNo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1676,7 +1676,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductGroup(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductReviewSummary(utility::string_t originProductNo, boost::optional<utility::string_t> leafCategoryId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductReviewSummary(utility::string_t originProductNo, boost::optional<utility::string_t> leafCategoryId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1839,7 +1839,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetProductReviewSummary(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewDetail(utility::string_t reviewId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewDetail(utility::string_t reviewId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1998,7 +1998,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewDetail(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewPageData(utility::string_t reviewId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewPageData(utility::string_t reviewId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2157,7 +2157,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewPageData(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewVideoKey(utility::string_t attachVid, utility::string_t stamp, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewVideoKey(utility::string_t attachVid, utility::string_t stamp, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2321,7 +2321,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetReviewVideoKey(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreBestsellers(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> period, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreBestsellers(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> period, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2488,7 +2488,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreBestsellers(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreCategories(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreCategories(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2651,7 +2651,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreCategories(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreProducts(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> categoryId, boost::optional<int32_t> page, boost::optional<int32_t> size, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> channelUid, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreProducts(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> categoryId, boost::optional<int64_t> page, boost::optional<int64_t> size, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> channelUid, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2834,7 +2834,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreProducts(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreProfile(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreProfile(utility::string_t storeUrl, boost::optional<utility::string_t> host, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2997,7 +2997,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverGetStoreProfile(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverImageSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverImageSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3162,7 +3162,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverImageSearch(utility::string_
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverKnowledgeInSearch(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverKnowledgeInSearch(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3323,7 +3323,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverKnowledgeInSearch(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveBroadcastProductCategories(utility::string_t broadcastId, boost::optional<utility::string_t> attachmentType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveBroadcastProductCategories(utility::string_t broadcastId, boost::optional<utility::string_t> attachmentType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3486,7 +3486,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveBroadcastProductCate
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveBroadcastProducts(utility::string_t broadcastId, boost::optional<int32_t> page, boost::optional<int32_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveBroadcastProducts(utility::string_t broadcastId, boost::optional<int64_t> page, boost::optional<int64_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3653,7 +3653,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveBroadcastProducts(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelBroadcasts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelBroadcasts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3812,7 +3812,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelBroadcasts(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelProducts(utility::string_t channelId, boost::optional<utility::string_t> next, boost::optional<int32_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelProducts(utility::string_t channelId, boost::optional<utility::string_t> next, boost::optional<int64_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3979,7 +3979,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelProducts(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelShortclips(utility::string_t channelId, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> next, boost::optional<int32_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelShortclips(utility::string_t channelId, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> next, boost::optional<int64_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4150,7 +4150,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveChannelShortclips(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveReplayProducts(utility::string_t broadcastId, boost::optional<bool> includeBefore, boost::optional<utility::string_t> next, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveReplayProducts(utility::string_t broadcastId, boost::optional<bool> includeBefore, boost::optional<utility::string_t> next, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4317,7 +4317,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveReplayProducts(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveShortclipProducts(utility::string_t shortclipId, boost::optional<utility::string_t> attachmentType, boost::optional<int32_t> page, boost::optional<int32_t> size, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveShortclipProducts(utility::string_t shortclipId, boost::optional<utility::string_t> attachmentType, boost::optional<int64_t> page, boost::optional<int64_t> size, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4492,7 +4492,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListLiveShortclipProducts(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListProductQA(utility::string_t originProductNo, utility::string_t storeUrl, utility::string_t productNo, boost::optional<utility::string_t> host, boost::optional<utility::string_t> channelUid, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListProductQA(utility::string_t originProductNo, utility::string_t storeUrl, utility::string_t productNo, boost::optional<utility::string_t> host, boost::optional<utility::string_t> channelUid, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4669,7 +4669,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListProductQA(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListProductReviews(utility::string_t originProductNo, utility::string_t storeUrl, utility::string_t productNo, boost::optional<utility::string_t> host, boost::optional<utility::string_t> channelUid, boost::optional<int32_t> checkoutMerchantNo, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListProductReviews(utility::string_t originProductNo, utility::string_t storeUrl, utility::string_t productNo, boost::optional<utility::string_t> host, boost::optional<utility::string_t> channelUid, boost::optional<int64_t> checkoutMerchantNo, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4854,7 +4854,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverListProductReviews(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverBlogSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverBlogSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5019,7 +5019,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverBlogSearch(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverDatalabShoppingKeywordInsight(utility::string_t categoryId, utility::string_t startDate, utility::string_t endDate, boost::optional<utility::string_t> timeUnit, boost::optional<int32_t> count, boost::optional<utility::string_t> age, boost::optional<utility::string_t> gender, boost::optional<utility::string_t> device, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverDatalabShoppingKeywordInsight(utility::string_t categoryId, utility::string_t startDate, utility::string_t endDate, boost::optional<utility::string_t> timeUnit, boost::optional<int64_t> count, boost::optional<utility::string_t> age, boost::optional<utility::string_t> gender, boost::optional<utility::string_t> device, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5206,7 +5206,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverDatalabShoppingKeywordI
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverNewsSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverNewsSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5375,7 +5375,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverNewsSearch(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceDetail(utility::string_t placeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceDetail(utility::string_t placeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5534,7 +5534,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceDetail(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceLocalSearch(utility::string_t query, boost::optional<int32_t> start, boost::optional<int32_t> display, boost::optional<double> x, boost::optional<double> y, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceLocalSearch(utility::string_t query, boost::optional<int64_t> start, boost::optional<int64_t> display, boost::optional<double> x, boost::optional<double> y, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5711,7 +5711,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceLocalSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceVisitorReviews(utility::string_t placeId, boost::optional<utility::string_t> cursor, boost::optional<int32_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverPlaceVisitorReviews(utility::string_t placeId, boost::optional<utility::string_t> cursor, boost::optional<int64_t> size, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6138,7 +6138,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverScraperHealthCheckHead(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingBestsellerRankings(boost::optional<utility::string_t> categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingBestsellerRankings(boost::optional<utility::string_t> categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6312,7 +6312,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingBestsellerRanki
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingCategoryReference(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingCategoryReference(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6470,7 +6470,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingCategoryReferen
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingTrendingKeywordRankings(utility::string_t categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingTrendingKeywordRankings(utility::string_t categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6643,7 +6643,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverShoppingTrendingKeyword
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverWebSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> view, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverWebSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> view, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6812,7 +6812,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverNaverWebSearch(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverSearchSuggestions(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6973,7 +6973,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverSearchSuggestions(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingBrandCategories(boost::optional<utility::string_t> parentId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingBrandCategories(boost::optional<utility::string_t> parentId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7135,7 +7135,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingBrandCategories(boos
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingBrandRankings(boost::optional<utility::string_t> categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingBrandRankings(boost::optional<utility::string_t> categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7309,7 +7309,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingBrandRankings(boost:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingCatalogSearch(utility::string_t query, boost::optional<utility::string_t> sort, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingCatalogSearch(utility::string_t query, boost::optional<utility::string_t> sort, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7478,7 +7478,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingCatalogSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingCategoryTree(boost::optional<utility::string_t> parentId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingCategoryTree(boost::optional<utility::string_t> parentId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7640,7 +7640,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingCategoryTree(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingDeals(utility::string_t gender, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingDeals(utility::string_t gender, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7801,7 +7801,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingDeals(utility::strin
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingFilteredSearch(utility::string_t query, boost::optional<utility::string_t> brandId, boost::optional<utility::string_t> attributeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingFilteredSearch(utility::string_t query, boost::optional<utility::string_t> brandId, boost::optional<utility::string_t> attributeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7970,7 +7970,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingFilteredSearch(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingItItems(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingItItems(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8128,7 +8128,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingItItems(boost::optio
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingKeywordPeriods(boost::optional<utility::string_t> categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingKeywordPeriods(boost::optional<utility::string_t> categoryId, boost::optional<utility::string_t> ageType, boost::optional<utility::string_t> sortType, boost::optional<utility::string_t> periodType, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8302,7 +8302,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingKeywordPeriods(boost
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingLiveKeywordRankings(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingLiveKeywordRankings(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8460,7 +8460,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingLiveKeywordRankings(
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingPriceCompare(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingPriceCompare(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8621,7 +8621,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingPriceCompare(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingProductSearch(utility::string_t query, boost::optional<utility::string_t> tab, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingProductSearch(utility::string_t query, boost::optional<utility::string_t> tab, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8786,7 +8786,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingProductSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingSearchFilters(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingSearchFilters(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8947,7 +8947,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingSearchFilters(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingVertical(utility::string_t vertical, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingVertical(utility::string_t vertical, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -9106,7 +9106,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverShoppingVertical(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverVideoSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverVideoSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -9271,7 +9271,7 @@ pplx::task<std::shared_ptr<AnyType>> NaverApi::naverVideoSearch(utility::string_
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> NaverApi::naverWebVerticalSearch(utility::string_t query, boost::optional<int32_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> NaverApi::naverWebVerticalSearch(utility::string_t query, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

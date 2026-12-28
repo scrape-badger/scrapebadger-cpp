@@ -86,11 +86,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getCount() const;
+    int64_t getCount() const;
     bool countIsSet() const;
     void unsetCount();
 
-    void setCount(int32_t value);
+    void setCount(int64_t value);
 
 
 protected:
@@ -100,7 +100,7 @@ protected:
     bool m_ImageIsSet;
     utility::string_t m_Link;
     bool m_LinkIsSet;
-    int32_t m_Count;
+    int64_t m_Count;
     bool m_CountIsSet;
 };
 

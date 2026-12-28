@@ -134,11 +134,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReviewCount() const;
+    int64_t getReviewCount() const;
     bool reviewCountIsSet() const;
     void unsetReview_count();
 
-    void setReviewCount(int32_t value);
+    void setReviewCount(int64_t value);
 
     /// <summary>
     /// 
@@ -212,7 +212,7 @@ protected:
     bool m_Trust_scoreIsSet;
     double m_Stars;
     bool m_StarsIsSet;
-    int32_t m_Review_count;
+    int64_t m_Review_count;
     bool m_Review_countIsSet;
     utility::string_t m_Country_code;
     bool m_Country_codeIsSet;

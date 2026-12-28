@@ -35,7 +35,7 @@ GitHubApi::~GitHubApi()
 {
 }
 
-pplx::task<std::shared_ptr<GitHubProfileResponse>> GitHubApi::githubGetProfile(utility::string_t username, boost::optional<utility::string_t> tab, boost::optional<int32_t> year, boost::optional<int32_t> page, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<GitHubProfileResponse>> GitHubApi::githubGetProfile(utility::string_t username, boost::optional<utility::string_t> tab, boost::optional<int64_t> year, boost::optional<int64_t> page, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -210,7 +210,7 @@ pplx::task<std::shared_ptr<GitHubProfileResponse>> GitHubApi::githubGetProfile(u
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<GitHubRepositoryResponse>> GitHubApi::githubGetRepository(utility::string_t owner, utility::string_t repo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<GitHubRepositoryResponse>> GitHubApi::githubGetRepository(utility::string_t owner, utility::string_t repo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

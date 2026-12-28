@@ -26,7 +26,7 @@ GitHubActivityBlock::GitHubActivityBlock()
     m_TypeIsSet = false;
     m_Summary = utility::conversions::to_string_t("");
     m_SummaryIsSet = false;
-    m_Count = 0;
+    m_Count = 0L;
     m_CountIsSet = false;
     m_RowsIsSet = false;
 }
@@ -94,7 +94,7 @@ bool GitHubActivityBlock::fromJson(const web::json::value& val)
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("count")));
         if(!fieldValue.is_null())
         {
-            int32_t refVal_setCount;
+            int64_t refVal_setCount;
             ok &= ModelBase::fromJson(fieldValue, refVal_setCount);
             setCount(refVal_setCount);
         }
@@ -160,7 +160,7 @@ bool GitHubActivityBlock::fromMultiPart(std::shared_ptr<MultipartFormData> multi
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("count"))))
     {
-        int32_t refVal_setCount;
+        int64_t refVal_setCount;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("count"))), refVal_setCount );
         setCount(refVal_setCount);
     }
@@ -213,12 +213,12 @@ void GitHubActivityBlock::unsetSummary()
 {
     m_SummaryIsSet = false;
 }
-int32_t GitHubActivityBlock::getCount() const
+int64_t GitHubActivityBlock::getCount() const
 {
     return m_Count;
 }
 
-void GitHubActivityBlock::setCount(int32_t value)
+void GitHubActivityBlock::setCount(int64_t value)
 {
     m_Count = value;
     m_CountIsSet = true;

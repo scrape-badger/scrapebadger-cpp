@@ -75,23 +75,23 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAttempts() const;
+    int64_t getAttempts() const;
     bool attemptsIsSet() const;
     void unsetAttempts();
 
-    void setAttempts(int32_t value);
+    void setAttempts(int64_t value);
 
     /// <summary>
-    /// 
+    /// HTTP status of the last attempt.
     /// </summary>
-    int32_t getLastStatus() const;
+    int64_t getLastStatus() const;
     bool lastStatusIsSet() const;
     void unsetLast_status();
 
-    void setLastStatus(int32_t value);
+    void setLastStatus(int64_t value);
 
     /// <summary>
-    /// 
+    /// Short error class of the last attempt, e.g. &#x60;HTTP 503&#x60;, &#x60;timeout&#x60;.
     /// </summary>
     utility::string_t getLastError() const;
     bool lastErrorIsSet() const;
@@ -100,22 +100,22 @@ public:
     void setLastError(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Unix time of the next retry.
     /// </summary>
-    int32_t getNextAttemptAt() const;
+    int64_t getNextAttemptAt() const;
     bool nextAttemptAtIsSet() const;
     void unsetNext_attempt_at();
 
-    void setNextAttemptAt(int32_t value);
+    void setNextAttemptAt(int64_t value);
 
     /// <summary>
-    /// 
+    /// Unix time.
     /// </summary>
-    int32_t getDeliveredAt() const;
+    int64_t getDeliveredAt() const;
     bool deliveredAtIsSet() const;
     void unsetDelivered_at();
 
-    void setDeliveredAt(int32_t value);
+    void setDeliveredAt(int64_t value);
 
     /// <summary>
     /// Host of the callback URL only (never its path or query).
@@ -132,15 +132,15 @@ protected:
     bool m_Request_idIsSet;
     utility::string_t m_State;
     bool m_StateIsSet;
-    int32_t m_Attempts;
+    int64_t m_Attempts;
     bool m_AttemptsIsSet;
-    int32_t m_Last_status;
+    int64_t m_Last_status;
     bool m_Last_statusIsSet;
     utility::string_t m_Last_error;
     bool m_Last_errorIsSet;
-    int32_t m_Next_attempt_at;
+    int64_t m_Next_attempt_at;
     bool m_Next_attempt_atIsSet;
-    int32_t m_Delivered_at;
+    int64_t m_Delivered_at;
     bool m_Delivered_atIsSet;
     utility::string_t m_Callback_host;
     bool m_Callback_hostIsSet;

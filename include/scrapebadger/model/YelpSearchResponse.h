@@ -118,38 +118,38 @@ public:
     /// <summary>
     /// Yelp&#39;s reported total; at most 110 are browsable.
     /// </summary>
-    int32_t getTotalResults() const;
+    int64_t getTotalResults() const;
     bool totalResultsIsSet() const;
     void unsetTotal_results();
 
-    void setTotalResults(int32_t value);
+    void setTotalResults(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPageSize() const;
+    int64_t getPageSize() const;
     bool pageSizeIsSet() const;
     void unsetPage_size();
 
-    void setPageSize(int32_t value);
+    void setPageSize(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalPages() const;
+    int64_t getTotalPages() const;
     bool totalPagesIsSet() const;
     void unsetTotal_pages();
 
-    void setTotalPages(int32_t value);
+    void setTotalPages(int64_t value);
 
     /// <summary>
     /// 
@@ -163,11 +163,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNextPage() const;
+    int64_t getNextPage() const;
     bool nextPageIsSet() const;
     void unsetNext_page();
 
-    void setNextPage(int32_t value);
+    void setNextPage(int64_t value);
 
     /// <summary>
     /// 
@@ -246,17 +246,17 @@ protected:
     bool m_Did_you_meanIsSet;
     bool m_Query_matched;
     bool m_Query_matchedIsSet;
-    int32_t m_Total_results;
+    int64_t m_Total_results;
     bool m_Total_resultsIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Page_size;
+    int64_t m_Page_size;
     bool m_Page_sizeIsSet;
-    int32_t m_Total_pages;
+    int64_t m_Total_pages;
     bool m_Total_pagesIsSet;
     bool m_Has_next_page;
     bool m_Has_next_pageIsSet;
-    int32_t m_Next_page;
+    int64_t m_Next_page;
     bool m_Next_pageIsSet;
     std::vector<std::shared_ptr<YelpBusiness>> m_Results;
     bool m_ResultsIsSet;

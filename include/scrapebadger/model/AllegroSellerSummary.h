@@ -102,38 +102,38 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRecommended() const;
+    int64_t getRecommended() const;
     bool recommendedIsSet() const;
     void unsetRecommended();
 
-    void setRecommended(int32_t value);
+    void setRecommended(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNotRecommended() const;
+    int64_t getNotRecommended() const;
     bool notRecommendedIsSet() const;
     void unsetNot_recommended();
 
-    void setNotRecommended(int32_t value);
+    void setNotRecommended(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getUniqueRecommended() const;
+    int64_t getUniqueRecommended() const;
     bool uniqueRecommendedIsSet() const;
     void unsetUnique_recommended();
 
-    void setUniqueRecommended(int32_t value);
+    void setUniqueRecommended(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getUniqueNotRecommended() const;
+    int64_t getUniqueNotRecommended() const;
     bool uniqueNotRecommendedIsSet() const;
     void unsetUnique_not_recommended();
 
-    void setUniqueNotRecommended(int32_t value);
+    void setUniqueNotRecommended(int64_t value);
 
     /// <summary>
     /// 
@@ -147,56 +147,56 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getReceived() const;
+    int64_t getReceived() const;
     bool receivedIsSet() const;
     void unsetReceived();
 
-    void setReceived(int32_t value);
+    void setReceived(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRemoved() const;
+    int64_t getRemoved() const;
     bool removedIsSet() const;
     void unsetRemoved();
 
-    void setRemoved(int32_t value);
+    void setRemoved(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRemovedByAdmin() const;
+    int64_t getRemovedByAdmin() const;
     bool removedByAdminIsSet() const;
     void unsetRemoved_by_admin();
 
-    void setRemovedByAdmin(int32_t value);
+    void setRemovedByAdmin(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRemovedByBuyer() const;
+    int64_t getRemovedByBuyer() const;
     bool removedByBuyerIsSet() const;
     void unsetRemoved_by_buyer();
 
-    void setRemovedByBuyer(int32_t value);
+    void setRemovedByBuyer(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRemovedAfterCompensation() const;
+    int64_t getRemovedAfterCompensation() const;
     bool removedAfterCompensationIsSet() const;
     void unsetRemoved_after_compensation();
 
-    void setRemovedAfterCompensation(int32_t value);
+    void setRemovedAfterCompensation(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getExcluded() const;
+    int64_t getExcluded() const;
     bool excludedIsSet() const;
     void unsetExcluded();
 
-    void setExcluded(int32_t value);
+    void setExcluded(int64_t value);
 
     /// <summary>
     /// 
@@ -228,27 +228,27 @@ protected:
     bool m_CompanyIsSet;
     bool m_Super_seller;
     bool m_Super_sellerIsSet;
-    int32_t m_Recommended;
+    int64_t m_Recommended;
     bool m_RecommendedIsSet;
-    int32_t m_Not_recommended;
+    int64_t m_Not_recommended;
     bool m_Not_recommendedIsSet;
-    int32_t m_Unique_recommended;
+    int64_t m_Unique_recommended;
     bool m_Unique_recommendedIsSet;
-    int32_t m_Unique_not_recommended;
+    int64_t m_Unique_not_recommended;
     bool m_Unique_not_recommendedIsSet;
     double m_Recommended_percent;
     bool m_Recommended_percentIsSet;
-    int32_t m_Received;
+    int64_t m_Received;
     bool m_ReceivedIsSet;
-    int32_t m_Removed;
+    int64_t m_Removed;
     bool m_RemovedIsSet;
-    int32_t m_Removed_by_admin;
+    int64_t m_Removed_by_admin;
     bool m_Removed_by_adminIsSet;
-    int32_t m_Removed_by_buyer;
+    int64_t m_Removed_by_buyer;
     bool m_Removed_by_buyerIsSet;
-    int32_t m_Removed_after_compensation;
+    int64_t m_Removed_after_compensation;
     bool m_Removed_after_compensationIsSet;
-    int32_t m_Excluded;
+    int64_t m_Excluded;
     bool m_ExcludedIsSet;
     utility::string_t m_Created_at;
     bool m_Created_atIsSet;

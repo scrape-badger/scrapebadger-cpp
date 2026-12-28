@@ -64,13 +64,13 @@ public:
     void setSuccess(bool value);
 
     /// <summary>
-    /// 
+    /// HTTP status code from the webhook URL
     /// </summary>
-    int32_t getStatusCode() const;
+    int64_t getStatusCode() const;
     bool statusCodeIsSet() const;
     void unsetStatus_code();
 
-    void setStatusCode(int32_t value);
+    void setStatusCode(int64_t value);
 
     /// <summary>
     /// Round-trip time in milliseconds
@@ -82,7 +82,7 @@ public:
     void setResponseTimeMs(double value);
 
     /// <summary>
-    /// 
+    /// Error message if delivery failed
     /// </summary>
     utility::string_t getError() const;
     bool errorIsSet() const;
@@ -94,7 +94,7 @@ public:
 protected:
     bool m_Success;
     bool m_SuccessIsSet;
-    int32_t m_Status_code;
+    int64_t m_Status_code;
     bool m_Status_codeIsSet;
     double m_Response_time_ms;
     bool m_Response_time_msIsSet;

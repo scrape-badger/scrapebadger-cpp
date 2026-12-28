@@ -138,7 +138,7 @@ public:
     void setContributorsTruncated(bool value);
 
     /// <summary>
-    /// 
+    /// Dependent owner account preview; not a repository or dependency tree.
     /// </summary>
     std::vector<std::shared_ptr<GitHubRepositoryAccount>>& getDependents();
     bool dependentsIsSet() const;
@@ -174,7 +174,7 @@ public:
     void setCommunityFiles(const std::vector<std::shared_ptr<GitHubCommunityFile>>& value);
 
     /// <summary>
-    /// 
+    /// Whether supplemental public REST metadata was available.
     /// </summary>
     bool isMetadataAvailable() const;
     bool metadataAvailableIsSet() const;

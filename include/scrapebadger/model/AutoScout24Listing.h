@@ -78,11 +78,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPosition() const;
+    int64_t getPosition() const;
     bool positionIsSet() const;
     void unsetPosition();
 
-    void setPosition(int32_t value);
+    void setPosition(int64_t value);
 
     /// <summary>
     /// 
@@ -150,11 +150,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPriceEvaluation() const;
+    int64_t getPriceEvaluation() const;
     bool priceEvaluationIsSet() const;
     void unsetPrice_evaluation();
 
-    void setPriceEvaluation(int32_t value);
+    void setPriceEvaluation(int64_t value);
 
     /// <summary>
     /// 
@@ -231,11 +231,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getModelId() const;
+    int64_t getModelId() const;
     bool modelIdIsSet() const;
     void unsetModel_id();
 
-    void setModelId(int32_t value);
+    void setModelId(int64_t value);
 
     /// <summary>
     /// 
@@ -330,14 +330,14 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getMileageKm() const;
+    int64_t getMileageKm() const;
     bool mileageKmIsSet() const;
     void unsetMileage_km();
 
-    void setMileageKm(int32_t value);
+    void setMileageKm(int64_t value);
 
     /// <summary>
-    /// 
+    /// Month precision, YYYY-MM; no invented day.
     /// </summary>
     utility::string_t getFirstRegistration() const;
     bool firstRegistrationIsSet() const;
@@ -348,20 +348,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRegistrationYear() const;
+    int64_t getRegistrationYear() const;
     bool registrationYearIsSet() const;
     void unsetRegistration_year();
 
-    void setRegistrationYear(int32_t value);
+    void setRegistrationYear(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRegistrationMonth() const;
+    int64_t getRegistrationMonth() const;
     bool registrationMonthIsSet() const;
     void unsetRegistration_month();
 
-    void setRegistrationMonth(int32_t value);
+    void setRegistrationMonth(int64_t value);
 
     /// <summary>
     /// 
@@ -384,11 +384,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getDisplacementCc() const;
+    int64_t getDisplacementCc() const;
     bool displacementCcIsSet() const;
     void unsetDisplacement_cc();
 
-    void setDisplacementCc(int32_t value);
+    void setDisplacementCc(int64_t value);
 
     /// <summary>
     /// 
@@ -429,11 +429,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getAvailabilityInDays() const;
+    int64_t getAvailabilityInDays() const;
     bool availabilityInDaysIsSet() const;
     void unsetAvailability_in_days();
 
-    void setAvailabilityInDays(int32_t value);
+    void setAvailabilityInDays(int64_t value);
 
     /// <summary>
     /// 
@@ -465,11 +465,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getRatingCount() const;
+    int64_t getRatingCount() const;
     bool ratingCountIsSet() const;
     void unsetRating_count();
 
-    void setRatingCount(int32_t value);
+    void setRatingCount(int64_t value);
 
     /// <summary>
     /// 
@@ -630,7 +630,7 @@ protected:
     bool m_IdIsSet;
     utility::string_t m_Cross_reference_id;
     bool m_Cross_reference_idIsSet;
-    int32_t m_Position;
+    int64_t m_Position;
     bool m_PositionIsSet;
     utility::string_t m_Title;
     bool m_TitleIsSet;
@@ -646,7 +646,7 @@ protected:
     bool m_CurrencyIsSet;
     utility::string_t m_Price_formatted;
     bool m_Price_formattedIsSet;
-    int32_t m_Price_evaluation;
+    int64_t m_Price_evaluation;
     bool m_Price_evaluationIsSet;
     bool m_Price_evaluation_enabled;
     bool m_Price_evaluation_enabledIsSet;
@@ -664,7 +664,7 @@ protected:
     bool m_MakeIsSet;
     utility::string_t m_Model;
     bool m_ModelIsSet;
-    int32_t m_Model_id;
+    int64_t m_Model_id;
     bool m_Model_idIsSet;
     utility::string_t m_Model_group;
     bool m_Model_groupIsSet;
@@ -686,19 +686,19 @@ protected:
     bool m_Fuel_typeIsSet;
     utility::string_t m_Transmission;
     bool m_TransmissionIsSet;
-    int32_t m_Mileage_km;
+    int64_t m_Mileage_km;
     bool m_Mileage_kmIsSet;
     utility::string_t m_First_registration;
     bool m_First_registrationIsSet;
-    int32_t m_Registration_year;
+    int64_t m_Registration_year;
     bool m_Registration_yearIsSet;
-    int32_t m_Registration_month;
+    int64_t m_Registration_month;
     bool m_Registration_monthIsSet;
     double m_Power_kw;
     bool m_Power_kwIsSet;
     double m_Power_hp;
     bool m_Power_hpIsSet;
-    int32_t m_Displacement_cc;
+    int64_t m_Displacement_cc;
     bool m_Displacement_ccIsSet;
     bool m_Is_damaged;
     bool m_Is_damagedIsSet;
@@ -708,7 +708,7 @@ protected:
     bool m_Available_atIsSet;
     double m_Available_utc;
     bool m_Available_utcIsSet;
-    int32_t m_Availability_in_days;
+    int64_t m_Availability_in_days;
     bool m_Availability_in_daysIsSet;
     std::map<utility::string_t, std::shared_ptr<AnyType>> m_Location;
     bool m_LocationIsSet;
@@ -716,7 +716,7 @@ protected:
     bool m_SellerIsSet;
     double m_Rating;
     bool m_RatingIsSet;
-    int32_t m_Rating_count;
+    int64_t m_Rating_count;
     bool m_Rating_countIsSet;
     bool m_Ratings_enabled;
     bool m_Ratings_enabledIsSet;

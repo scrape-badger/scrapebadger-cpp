@@ -35,7 +35,7 @@ CopilotApi::~CopilotApi()
 {
 }
 
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestion(utility::string_t prompt, boost::optional<utility::string_t> country, boost::optional<utility::string_t> market, boost::optional<bool> strictCountry, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestion(utility::string_t prompt, boost::optional<utility::string_t> country, boost::optional<utility::string_t> market, boost::optional<bool> strictCountry, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -208,7 +208,7 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestion(util
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotAskCopilotAQuestionPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -626,7 +626,7 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotCopilotScraperHealthChec
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotListCopilotMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotListCopilotMarkets(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -784,7 +784,7 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotListCopilotMarkets(boost
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibilityInACopilotAnswer(utility::string_t prompt, utility::string_t brand, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> aliases, boost::optional<utility::string_t> competitors, boost::optional<utility::string_t> country, boost::optional<utility::string_t> market, boost::optional<bool> strictCountry, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibilityInACopilotAnswer(utility::string_t prompt, utility::string_t brand, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> aliases, boost::optional<utility::string_t> competitors, boost::optional<utility::string_t> country, boost::optional<utility::string_t> market, boost::optional<bool> strictCountry, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -972,7 +972,7 @@ pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibilityInACopilotAnswerPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> CopilotApi::copilotMeasureABrandSVisibilityInACopilotAnswerPost(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

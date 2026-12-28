@@ -295,7 +295,7 @@ pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsApartmentsScraperH
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsGetPropertyDetailBySlugId(utility::string_t slug, utility::string_t propertyId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsGetPropertyDetailBySlugId(utility::string_t slug, utility::string_t propertyId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -455,7 +455,7 @@ pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsGetPropertyDetailB
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsGetPropertyDetailByUrl(utility::string_t url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsGetPropertyDetailByUrl(utility::string_t url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -616,7 +616,7 @@ pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsGetPropertyDetailB
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsSearchRentalListings(utility::string_t location, boost::optional<int32_t> page, boost::optional<int32_t> beds, boost::optional<int32_t> minPrice, boost::optional<int32_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> ApartmentsApi::apartmentsSearchRentalListings(utility::string_t location, boost::optional<int64_t> page, boost::optional<int64_t> beds, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

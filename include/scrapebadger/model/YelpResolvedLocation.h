@@ -84,7 +84,7 @@ public:
     void setCountry(const utility::string_t& value);
 
     /// <summary>
-    /// 
+    /// Search centre, not a business.
     /// </summary>
     double getLatitude() const;
     bool latitudeIsSet() const;

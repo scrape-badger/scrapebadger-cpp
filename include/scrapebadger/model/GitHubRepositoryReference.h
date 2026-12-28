@@ -87,11 +87,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getId() const;
+    int64_t getId() const;
     bool idIsSet() const;
     void unsetId();
 
-    void setId(int32_t value);
+    void setId(int64_t value);
 
     /// <summary>
     /// 
@@ -137,7 +137,7 @@ protected:
     bool m_Full_nameIsSet;
     utility::string_t m_Link;
     bool m_LinkIsSet;
-    int32_t m_Id;
+    int64_t m_Id;
     bool m_IdIsSet;
     std::shared_ptr<GitHubRepositoryAccount> m_Owner;
     bool m_OwnerIsSet;

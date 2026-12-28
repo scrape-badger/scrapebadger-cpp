@@ -80,11 +80,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getSponsorableCount() const;
+    int64_t getSponsorableCount() const;
     bool sponsorableCountIsSet() const;
     void unsetSponsorable_count();
 
-    void setSponsorableCount(int32_t value);
+    void setSponsorableCount(int64_t value);
 
     /// <summary>
     /// 
@@ -101,7 +101,7 @@ protected:
     bool m_Github_sponsorsIsSet;
     std::vector<std::shared_ptr<GitHubFundingLink>> m_Links;
     bool m_LinksIsSet;
-    int32_t m_Sponsorable_count;
+    int64_t m_Sponsorable_count;
     bool m_Sponsorable_countIsSet;
     utility::string_t m_Sponsors_link;
     bool m_Sponsors_linkIsSet;

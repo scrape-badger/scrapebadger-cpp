@@ -295,7 +295,7 @@ pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingBookingScraperHealthChec
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetPropertyDetail(utility::string_t countryCode, utility::string_t slug, boost::optional<int32_t> photos, boost::optional<int32_t> questions, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetPropertyDetail(utility::string_t countryCode, utility::string_t slug, boost::optional<int64_t> photos, boost::optional<int64_t> questions, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -467,7 +467,7 @@ pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetPropertyDetail(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetPropertyReviews(utility::string_t countryCode, utility::string_t slug, boost::optional<int32_t> limit, boost::optional<int32_t> offset, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> reviewLanguage, boost::optional<utility::string_t> guestType, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetPropertyReviews(utility::string_t countryCode, utility::string_t slug, boost::optional<int64_t> limit, boost::optional<int64_t> offset, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> reviewLanguage, boost::optional<utility::string_t> guestType, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -651,7 +651,7 @@ pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetPropertyReviews(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetRoomTypesAndLiveRates(utility::string_t countryCode, utility::string_t slug, utility::string_t checkin, utility::string_t checkout, boost::optional<int32_t> adults, boost::optional<utility::string_t> children, boost::optional<int32_t> rooms, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetRoomTypesAndLiveRates(utility::string_t countryCode, utility::string_t slug, utility::string_t checkin, utility::string_t checkout, boost::optional<int64_t> adults, boost::optional<utility::string_t> children, boost::optional<int64_t> rooms, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -837,7 +837,7 @@ pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingGetRoomTypesAndLiveRates
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingSearchDestinations(utility::string_t query, boost::optional<int32_t> limit, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingSearchDestinations(utility::string_t query, boost::optional<int64_t> limit, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1006,7 +1006,7 @@ pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingSearchDestinations(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingSearchProperties(boost::optional<utility::string_t> location, boost::optional<int32_t> destId, boost::optional<utility::string_t> destType, boost::optional<utility::string_t> checkin, boost::optional<utility::string_t> checkout, boost::optional<int32_t> adults, boost::optional<utility::string_t> children, boost::optional<int32_t> rooms, boost::optional<int32_t> offset, boost::optional<int32_t> limit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> filters, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int32_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> BookingApi::bookingSearchProperties(boost::optional<utility::string_t> location, boost::optional<int64_t> destId, boost::optional<utility::string_t> destType, boost::optional<utility::string_t> checkin, boost::optional<utility::string_t> checkout, boost::optional<int64_t> adults, boost::optional<utility::string_t> children, boost::optional<int64_t> rooms, boost::optional<int64_t> offset, boost::optional<int64_t> limit, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> filters, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 

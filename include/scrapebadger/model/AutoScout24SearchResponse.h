@@ -80,38 +80,38 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalResults() const;
+    int64_t getTotalResults() const;
     bool totalResultsIsSet() const;
     void unsetTotal_results();
 
-    void setTotalResults(int32_t value);
+    void setTotalResults(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getTotalPages() const;
+    int64_t getTotalPages() const;
     bool totalPagesIsSet() const;
     void unsetTotal_pages();
 
-    void setTotalPages(int32_t value);
+    void setTotalPages(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPage() const;
+    int64_t getPage() const;
     bool pageIsSet() const;
     void unsetPage();
 
-    void setPage(int32_t value);
+    void setPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPageSize() const;
+    int64_t getPageSize() const;
     bool pageSizeIsSet() const;
     void unsetPage_size();
 
-    void setPageSize(int32_t value);
+    void setPageSize(int64_t value);
 
     /// <summary>
     /// 
@@ -125,20 +125,20 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getNextPage() const;
+    int64_t getNextPage() const;
     bool nextPageIsSet() const;
     void unsetNext_page();
 
-    void setNextPage(int32_t value);
+    void setNextPage(int64_t value);
 
     /// <summary>
     /// 
     /// </summary>
-    int32_t getPaginationCap() const;
+    int64_t getPaginationCap() const;
     bool paginationCapIsSet() const;
     void unsetPagination_cap();
 
-    void setPaginationCap(int32_t value);
+    void setPaginationCap(int64_t value);
 
     /// <summary>
     /// 
@@ -170,11 +170,11 @@ public:
     /// <summary>
     /// 
     /// </summary>
-    int32_t getLatencyMs() const;
+    int64_t getLatencyMs() const;
     bool latencyMsIsSet() const;
     void unsetLatency_ms();
 
-    void setLatencyMs(int32_t value);
+    void setLatencyMs(int64_t value);
 
 
 protected:
@@ -182,19 +182,19 @@ protected:
     bool m_MarketIsSet;
     utility::string_t m_Source_url;
     bool m_Source_urlIsSet;
-    int32_t m_Total_results;
+    int64_t m_Total_results;
     bool m_Total_resultsIsSet;
-    int32_t m_Total_pages;
+    int64_t m_Total_pages;
     bool m_Total_pagesIsSet;
-    int32_t m_Page;
+    int64_t m_Page;
     bool m_PageIsSet;
-    int32_t m_Page_size;
+    int64_t m_Page_size;
     bool m_Page_sizeIsSet;
     bool m_Has_next_page;
     bool m_Has_next_pageIsSet;
-    int32_t m_Next_page;
+    int64_t m_Next_page;
     bool m_Next_pageIsSet;
-    int32_t m_Pagination_cap;
+    int64_t m_Pagination_cap;
     bool m_Pagination_capIsSet;
     std::vector<std::shared_ptr<AutoScout24Listing>> m_Results;
     bool m_ResultsIsSet;
@@ -202,7 +202,7 @@ protected:
     bool m_FiltersIsSet;
     std::map<utility::string_t, std::shared_ptr<AnyType>> m_Applied_filters;
     bool m_Applied_filtersIsSet;
-    int32_t m_Latency_ms;
+    int64_t m_Latency_ms;
     bool m_Latency_msIsSet;
 };
 
