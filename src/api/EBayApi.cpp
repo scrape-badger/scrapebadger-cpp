@@ -2180,7 +2180,7 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchByImage(std::map<utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchListings(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> categoryId, boost::optional<int64_t> page, boost::optional<int64_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> buyingFormat, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<bool> freeShipping, boost::optional<utility::string_t> location, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchListings(utility::string_t query, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> categoryId, boost::optional<int64_t> page, boost::optional<int64_t> perPage, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> condition, boost::optional<utility::string_t> buyingFormat, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<bool> freeShipping, boost::optional<utility::string_t> location, boost::optional<utility::string_t> language, boost::optional<utility::string_t> postalCode, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2271,6 +2271,10 @@ pplx::task<std::shared_ptr<AnyType>> EBayApi::ebaySearchListings(utility::string
     if (language)
     {
         localVarQueryParams[utility::conversions::to_string_t("language")] = ApiClient::parameterToString(*language);
+    }
+    if (postalCode)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("postal_code")] = ApiClient::parameterToString(*postalCode);
     }
     if (prefer)
     {
