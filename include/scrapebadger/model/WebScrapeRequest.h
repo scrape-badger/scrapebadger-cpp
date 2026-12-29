@@ -130,7 +130,7 @@ public:
     void setFormat(const utility::string_t& value);
 
     /// <summary>
-    /// Force JavaScript rendering. Default: false.
+    /// Render the page in a browser. Default: false.
     /// </summary>
     bool isRenderJs() const;
     bool renderJsIsSet() const;
@@ -202,7 +202,7 @@ public:
     void setRetryOnBlock(bool value);
 
     /// <summary>
-    /// ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success&#x3D;false, error&#x3D;fetch_failed) and is not billed; it never falls back to another country. A per-host override that pins a country takes precedence. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
+    /// ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success&#x3D;false, error&#x3D;fetch_failed) and is not billed; it never falls back to another country. A host whose preset enforces a country keeps it; the response&#39;s preset.used.country is the country used. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
     /// </summary>
     utility::string_t getCountry() const;
     bool countryIsSet() const;
@@ -282,6 +282,42 @@ public:
 
     void setAiPrompt(const utility::string_t& value);
 
+    /// <summary>
+    /// Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded.
+    /// </summary>
+    utility::string_t getWaitUntil() const;
+    bool waitUntilIsSet() const;
+    void unsetWait_until();
+
+    void setWaitUntil(const utility::string_t& value);
+
+    /// <summary>
+    /// false returns the target&#39;s first answer (a 301 or 302 with its Location header) instead of following it. It is always an HTTP fetch, so it cannot be combined with render_js or other browser options. Default: true.
+    /// </summary>
+    bool isFollowRedirects() const;
+    bool followRedirectsIsSet() const;
+    void unsetFollow_redirects();
+
+    void setFollowRedirects(bool value);
+
+    /// <summary>
+    /// false returns whatever the target answered, including a page that looks blocked or empty, as a normal billed result. Use it for a site whose real pages are mistaken for a block. Default: true.
+    /// </summary>
+    bool isBlockDetection() const;
+    bool blockDetectionIsSet() const;
+    void unsetBlock_detection();
+
+    void setBlockDetection(bool value);
+
+    /// <summary>
+    /// How to use the host&#39;s preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response&#39;s preset.ignored lists the parameters that were not used. Default: auto.
+    /// </summary>
+    utility::string_t getPreset() const;
+    bool presetIsSet() const;
+    void unsetPreset();
+
+    void setPreset(const utility::string_t& value);
+
 
 protected:
     utility::string_t m_Url;
@@ -334,6 +370,14 @@ protected:
     bool m_Ai_extractIsSet;
     utility::string_t m_Ai_prompt;
     bool m_Ai_promptIsSet;
+    utility::string_t m_Wait_until;
+    bool m_Wait_untilIsSet;
+    bool m_Follow_redirects;
+    bool m_Follow_redirectsIsSet;
+    bool m_Block_detection;
+    bool m_Block_detectionIsSet;
+    utility::string_t m_Preset;
+    bool m_PresetIsSet;
 };
 
 

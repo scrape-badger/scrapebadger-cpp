@@ -244,6 +244,8 @@ include/scrapebadger/model/VintedStatus.h
 include/scrapebadger/model/VintedUserProfile.h
 include/scrapebadger/model/VintedUserSummary.h
 include/scrapebadger/model/WebDetectRequest.h
+include/scrapebadger/model/WebPreset.h
+include/scrapebadger/model/WebPresetSettings.h
 include/scrapebadger/model/WebScrapeRequest.h
 include/scrapebadger/model/WebhookCreate.h
 include/scrapebadger/model/WebhookDeliveries.h
@@ -504,6 +506,8 @@ src/model/VintedStatus.cpp
 src/model/VintedUserProfile.cpp
 src/model/VintedUserSummary.cpp
 src/model/WebDetectRequest.cpp
+src/model/WebPreset.cpp
+src/model/WebPresetSettings.cpp
 src/model/WebScrapeRequest.cpp
 src/model/WebhookCreate.cpp
 src/model/WebhookDeliveries.cpp

@@ -70,6 +70,14 @@ WebScrapeRequest::WebScrapeRequest()
     m_Ai_extractIsSet = false;
     m_Ai_prompt = utility::conversions::to_string_t("");
     m_Ai_promptIsSet = false;
+    m_Wait_until = utility::conversions::to_string_t("");
+    m_Wait_untilIsSet = false;
+    m_Follow_redirects = false;
+    m_Follow_redirectsIsSet = false;
+    m_Block_detection = false;
+    m_Block_detectionIsSet = false;
+    m_Preset = utility::conversions::to_string_t("");
+    m_PresetIsSet = false;
 }
 
 WebScrapeRequest::~WebScrapeRequest()
@@ -185,6 +193,22 @@ web::json::value WebScrapeRequest::toJson() const
     if(m_Ai_promptIsSet)
     {
         val[utility::conversions::to_string_t(U("ai_prompt"))] = ModelBase::toJson(m_Ai_prompt);
+    }
+    if(m_Wait_untilIsSet)
+    {
+        val[utility::conversions::to_string_t(U("wait_until"))] = ModelBase::toJson(m_Wait_until);
+    }
+    if(m_Follow_redirectsIsSet)
+    {
+        val[utility::conversions::to_string_t(U("follow_redirects"))] = ModelBase::toJson(m_Follow_redirects);
+    }
+    if(m_Block_detectionIsSet)
+    {
+        val[utility::conversions::to_string_t(U("block_detection"))] = ModelBase::toJson(m_Block_detection);
+    }
+    if(m_PresetIsSet)
+    {
+        val[utility::conversions::to_string_t(U("preset"))] = ModelBase::toJson(m_Preset);
     }
 
     return val;
@@ -444,6 +468,46 @@ bool WebScrapeRequest::fromJson(const web::json::value& val)
             setAiPrompt(refVal_setAiPrompt);
         }
     }
+    if(val.has_field(utility::conversions::to_string_t(U("wait_until"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("wait_until")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setWaitUntil;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setWaitUntil);
+            setWaitUntil(refVal_setWaitUntil);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("follow_redirects"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("follow_redirects")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setFollowRedirects;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setFollowRedirects);
+            setFollowRedirects(refVal_setFollowRedirects);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("block_detection"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("block_detection")));
+        if(!fieldValue.is_null())
+        {
+            bool refVal_setBlockDetection;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setBlockDetection);
+            setBlockDetection(refVal_setBlockDetection);
+        }
+    }
+    if(val.has_field(utility::conversions::to_string_t(U("preset"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("preset")));
+        if(!fieldValue.is_null())
+        {
+            utility::string_t refVal_setPreset;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setPreset);
+            setPreset(refVal_setPreset);
+        }
+    }
     return ok;
 }
 
@@ -553,6 +617,22 @@ void WebScrapeRequest::toMultipart(std::shared_ptr<MultipartFormData> multipart,
     if(m_Ai_promptIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("ai_prompt")), m_Ai_prompt));
+    }
+    if(m_Wait_untilIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("wait_until")), m_Wait_until));
+    }
+    if(m_Follow_redirectsIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("follow_redirects")), m_Follow_redirects));
+    }
+    if(m_Block_detectionIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("block_detection")), m_Block_detection));
+    }
+    if(m_PresetIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("preset")), m_Preset));
     }
 }
 
@@ -714,6 +794,30 @@ bool WebScrapeRequest::fromMultiPart(std::shared_ptr<MultipartFormData> multipar
         utility::string_t refVal_setAiPrompt;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("ai_prompt"))), refVal_setAiPrompt );
         setAiPrompt(refVal_setAiPrompt);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("wait_until"))))
+    {
+        utility::string_t refVal_setWaitUntil;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("wait_until"))), refVal_setWaitUntil );
+        setWaitUntil(refVal_setWaitUntil);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("follow_redirects"))))
+    {
+        bool refVal_setFollowRedirects;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("follow_redirects"))), refVal_setFollowRedirects );
+        setFollowRedirects(refVal_setFollowRedirects);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("block_detection"))))
+    {
+        bool refVal_setBlockDetection;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("block_detection"))), refVal_setBlockDetection );
+        setBlockDetection(refVal_setBlockDetection);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("preset"))))
+    {
+        utility::string_t refVal_setPreset;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("preset"))), refVal_setPreset );
+        setPreset(refVal_setPreset);
     }
     return ok;
 }
@@ -1217,6 +1321,86 @@ bool WebScrapeRequest::aiPromptIsSet() const
 void WebScrapeRequest::unsetAi_prompt()
 {
     m_Ai_promptIsSet = false;
+}
+utility::string_t WebScrapeRequest::getWaitUntil() const
+{
+    return m_Wait_until;
+}
+
+void WebScrapeRequest::setWaitUntil(const utility::string_t& value)
+{
+    m_Wait_until = value;
+    m_Wait_untilIsSet = true;
+}
+
+bool WebScrapeRequest::waitUntilIsSet() const
+{
+    return m_Wait_untilIsSet;
+}
+
+void WebScrapeRequest::unsetWait_until()
+{
+    m_Wait_untilIsSet = false;
+}
+bool WebScrapeRequest::isFollowRedirects() const
+{
+    return m_Follow_redirects;
+}
+
+void WebScrapeRequest::setFollowRedirects(bool value)
+{
+    m_Follow_redirects = value;
+    m_Follow_redirectsIsSet = true;
+}
+
+bool WebScrapeRequest::followRedirectsIsSet() const
+{
+    return m_Follow_redirectsIsSet;
+}
+
+void WebScrapeRequest::unsetFollow_redirects()
+{
+    m_Follow_redirectsIsSet = false;
+}
+bool WebScrapeRequest::isBlockDetection() const
+{
+    return m_Block_detection;
+}
+
+void WebScrapeRequest::setBlockDetection(bool value)
+{
+    m_Block_detection = value;
+    m_Block_detectionIsSet = true;
+}
+
+bool WebScrapeRequest::blockDetectionIsSet() const
+{
+    return m_Block_detectionIsSet;
+}
+
+void WebScrapeRequest::unsetBlock_detection()
+{
+    m_Block_detectionIsSet = false;
+}
+utility::string_t WebScrapeRequest::getPreset() const
+{
+    return m_Preset;
+}
+
+void WebScrapeRequest::setPreset(const utility::string_t& value)
+{
+    m_Preset = value;
+    m_PresetIsSet = true;
+}
+
+bool WebScrapeRequest::presetIsSet() const
+{
+    return m_PresetIsSet;
+}
+
+void WebScrapeRequest::unsetPreset()
+{
+    m_PresetIsSet = false;
 }
 }
 }
