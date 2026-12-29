@@ -1354,7 +1354,7 @@ pplx::task<std::shared_ptr<AnyType>> VintedApi::vintedReadVintedMobileData(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<BrandsResponse>> VintedApi::vintedSearchBrands(utility::string_t keyword, boost::optional<utility::string_t> market, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<BrandsResponse>> VintedApi::vintedSearchBrands(utility::string_t keyword, boost::optional<utility::string_t> market, boost::optional<int64_t> perPage, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1401,6 +1401,10 @@ pplx::task<std::shared_ptr<BrandsResponse>> VintedApi::vintedSearchBrands(utilit
     if (market)
     {
         localVarQueryParams[utility::conversions::to_string_t("market")] = ApiClient::parameterToString(*market);
+    }
+    if (perPage)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("per_page")] = ApiClient::parameterToString(*perPage);
     }
     if (prefer)
     {

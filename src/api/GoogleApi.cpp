@@ -35,6 +35,524 @@ GoogleApi::~GoogleApi()
 {
 }
 
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleFlightBookingOptions(utility::string_t selectionToken, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/flights/booking_options");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleFlightBookingOptions does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    {
+        localVarQueryParams[utility::conversions::to_string_t("selection_token")] = ApiClient::parameterToString(selectionToken);
+    }
+    if (currency)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("currency")] = ApiClient::parameterToString(*currency);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleFlightBookingOptions does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleFlightBookingOptions: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleFlightBookingOptions: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleFlightBookingOptions: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAnAd(utility::string_t advertiserId, utility::string_t creativeId, boost::optional<utility::string_t> region, boost::optional<bool> political, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/ads/creative");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleGetAnAd does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    {
+        localVarQueryParams[utility::conversions::to_string_t("advertiser_id")] = ApiClient::parameterToString(advertiserId);
+    }
+    {
+        localVarQueryParams[utility::conversions::to_string_t("creative_id")] = ApiClient::parameterToString(creativeId);
+    }
+    if (region)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("region")] = ApiClient::parameterToString(*region);
+    }
+    if (political)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("political")] = ApiClient::parameterToString(*political);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleGetAnAd does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleGetAnAd: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleGetAnAd: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleGetAnAd: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAnAdvertiser(utility::string_t advertiserId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> startDate, boost::optional<utility::string_t> endDate, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/ads/advertiser");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleGetAnAdvertiser does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    {
+        localVarQueryParams[utility::conversions::to_string_t("advertiser_id")] = ApiClient::parameterToString(advertiserId);
+    }
+    if (region)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("region")] = ApiClient::parameterToString(*region);
+    }
+    if (startDate)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("start_date")] = ApiClient::parameterToString(*startDate);
+    }
+    if (endDate)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("end_date")] = ApiClient::parameterToString(*endDate);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleGetAnAdvertiser does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleGetAnAdvertiser: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleGetAnAdvertiser: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleGetAnAdvertiser: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
 pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAuthorCitationsPerYearChart(utility::string_t authorId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
@@ -200,7 +718,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetAuthorCitationsPerYearC
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetBusinessPosts(utility::string_t dataId, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetBusinessPosts(utility::string_t dataId, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> placeId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -247,6 +765,18 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetBusinessPosts(utility::
     if (nextPageToken)
     {
         localVarQueryParams[utility::conversions::to_string_t("next_page_token")] = ApiClient::parameterToString(*nextPageToken);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (placeId)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("place_id")] = ApiClient::parameterToString(*placeId);
     }
     if (prefer)
     {
@@ -704,7 +1234,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceDetails(boost::opt
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::string_t dataId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::string_t dataId, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -755,6 +1285,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::st
     if (nextPageToken)
     {
         localVarQueryParams[utility::conversions::to_string_t("next_page_token")] = ApiClient::parameterToString(*nextPageToken);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
     }
     if (prefer)
     {
@@ -873,7 +1407,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlacePhotos(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceReviews(utility::string_t dataId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<int64_t> results, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceReviews(utility::string_t dataId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> nextPageToken, boost::optional<int64_t> results, boost::optional<utility::string_t> gl, boost::optional<int64_t> offset, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -932,6 +1466,14 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetPlaceReviews(utility::s
     if (results)
     {
         localVarQueryParams[utility::conversions::to_string_t("results")] = ApiClient::parameterToString(*results);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (offset)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("offset")] = ApiClient::parameterToString(*offset);
     }
     if (prefer)
     {
@@ -1223,7 +1765,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetScholarAuthorProfile(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetStockIndexQuote(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetStockIndexQuote(utility::string_t q, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1270,6 +1812,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGetStockIndexQuote(utility
     if (hl)
     {
         localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
     }
     if (prefer)
     {
@@ -1964,7 +2510,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsCalendarCheap
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDate, boost::optional<utility::string_t> returnDate, boost::optional<utility::string_t> tripType, boost::optional<int64_t> adults, boost::optional<int64_t> children, boost::optional<int64_t> infantsInSeat, boost::optional<int64_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> stops, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> departureToken, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utility::string_t departureId, utility::string_t arrivalId, utility::string_t outboundDate, boost::optional<utility::string_t> returnDate, boost::optional<utility::string_t> tripType, boost::optional<int64_t> adults, boost::optional<int64_t> children, boost::optional<int64_t> infantsInSeat, boost::optional<int64_t> infantsOnLap, boost::optional<utility::string_t> travelClass, boost::optional<utility::string_t> currency, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> stops, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> departureToken, boost::optional<utility::string_t> legs, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2069,6 +2615,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utilit
     if (departureToken)
     {
         localVarQueryParams[utility::conversions::to_string_t("departure_token")] = ApiClient::parameterToString(*departureToken);
+    }
+    if (legs)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("legs")] = ApiClient::parameterToString(*legs);
     }
     if (prefer)
     {
@@ -3150,7 +3700,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleSearchSuggestions(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> safe, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3213,6 +3763,18 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility
     if (start)
     {
         localVarQueryParams[utility::conversions::to_string_t("start")] = ApiClient::parameterToString(*start);
+    }
+    if (safe)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("safe")] = ApiClient::parameterToString(*safe);
+    }
+    if (nfpr)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("nfpr")] = ApiClient::parameterToString(*nfpr);
+    }
+    if (tbs)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("tbs")] = ApiClient::parameterToString(*tbs);
     }
     if (prefer)
     {
@@ -3331,7 +3893,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleShortsSearch(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> device, boost::optional<utility::string_t> userAgent, boost::optional<bool> requireResolvedLinks, boost::optional<utility::string_t> output, boost::optional<utility::string_t> location, boost::optional<utility::string_t> lr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<utility::string_t> uule, boost::optional<int64_t> filter, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> cr, boost::optional<utility::string_t> ludocid, boost::optional<utility::string_t> lsig, boost::optional<utility::string_t> kgmid, boost::optional<utility::string_t> si, boost::optional<utility::string_t> ibp, boost::optional<utility::string_t> uds, boost::optional<bool> aiOverview, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> expandRelatedQuestions, boost::optional<utility::string_t> oq, boost::optional<utility::string_t> sourceid, boost::optional<utility::string_t> ie, boost::optional<utility::string_t> googleDomain, boost::optional<double> lat, boost::optional<double> lon, boost::optional<double> radius, boost::optional<utility::string_t> colorScheme, boost::optional<utility::string_t> tbm, boost::optional<utility::string_t> udm, boost::optional<bool> noCache, boost::optional<utility::string_t> asDt, boost::optional<utility::string_t> asEpq, boost::optional<utility::string_t> asEq, boost::optional<utility::string_t> asLq, boost::optional<utility::string_t> asNlo, boost::optional<utility::string_t> asNhi, boost::optional<utility::string_t> asOq, boost::optional<utility::string_t> asQ, boost::optional<utility::string_t> asQdr, boost::optional<utility::string_t> asRq, boost::optional<utility::string_t> asSitesearch, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<int64_t> num, boost::optional<int64_t> start, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> device, boost::optional<utility::string_t> userAgent, boost::optional<bool> requireResolvedLinks, boost::optional<utility::string_t> output, boost::optional<utility::string_t> location, boost::optional<utility::string_t> lr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<utility::string_t> uule, boost::optional<int64_t> filter, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> cr, boost::optional<utility::string_t> ludocid, boost::optional<utility::string_t> lsig, boost::optional<utility::string_t> kgmid, boost::optional<utility::string_t> si, boost::optional<utility::string_t> ibp, boost::optional<utility::string_t> uds, boost::optional<bool> aiOverview, boost::optional<utility::string_t> mode, boost::optional<utility::string_t> expandRelatedQuestions, boost::optional<utility::string_t> oq, boost::optional<utility::string_t> sourceid, boost::optional<utility::string_t> ie, boost::optional<utility::string_t> googleDomain, boost::optional<double> lat, boost::optional<double> lon, boost::optional<double> radius, boost::optional<utility::string_t> colorScheme, boost::optional<utility::string_t> tbm, boost::optional<utility::string_t> udm, boost::optional<bool> noCache, boost::optional<utility::string_t> asDt, boost::optional<utility::string_t> asEpq, boost::optional<utility::string_t> asEq, boost::optional<utility::string_t> asLq, boost::optional<utility::string_t> asNlo, boost::optional<utility::string_t> asNhi, boost::optional<utility::string_t> asOq, boost::optional<utility::string_t> asQ, boost::optional<utility::string_t> asQdr, boost::optional<utility::string_t> asRq, boost::optional<utility::string_t> asSitesearch, boost::optional<int64_t> pages, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3566,6 +4128,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleWebSearch(utility::s
     if (asSitesearch)
     {
         localVarQueryParams[utility::conversions::to_string_t("as_sitesearch")] = ApiClient::parameterToString(*asSitesearch);
+    }
+    if (pages)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("pages")] = ApiClient::parameterToString(*pages);
     }
     if (prefer)
     {
@@ -3867,7 +4433,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleHotelDetails(utility::stri
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> productId, boost::optional<utility::string_t> q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> imageDocid, boost::optional<utility::string_t> headlineOfferDocid, boost::optional<utility::string_t> mid, boost::optional<bool> includeOffers, boost::optional<bool> includeVariants, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boost::optional<utility::string_t> pageToken, boost::optional<utility::string_t> productId, boost::optional<utility::string_t> q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> catalogId, boost::optional<utility::string_t> imageDocid, boost::optional<utility::string_t> headlineOfferDocid, boost::optional<utility::string_t> mid, boost::optional<bool> includeOffers, boost::optional<bool> includeVariants, boost::optional<utility::string_t> domain, boost::optional<bool> resolveDeepUrls, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3951,6 +4517,14 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boo
     if (includeVariants)
     {
         localVarQueryParams[utility::conversions::to_string_t("include_variants")] = ApiClient::parameterToString(*includeVariants);
+    }
+    if (domain)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("domain")] = ApiClient::parameterToString(*domain);
+    }
+    if (resolveDeepUrls)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("resolve_deep_urls")] = ApiClient::parameterToString(*resolveDeepUrls);
     }
     if (prefer)
     {
@@ -4069,7 +4643,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleImmersiveProductDetail(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<utility::string_t> resolution, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4116,6 +4690,14 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::
     if (geo)
     {
         localVarQueryParams[utility::conversions::to_string_t("geo")] = ApiClient::parameterToString(*geo);
+    }
+    if (date)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("date")] = ApiClient::parameterToString(*date);
+    }
+    if (resolution)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("resolution")] = ApiClient::parameterToString(*resolution);
     }
     if (prefer)
     {
@@ -4234,7 +4816,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestByRegion(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestOverTime(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestOverTime(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<int64_t> category, boost::optional<utility::string_t> gprop, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4285,6 +4867,14 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleInterestOverTime(utility::
     if (date)
     {
         localVarQueryParams[utility::conversions::to_string_t("date")] = ApiClient::parameterToString(*date);
+    }
+    if (category)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("category")] = ApiClient::parameterToString(*category);
+    }
+    if (gprop)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gprop")] = ApiClient::parameterToString(*gprop);
     }
     if (prefer)
     {
@@ -4915,7 +5505,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googlePatentDetails(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleRelatedTopicsQueries(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleRelatedTopicsQueries(utility::string_t q, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4962,6 +5552,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleRelatedTopicsQueries(utili
     if (geo)
     {
         localVarQueryParams[utility::conversions::to_string_t("geo")] = ApiClient::parameterToString(*geo);
+    }
+    if (date)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("date")] = ApiClient::parameterToString(*date);
     }
     if (prefer)
     {
@@ -5233,7 +5827,390 @@ pplx::task<std::shared_ptr<GoogleResolveResponse>> GoogleApi::googleResolve(std:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> imgsz, boost::optional<utility::string_t> imgcolor, boost::optional<utility::string_t> imgtype, boost::optional<utility::string_t> safe, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchAds(boost::optional<utility::string_t> advertiserId, boost::optional<utility::string_t> query, boost::optional<utility::string_t> region, boost::optional<utility::string_t> platform, boost::optional<utility::string_t> format, boost::optional<utility::string_t> startDate, boost::optional<utility::string_t> endDate, boost::optional<bool> political, boost::optional<int64_t> num, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/ads/search");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleSearchAds does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    if (advertiserId)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("advertiser_id")] = ApiClient::parameterToString(*advertiserId);
+    }
+    if (query)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("query")] = ApiClient::parameterToString(*query);
+    }
+    if (region)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("region")] = ApiClient::parameterToString(*region);
+    }
+    if (platform)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("platform")] = ApiClient::parameterToString(*platform);
+    }
+    if (format)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("format")] = ApiClient::parameterToString(*format);
+    }
+    if (startDate)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("start_date")] = ApiClient::parameterToString(*startDate);
+    }
+    if (endDate)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("end_date")] = ApiClient::parameterToString(*endDate);
+    }
+    if (political)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("political")] = ApiClient::parameterToString(*political);
+    }
+    if (num)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("num")] = ApiClient::parameterToString(*num);
+    }
+    if (cursor)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleSearchAds does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleSearchAds: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleSearchAds: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleSearchAds: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchAdvertisers(utility::string_t query, boost::optional<utility::string_t> region, boost::optional<int64_t> num, boost::optional<int64_t> numDomains, boost::optional<utility::string_t> country, boost::optional<utility::string_t> cursor, boost::optional<bool> fuzzy, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/ads/advertisers");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleSearchAdvertisers does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    {
+        localVarQueryParams[utility::conversions::to_string_t("query")] = ApiClient::parameterToString(query);
+    }
+    if (region)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("region")] = ApiClient::parameterToString(*region);
+    }
+    if (num)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("num")] = ApiClient::parameterToString(*num);
+    }
+    if (numDomains)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("num_domains")] = ApiClient::parameterToString(*numDomains);
+    }
+    if (country)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("country")] = ApiClient::parameterToString(*country);
+    }
+    if (cursor)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (fuzzy)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("fuzzy")] = ApiClient::parameterToString(*fuzzy);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleSearchAdvertisers does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleSearchAdvertisers: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleSearchAdvertisers: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleSearchAdvertisers: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> imgsz, boost::optional<utility::string_t> imgcolor, boost::optional<utility::string_t> imgtype, boost::optional<utility::string_t> safe, boost::optional<int64_t> page, boost::optional<int64_t> results, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5308,6 +6285,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleImages(utility
     if (page)
     {
         localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
+    }
+    if (results)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("results")] = ApiClient::parameterToString(*results);
     }
     if (prefer)
     {
@@ -6186,7 +7167,200 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleScholar(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleTrends(utility::string_t q, boost::optional<utility::string_t> dataType, boost::optional<utility::string_t> geo, boost::optional<utility::string_t> date, boost::optional<int64_t> cat, boost::optional<utility::string_t> gprop, boost::optional<utility::string_t> region, boost::optional<utility::string_t> language, boost::optional<utility::string_t> tz, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/trends/search");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleSearchGoogleTrends does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    {
+        localVarQueryParams[utility::conversions::to_string_t("q")] = ApiClient::parameterToString(q);
+    }
+    if (dataType)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("data_type")] = ApiClient::parameterToString(*dataType);
+    }
+    if (geo)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("geo")] = ApiClient::parameterToString(*geo);
+    }
+    if (date)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("date")] = ApiClient::parameterToString(*date);
+    }
+    if (cat)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("cat")] = ApiClient::parameterToString(*cat);
+    }
+    if (gprop)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gprop")] = ApiClient::parameterToString(*gprop);
+    }
+    if (region)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("region")] = ApiClient::parameterToString(*region);
+    }
+    if (language)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("language")] = ApiClient::parameterToString(*language);
+    }
+    if (tz)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("tz")] = ApiClient::parameterToString(*tz);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleSearchGoogleTrends does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleSearchGoogleTrends: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleSearchGoogleTrends: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleSearchGoogleTrends: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> safe, boost::optional<int64_t> page, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> location, boost::optional<utility::string_t> uule, boost::optional<utility::string_t> lr, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6249,6 +7423,26 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchGoogleVideos(utility
     if (page)
     {
         localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
+    }
+    if (domain)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("domain")] = ApiClient::parameterToString(*domain);
+    }
+    if (location)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("location")] = ApiClient::parameterToString(*location);
+    }
+    if (uule)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("uule")] = ApiClient::parameterToString(*uule);
+    }
+    if (lr)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("lr")] = ApiClient::parameterToString(*lr);
+    }
+    if (nfpr)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("nfpr")] = ApiClient::parameterToString(*nfpr);
     }
     if (prefer)
     {
@@ -6775,7 +7969,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchPatents(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> lr, boost::optional<int64_t> page, boost::optional<int64_t> start, boost::optional<bool> freeShipping, boost::optional<bool> onSale, boost::optional<utility::string_t> safe, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> shoprs, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6834,6 +8028,50 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::st
     if (sortBy)
     {
         localVarQueryParams[utility::conversions::to_string_t("sort_by")] = ApiClient::parameterToString(*sortBy);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (domain)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("domain")] = ApiClient::parameterToString(*domain);
+    }
+    if (lr)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("lr")] = ApiClient::parameterToString(*lr);
+    }
+    if (page)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
+    }
+    if (start)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("start")] = ApiClient::parameterToString(*start);
+    }
+    if (freeShipping)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("free_shipping")] = ApiClient::parameterToString(*freeShipping);
+    }
+    if (onSale)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("on_sale")] = ApiClient::parameterToString(*onSale);
+    }
+    if (safe)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("safe")] = ApiClient::parameterToString(*safe);
+    }
+    if (nfpr)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("nfpr")] = ApiClient::parameterToString(*nfpr);
+    }
+    if (tbs)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("tbs")] = ApiClient::parameterToString(*tbs);
+    }
+    if (shoprs)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("shoprs")] = ApiClient::parameterToString(*shoprs);
     }
     if (prefer)
     {
@@ -7295,7 +8533,189 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingNews(boost::option
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingSearches(boost::optional<utility::string_t> geo, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingNow(boost::optional<utility::string_t> geo, boost::optional<int64_t> hours, boost::optional<utility::string_t> category, boost::optional<utility::string_t> status, boost::optional<utility::string_t> sort, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+{
+
+
+    std::shared_ptr<const ApiConfiguration> localVarApiConfiguration( m_ApiClient->getConfiguration() );
+    utility::string_t localVarPath = utility::conversions::to_string_t("/v1/google/trends/trending-now");
+
+    std::map<utility::string_t, utility::string_t> localVarQueryParams;
+    std::map<utility::string_t, utility::string_t> localVarHeaderParams( localVarApiConfiguration->getDefaultHeaders() );
+    std::map<utility::string_t, utility::string_t> localVarFormParams;
+    std::map<utility::string_t, std::shared_ptr<HttpContent>> localVarFileParams;
+
+    std::unordered_set<utility::string_t> localVarResponseHttpContentTypes;
+    localVarResponseHttpContentTypes.insert( utility::conversions::to_string_t("application/json") );
+
+    utility::string_t localVarResponseHttpContentType;
+
+    // use JSON if possible
+    if ( localVarResponseHttpContentTypes.size() == 0 )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // JSON
+    else if ( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarResponseHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarResponseHttpContentTypes.end() )
+    {
+        localVarResponseHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else
+    {
+        throw ApiException(400, utility::conversions::to_string_t("GoogleApi->googleTrendingNow does not produce any supported media type"));
+    }
+
+    localVarHeaderParams[utility::conversions::to_string_t("Accept")] = localVarResponseHttpContentType;
+
+    std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
+
+    if (geo)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("geo")] = ApiClient::parameterToString(*geo);
+    }
+    if (hours)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hours")] = ApiClient::parameterToString(*hours);
+    }
+    if (category)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("category")] = ApiClient::parameterToString(*category);
+    }
+    if (status)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("status")] = ApiClient::parameterToString(*status);
+    }
+    if (sort)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("sort")] = ApiClient::parameterToString(*sort);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (prefer)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
+    }
+    if (xCallbackURL)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("X-Callback-URL")] = ApiClient::parameterToString(*xCallbackURL);
+    }
+    if (idempotencyKey)
+    {
+        localVarHeaderParams[utility::conversions::to_string_t("Idempotency-Key")] = ApiClient::parameterToString(*idempotencyKey);
+    }
+    if (async)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async")] = ApiClient::parameterToString(*async);
+    }
+    if (asyncWait)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("async_wait")] = ApiClient::parameterToString(*asyncWait);
+    }
+    if (callbackUrl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("callback_url")] = ApiClient::parameterToString(*callbackUrl);
+    }
+    if (idempotencyKey2)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("idempotency_key")] = ApiClient::parameterToString(*idempotencyKey2);
+    }
+
+    std::shared_ptr<IHttpBody> localVarHttpBody;
+    utility::string_t localVarRequestHttpContentType;
+
+    // use JSON if possible
+    if ( localVarConsumeHttpContentTypes.size() == 0 || localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/json")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/json");
+    }
+    // multipart formdata
+    else if( localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("multipart/form-data")) != localVarConsumeHttpContentTypes.end() )
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("multipart/form-data");
+    }
+    else if (localVarConsumeHttpContentTypes.find(utility::conversions::to_string_t("application/x-www-form-urlencoded")) != localVarConsumeHttpContentTypes.end())
+    {
+        localVarRequestHttpContentType = utility::conversions::to_string_t("application/x-www-form-urlencoded");
+    }
+    else
+    {
+        throw ApiException(415, utility::conversions::to_string_t("GoogleApi->googleTrendingNow does not consume any supported media type"));
+    }
+
+    // authentication (ApiKeyAuth) required
+    {
+        utility::string_t localVarApiKey = localVarApiConfiguration->getApiKey(utility::conversions::to_string_t("X-API-Key"));
+        if ( localVarApiKey.size() > 0 )
+        {
+            localVarHeaderParams[utility::conversions::to_string_t("X-API-Key")] = localVarApiKey;
+        }
+    }
+
+    return m_ApiClient->callApi(localVarPath, utility::conversions::to_string_t("GET"), localVarQueryParams, localVarHttpBody, localVarHeaderParams, localVarFormParams, localVarFileParams, localVarRequestHttpContentType)
+    .then([=, this](web::http::http_response localVarResponse)
+    {
+        if (m_ApiClient->getResponseHandler())
+        {
+            m_ApiClient->getResponseHandler()(localVarResponse.status_code(), localVarResponse.headers());
+        }
+
+        // 1xx - informational : OK
+        // 2xx - successful       : OK
+        // 3xx - redirection   : OK
+        // 4xx - client error  : not OK
+        // 5xx - client error  : not OK
+        if (localVarResponse.status_code() >= 400)
+        {
+            throw ApiException(localVarResponse.status_code()
+                , utility::conversions::to_string_t("error calling googleTrendingNow: ") + localVarResponse.reason_phrase()
+                , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+        }
+
+        // check response content type
+        if(localVarResponse.headers().has(utility::conversions::to_string_t("Content-Type")))
+        {
+            utility::string_t localVarContentType = localVarResponse.headers()[utility::conversions::to_string_t("Content-Type")];
+            if( localVarContentType.find(localVarResponseHttpContentType) == std::string::npos )
+            {
+                throw ApiException(500
+                    , utility::conversions::to_string_t("error calling googleTrendingNow: unexpected response type: ") + localVarContentType
+                    , std::make_shared<std::stringstream>(localVarResponse.extract_utf8string(true).get()));
+            }
+        }
+
+        return localVarResponse.extract_string();
+    })
+    .then([=, this](utility::string_t localVarResponse)
+    {
+        std::shared_ptr<AnyType> localVarResult(nullptr);
+
+        if(localVarResponseHttpContentType == utility::conversions::to_string_t("application/json"))
+        {
+            web::json::value localVarJson = web::json::value::parse(localVarResponse);
+
+            ModelBase::fromJson(localVarJson, localVarResult);
+        }
+        // else if(localVarResponseHttpContentType == utility::conversions::to_string_t("multipart/form-data"))
+        // {
+        // TODO multipart response parsing
+        // }
+        else
+        {
+            throw ApiException(500
+                , utility::conversions::to_string_t("error calling googleTrendingNow: unsupported response type"));
+        }
+
+        return localVarResult;
+    });
+}
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingSearches(boost::optional<utility::string_t> geo, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -7339,6 +8759,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleTrendingSearches(boost::op
     if (geo)
     {
         localVarQueryParams[utility::conversions::to_string_t("geo")] = ApiClient::parameterToString(*geo);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {

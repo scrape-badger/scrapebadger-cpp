@@ -980,7 +980,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductReviews(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> star, boost::optional<bool> verifiedOnly, boost::optional<bool> mediaOnly, boost::optional<utility::string_t> mode, boost::optional<int64_t> maxPages, boost::optional<bool> perStar, boost::optional<int64_t> limit, boost::optional<utility::string_t> wootOffer, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductReviews(utility::string_t asin, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> star, boost::optional<bool> verifiedOnly, boost::optional<bool> mediaOnly, boost::optional<utility::string_t> mode, boost::optional<int64_t> maxPages, boost::optional<bool> perStar, boost::optional<int64_t> limit, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1061,10 +1061,6 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetProductReviews(utility:
     if (limit)
     {
         localVarQueryParams[utility::conversions::to_string_t("limit")] = ApiClient::parameterToString(*limit);
-    }
-    if (wootOffer)
-    {
-        localVarQueryParams[utility::conversions::to_string_t("woot_offer")] = ApiClient::parameterToString(*wootOffer);
     }
     if (prefer)
     {

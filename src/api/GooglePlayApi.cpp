@@ -373,7 +373,7 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppDetail(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppPermissions(utility::string_t appId, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppPermissions(utility::string_t appId, boost::optional<utility::string_t> lang, boost::optional<utility::string_t> country, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -418,6 +418,10 @@ pplx::task<std::shared_ptr<AnyType>> GooglePlayApi::googlePlayGetAppPermissions(
     if (lang)
     {
         localVarQueryParams[utility::conversions::to_string_t("lang")] = ApiClient::parameterToString(*lang);
+    }
+    if (country)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("country")] = ApiClient::parameterToString(*country);
     }
     if (prefer)
     {

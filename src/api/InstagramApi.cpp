@@ -3384,7 +3384,7 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchHashtags(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchUsers(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchUsers(utility::string_t query, boost::optional<int64_t> amount, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3427,6 +3427,10 @@ pplx::task<std::shared_ptr<AnyType>> InstagramApi::instagramSearchUsers(utility:
 
     {
         localVarQueryParams[utility::conversions::to_string_t("query")] = ApiClient::parameterToString(query);
+    }
+    if (amount)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("amount")] = ApiClient::parameterToString(*amount);
     }
     if (prefer)
     {

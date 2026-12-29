@@ -382,7 +382,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGeneralSearch(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility::string_t commentId, utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility::string_t commentId, utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -438,6 +438,10 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility:
     if (cursor)
     {
         localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (username)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("username")] = ApiClient::parameterToString(*username);
     }
     if (prefer)
     {
@@ -556,7 +560,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetCommentReplies(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetComments(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetComments(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -609,6 +613,10 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetComments(utility::strin
     if (cursor)
     {
         localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (username)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("username")] = ApiClient::parameterToString(*username);
     }
     if (prefer)
     {
@@ -2252,7 +2260,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetOembedMetadata(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<int64_t> count, boost::optional<utility::string_t> cursor, boost::optional<utility::string_t> username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2305,6 +2313,10 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetRelatedVideos(utility::
     if (cursor)
     {
         localVarQueryParams[utility::conversions::to_string_t("cursor")] = ApiClient::parameterToString(*cursor);
+    }
+    if (username)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("username")] = ApiClient::parameterToString(*username);
     }
     if (prefer)
     {
@@ -2757,7 +2769,7 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTiktokAdDetail(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTranscript(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTranscript(utility::string_t videoId, boost::optional<utility::string_t> region, boost::optional<utility::string_t> username, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2802,6 +2814,10 @@ pplx::task<std::shared_ptr<AnyType>> TikTokApi::tiktokGetTranscript(utility::str
     if (region)
     {
         localVarQueryParams[utility::conversions::to_string_t("region")] = ApiClient::parameterToString(*region);
+    }
+    if (username)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("username")] = ApiClient::parameterToString(*username);
     }
     if (prefer)
     {

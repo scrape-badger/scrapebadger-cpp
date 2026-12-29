@@ -1976,7 +1976,7 @@ pplx::task<std::shared_ptr<AnyType>> LinkedInApi::linkedinSearchLinkedinJobs(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> LinkedInApi::linkedinSuggestLocationGeoIds(utility::string_t query, boost::optional<utility::string_t> type, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> LinkedInApi::linkedinSuggestLocationGeoIds(utility::string_t query, boost::optional<utility::string_t> type, boost::optional<utility::string_t> country, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2023,6 +2023,10 @@ pplx::task<std::shared_ptr<AnyType>> LinkedInApi::linkedinSuggestLocationGeoIds(
     if (type)
     {
         localVarQueryParams[utility::conversions::to_string_t("type")] = ApiClient::parameterToString(*type);
+    }
+    if (country)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("country")] = ApiClient::parameterToString(*country);
     }
     if (prefer)
     {

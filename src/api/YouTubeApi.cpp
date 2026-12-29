@@ -215,7 +215,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeBatchVideoDetail(std::ma
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -257,6 +257,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::st
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -374,7 +382,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelAbout(utility::st
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -416,6 +424,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -533,7 +553,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelPlaylists(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::string_t channelId, boost::optional<bool> includePublishedAt, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -575,6 +595,22 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::s
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (includePublishedAt)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("include_published_at")] = ApiClient::parameterToString(*includePublishedAt);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -692,7 +728,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelShorts(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -734,6 +770,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -851,7 +899,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelStreams(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -893,6 +941,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::s
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -1010,7 +1070,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeChannelVideos(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::string_t videoId, utility::string_t commentId, utility::string_t continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::string_t videoId, utility::string_t commentId, utility::string_t continuation, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1055,6 +1115,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::
 
     {
         localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(continuation);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -1173,7 +1241,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommentReplies(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(utility::string_t postId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1215,6 +1283,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(ut
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -1332,7 +1412,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPostComments(ut
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPosts(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPosts(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1374,6 +1454,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeCommunityPosts(utility::
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -1649,7 +1741,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeContentRegions(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utility::string_t postId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utility::string_t postId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1691,6 +1783,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utilit
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -1808,7 +1908,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetACommunityPost(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utility::string_t playlistId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1850,6 +1950,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utilit
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -1967,7 +2075,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAMixRadioQueue(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAShort(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAShort(utility::string_t videoId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2009,6 +2117,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetAShort(utility::strin
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -2293,7 +2409,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetChannelDetail(utility
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetPlaylistDetail(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetPlaylistDetail(utility::string_t playlistId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2335,6 +2451,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetPlaylistDetail(utilit
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -2619,7 +2743,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGetVideoDetail(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGuestHomeFeed(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGuestHomeFeed(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2660,6 +2784,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeGuestHomeFeed(boost::opt
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -2946,7 +3082,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeKeywordSuggestions(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utility::string_t videoId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2988,6 +3124,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utilit
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -3105,7 +3249,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeListCaptionTracks(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeLiveChatMessages(utility::string_t videoId, boost::optional<utility::string_t> continuation, boost::optional<bool> replay, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeLiveChatMessages(utility::string_t videoId, boost::optional<utility::string_t> continuation, boost::optional<bool> replay, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3154,6 +3298,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeLiveChatMessages(utility
     if (replay)
     {
         localVarQueryParams[utility::conversions::to_string_t("replay")] = ApiClient::parameterToString(*replay);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -3433,7 +3585,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeOembedMetadata(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utility::string_t playlistId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utility::string_t playlistId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3475,6 +3627,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utilit
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -3592,7 +3756,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubePlaylistItemsPage(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::string_t videoId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3634,6 +3798,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::s
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -3751,7 +3927,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeRelatedVideos(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boost::optional<utility::string_t> handle, boost::optional<utility::string_t> url, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boost::optional<utility::string_t> handle, boost::optional<utility::string_t> url, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3799,6 +3975,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boo
     if (url)
     {
         localVarQueryParams[utility::conversions::to_string_t("url")] = ApiClient::parameterToString(*url);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -3917,7 +4101,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeResolveHandleUrlToId(boo
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchWithinAChannel(utility::string_t channelId, utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchWithinAChannel(utility::string_t channelId, utility::string_t query, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -3961,6 +4145,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchWithinAChannel(uti
 
     {
         localVarQueryParams[utility::conversions::to_string_t("query")] = ApiClient::parameterToString(query);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
     }
     if (prefer)
     {
@@ -4272,7 +4468,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutube(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utility::string_t query, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utility::string_t query, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4315,6 +4511,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utili
 
     {
         localVarQueryParams[utility::conversions::to_string_t("query")] = ApiClient::parameterToString(query);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
     }
     if (prefer)
     {
@@ -4433,7 +4641,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSearchYoutubeMusic(utili
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::string_t soundId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::string_t soundId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4475,6 +4683,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::s
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -4592,7 +4812,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeShortsBySound(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::string_t videoId, boost::optional<utility::string_t> client, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::string_t videoId, boost::optional<utility::string_t> client, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4637,6 +4857,10 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::s
     if (client)
     {
         localVarQueryParams[utility::conversions::to_string_t("client")] = ApiClient::parameterToString(*client);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
     }
     if (prefer)
     {
@@ -4755,7 +4979,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeStreamFormats(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSubscriberCountFast(utility::string_t channelId, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSubscriberCountFast(utility::string_t channelId, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -4797,6 +5021,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSubscriberCountFast(util
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -5072,7 +5304,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeSupportedMarkets(boost::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5113,6 +5345,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::op
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
@@ -5230,7 +5474,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingShorts(boost::op
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingVideos(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> type, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingVideos(boost::optional<utility::string_t> gl, boost::optional<utility::string_t> type, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5278,6 +5522,10 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeTrendingVideos(boost::op
     if (type)
     {
         localVarQueryParams[utility::conversions::to_string_t("type")] = ApiClient::parameterToString(*type);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -5716,7 +5964,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoCategories(boost::o
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::string_t videoId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::string_t videoId, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5765,6 +6013,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::s
     if (continuation)
     {
         localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -5883,7 +6139,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoComments(utility::s
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility::string_t videoId, boost::optional<utility::string_t> language, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility::string_t videoId, boost::optional<utility::string_t> language, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -5928,6 +6184,14 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility:
     if (language)
     {
         localVarQueryParams[utility::conversions::to_string_t("language")] = ApiClient::parameterToString(*language);
+    }
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
     }
     if (prefer)
     {
@@ -6046,7 +6310,7 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideoTranscript(utility:
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideosUnderAHashtag(utility::string_t tag, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideosUnderAHashtag(utility::string_t tag, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> continuation, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -6088,6 +6352,18 @@ pplx::task<std::shared_ptr<AnyType>> YouTubeApi::youtubeVideosUnderAHashtag(util
 
     std::unordered_set<utility::string_t> localVarConsumeHttpContentTypes;
 
+    if (gl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("gl")] = ApiClient::parameterToString(*gl);
+    }
+    if (hl)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("hl")] = ApiClient::parameterToString(*hl);
+    }
+    if (continuation)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("continuation")] = ApiClient::parameterToString(*continuation);
+    }
     if (prefer)
     {
         localVarHeaderParams[utility::conversions::to_string_t("Prefer")] = ApiClient::parameterToString(*prefer);
