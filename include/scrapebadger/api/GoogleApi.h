@@ -1653,6 +1653,7 @@ public:
     /// <param name="start">Number of results to skip. (optional, default to 0L)</param>
     /// <param name="freeShipping">Only products with free shipping. (optional, default to false)</param>
     /// <param name="onSale">Only products on sale. (optional, default to false)</param>
+    /// <param name="includeAds">When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)</param>
     /// <param name="safe">SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="nfpr">&#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0L)</param>
     /// <param name="tbs">Google&#39;s own advanced filter string. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -1677,6 +1678,7 @@ public:
         boost::optional<int64_t> start,
         boost::optional<bool> freeShipping,
         boost::optional<bool> onSale,
+        boost::optional<bool> includeAds,
         boost::optional<utility::string_t> safe,
         boost::optional<int64_t> nfpr,
         boost::optional<utility::string_t> tbs,

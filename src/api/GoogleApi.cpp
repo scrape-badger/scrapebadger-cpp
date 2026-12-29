@@ -7973,7 +7973,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchPatents(utility::str
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> lr, boost::optional<int64_t> page, boost::optional<int64_t> start, boost::optional<bool> freeShipping, boost::optional<bool> onSale, boost::optional<utility::string_t> safe, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> shoprs, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::string_t q, boost::optional<utility::string_t> gl, boost::optional<int64_t> minPrice, boost::optional<int64_t> maxPrice, boost::optional<utility::string_t> sortBy, boost::optional<utility::string_t> hl, boost::optional<utility::string_t> domain, boost::optional<utility::string_t> lr, boost::optional<int64_t> page, boost::optional<int64_t> start, boost::optional<bool> freeShipping, boost::optional<bool> onSale, boost::optional<bool> includeAds, boost::optional<utility::string_t> safe, boost::optional<int64_t> nfpr, boost::optional<utility::string_t> tbs, boost::optional<utility::string_t> shoprs, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -8060,6 +8060,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleSearchProducts(utility::st
     if (onSale)
     {
         localVarQueryParams[utility::conversions::to_string_t("on_sale")] = ApiClient::parameterToString(*onSale);
+    }
+    if (includeAds)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("include_ads")] = ApiClient::parameterToString(*includeAds);
     }
     if (safe)
     {
