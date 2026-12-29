@@ -94,6 +94,15 @@ public:
     void setPreset(const std::shared_ptr<WebPresetSettings>& value);
 
     /// <summary>
+    /// What a request that renders runs on instead, on a host whose preset is a plain request; null when nothing special is known.
+    /// </summary>
+    std::shared_ptr<WebPresetSettings> getRendering() const;
+    bool renderingIsSet() const;
+    void unsetRendering();
+
+    void setRendering(const std::shared_ptr<WebPresetSettings>& value);
+
+    /// <summary>
     /// Share of recent requests with this preset that returned the page (0 to 1), or null when there were too few.
     /// </summary>
     double getSuccessRate() const;
@@ -121,6 +130,8 @@ protected:
     bool m_LockedIsSet;
     std::shared_ptr<WebPresetSettings> m_Preset;
     bool m_PresetIsSet;
+    std::shared_ptr<WebPresetSettings> m_Rendering;
+    bool m_RenderingIsSet;
     double m_Success_rate;
     bool m_Success_rateIsSet;
     int64_t m_Requests;

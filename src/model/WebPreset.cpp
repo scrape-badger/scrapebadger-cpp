@@ -28,6 +28,7 @@ WebPreset::WebPreset()
     m_ModeIsSet = false;
     m_LockedIsSet = false;
     m_PresetIsSet = false;
+    m_RenderingIsSet = false;
     m_Success_rate = 0.0;
     m_Success_rateIsSet = false;
     m_Requests = 0L;
@@ -63,6 +64,10 @@ web::json::value WebPreset::toJson() const
     if(m_PresetIsSet)
     {
         val[utility::conversions::to_string_t(U("preset"))] = ModelBase::toJson(m_Preset);
+    }
+    if(m_RenderingIsSet)
+    {
+        val[utility::conversions::to_string_t(U("rendering"))] = ModelBase::toJson(m_Rendering);
     }
     if(m_Success_rateIsSet)
     {
@@ -120,6 +125,16 @@ bool WebPreset::fromJson(const web::json::value& val)
             setPreset(refVal_setPreset);
         }
     }
+    if(val.has_field(utility::conversions::to_string_t(U("rendering"))))
+    {
+        const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("rendering")));
+        if(!fieldValue.is_null())
+        {
+            std::shared_ptr<WebPresetSettings> refVal_setRendering;
+            ok &= ModelBase::fromJson(fieldValue, refVal_setRendering);
+            setRendering(refVal_setRendering);
+        }
+    }
     if(val.has_field(utility::conversions::to_string_t(U("success_rate"))))
     {
         const web::json::value& fieldValue = val.at(utility::conversions::to_string_t(U("success_rate")));
@@ -166,6 +181,10 @@ void WebPreset::toMultipart(std::shared_ptr<MultipartFormData> multipart, const 
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("preset")), m_Preset));
     }
+    if(m_RenderingIsSet)
+    {
+        multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("rendering")), m_Rendering));
+    }
     if(m_Success_rateIsSet)
     {
         multipart->add(ModelBase::toHttpContent(namePrefix + utility::conversions::to_string_t(U("success_rate")), m_Success_rate));
@@ -208,6 +227,12 @@ bool WebPreset::fromMultiPart(std::shared_ptr<MultipartFormData> multipart, cons
         std::shared_ptr<WebPresetSettings> refVal_setPreset;
         ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("preset"))), refVal_setPreset );
         setPreset(refVal_setPreset);
+    }
+    if(multipart->hasContent(utility::conversions::to_string_t(U("rendering"))))
+    {
+        std::shared_ptr<WebPresetSettings> refVal_setRendering;
+        ok &= ModelBase::fromHttpContent(multipart->getContent(utility::conversions::to_string_t(U("rendering"))), refVal_setRendering );
+        setRendering(refVal_setRendering);
     }
     if(multipart->hasContent(utility::conversions::to_string_t(U("success_rate"))))
     {
@@ -303,6 +328,26 @@ bool WebPreset::presetIsSet() const
 void WebPreset::unsetPreset()
 {
     m_PresetIsSet = false;
+}
+std::shared_ptr<WebPresetSettings> WebPreset::getRendering() const
+{
+    return m_Rendering;
+}
+
+void WebPreset::setRendering(const std::shared_ptr<WebPresetSettings>& value)
+{
+    m_Rendering = value;
+    m_RenderingIsSet = true;
+}
+
+bool WebPreset::renderingIsSet() const
+{
+    return m_RenderingIsSet;
+}
+
+void WebPreset::unsetRendering()
+{
+    m_RenderingIsSet = false;
 }
 double WebPreset::getSuccessRate() const
 {
