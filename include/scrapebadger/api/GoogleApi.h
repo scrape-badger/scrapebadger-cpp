@@ -822,6 +822,7 @@ public:
     /// <param name="ibp">Layout control (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="uds">Google filter string (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="aiOverview">Chase deferred AI Overview page_token with a follow-up fetch and merge the result. Adds ~1s when the SERP defers the overview; the request price is unchanged. (optional, default to false)</param>
+    /// <param name="includeAds">When the results page has no text ads, read them from Google&#39;s ad preview for the same search, country and location. search_metadata.ads_status says present, absent (Google sent the preview and it had no ads) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page of JSON results only. (optional, default to false)</param>
     /// <param name="mode"> (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="expandRelatedQuestions">Open all People Also Ask answers (true) or the first N (0-99). (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
     /// <param name="oq">Original query sent to Google. Defaults to q; an empty string omits it. (optional, default to utility::conversions::to_string_t(&quot;&quot;))</param>
@@ -880,6 +881,7 @@ public:
         boost::optional<utility::string_t> ibp,
         boost::optional<utility::string_t> uds,
         boost::optional<bool> aiOverview,
+        boost::optional<bool> includeAds,
         boost::optional<utility::string_t> mode,
         boost::optional<utility::string_t> expandRelatedQuestions,
         boost::optional<utility::string_t> oq,
