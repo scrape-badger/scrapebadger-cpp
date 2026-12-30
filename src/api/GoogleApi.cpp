@@ -2737,7 +2737,7 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleFlightsSearch(utilit
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLensVisualSearch(utility::string_t url, boost::optional<utility::string_t> query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> language, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<bool> product, boost::optional<bool> visualMatches, boost::optional<bool> exactMatches, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLensVisualSearch(utility::string_t url, boost::optional<utility::string_t> query, boost::optional<utility::string_t> country, boost::optional<utility::string_t> language, boost::optional<utility::string_t> gl, boost::optional<utility::string_t> hl, boost::optional<bool> product, boost::optional<bool> visualMatches, boost::optional<bool> exactMatches, boost::optional<bool> imageOnlyFallback, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -2812,6 +2812,10 @@ pplx::task<std::shared_ptr<AnyType>> GoogleApi::googleGoogleLensVisualSearch(uti
     if (exactMatches)
     {
         localVarQueryParams[utility::conversions::to_string_t("exact_matches")] = ApiClient::parameterToString(*exactMatches);
+    }
+    if (imageOnlyFallback)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("image_only_fallback")] = ApiClient::parameterToString(*imageOnlyFallback);
     }
     if (prefer)
     {
