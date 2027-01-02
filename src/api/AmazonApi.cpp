@@ -1509,7 +1509,7 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerProfile(utility::
         return localVarResult;
     });
 }
-pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerStorefrontProducts(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
+pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerStorefrontProducts(utility::string_t sellerId, boost::optional<utility::string_t> domain, boost::optional<int64_t> page, boost::optional<double> minPrice, boost::optional<double> maxPrice, boost::optional<utility::string_t> prefer, boost::optional<utility::string_t> xCallbackURL, boost::optional<utility::string_t> idempotencyKey, boost::optional<bool> async, boost::optional<int64_t> asyncWait, boost::optional<utility::string_t> callbackUrl, boost::optional<utility::string_t> idempotencyKey2) const
 {
 
 
@@ -1558,6 +1558,14 @@ pplx::task<std::shared_ptr<AnyType>> AmazonApi::amazonGetSellerStorefrontProduct
     if (page)
     {
         localVarQueryParams[utility::conversions::to_string_t("page")] = ApiClient::parameterToString(*page);
+    }
+    if (minPrice)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("min_price")] = ApiClient::parameterToString(*minPrice);
+    }
+    if (maxPrice)
+    {
+        localVarQueryParams[utility::conversions::to_string_t("max_price")] = ApiClient::parameterToString(*maxPrice);
     }
     if (prefer)
     {
